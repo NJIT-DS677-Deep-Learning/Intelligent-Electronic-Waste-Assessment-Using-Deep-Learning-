@@ -1,17 +1,17 @@
-Intelligent Electronic Waste Assessment and Recycling Using Deep Learning
-DS677 Deep Learning - Industry Application Track
+                                 Intelligent Electronic Waste Assessment and Recycling Using Deep Learning
+                                            DS677 Deep Learning - Industry Application Track
 
 Student: Mathany Elhassan
 
-Claim Statement
+Claim Statement:
 We claim that a Vision Transformer (ViT) based electronic waste assessment system can achieve higher classification accuracy and Macro-F1 score than a ResNet-50 baseline on the ETID dataset while maintaining robust performance under image noise and rotation perturbations.
 
-Motivation
+Motivation:
 Electronic waste is one of the fastest growing waste streams worldwide. Many electronic devices contain reusable components that can still be repaired or reused. Manual inspection is labor-intensive and may lead to inconsistent decisions.
 
 This project investigates whether deep learning models can automatically classify electronic waste from images and support recycling-related decision making.
 
-Dataset
+Dataset:
 ETID (E-Tadweer Image Dataset)
 
 Classes:
@@ -23,12 +23,11 @@ Laptop
 Mobile Phone
 Mouse
 Printed Circuit Board (PCB)
-Models
-Baseline
-ResNet50
-Main Model
+Models Baseline
+ResNet50.
+Main Model:
 Vision Transformer (ViT-B/16)
-Experiments
+Experiments:
 Baseline Comparison
 Compare ResNet50 and ViT using:
 
