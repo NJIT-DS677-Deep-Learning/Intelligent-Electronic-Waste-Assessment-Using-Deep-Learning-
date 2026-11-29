@@ -12,4 +12,4 @@ SEED = 42
 
 RESNET_LR = 1e-4
 
-VIT_LR = 2e-5
+VIT_LR = 2e-5 
