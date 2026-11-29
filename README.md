@@ -135,9 +135,7 @@ Classification Performance:
 | Recall | 96.76% |
 | Macro-F1 | 97.04% |
 
-The baseline establishes a strong reference point for subsequent Vision Transformer experiments.
-
----
+The model achieved strong performance across 23 electronic waste categories and serves as the baseline for Vision Transformer experiments.
 
 # Repository Structure
 
