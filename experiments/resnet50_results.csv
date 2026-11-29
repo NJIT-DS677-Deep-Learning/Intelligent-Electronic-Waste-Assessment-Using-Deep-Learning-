@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,0.9734
+Precision,0.9742
+Recall,0.9676
+Macro-F1,0.9704
+Best Validation Accuracy,0.9862
