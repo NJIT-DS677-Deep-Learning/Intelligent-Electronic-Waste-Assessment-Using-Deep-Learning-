@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,98.53
+Precision,98.42
+Recall,97.74
+Macro_F1,98.05
+Best_Val_Acc,98.58
