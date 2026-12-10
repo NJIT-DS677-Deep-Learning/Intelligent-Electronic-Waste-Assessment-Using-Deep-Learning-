@@ -1,0 +1,2 @@
+Dataset,Model,Accuracy,Precision,Recall,Macro_F1
+CIFAR10,ViT-B16,98.87,98.87,98.87,98.87
