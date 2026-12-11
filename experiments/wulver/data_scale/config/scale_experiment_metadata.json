@@ -1,0 +1,25 @@
+{
+    "dataset": "ETID-v2",
+    "base_training_size": 9838,
+    "validation_size": 2108,
+    "test_size": 2109,
+    "seed": 42,
+    "subset_strategy": "class-stratified nested subsets",
+    "fractions": {
+        "25": 2452,
+        "50": 4915,
+        "75": 7371,
+        "100": 9838
+    },
+    "architecture": "ViT-B/16",
+    "checkpoint": "google/vit-base-patch16-224",
+    "epochs": 10,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "scheduler": "CosineAnnealingLR",
+    "loss": "weighted CrossEntropyLoss, recomputed from each subset",
+    "selection_metric": "validation_macro_f1",
+    "evaluation": "fixed validation and held-out test subsets"
+}
