@@ -4,7 +4,7 @@
 #SBATCH --output=experiments/wulver/data_scale/logs/%x_%A_%a.out
 #SBATCH --error=experiments/wulver/data_scale/logs/%x_%A_%a.err
 #SBATCH --partition=course_gpu
-#SBATCH --account=REPLACE_WITH_YOUR_COURSE_ACCOUNT
+#SBATCH --account=2026-fall-ds-677-ikoutis-moe
 #SBATCH --qos=course
 #SBATCH --time=06:00:00
 #SBATCH --ntasks=1
