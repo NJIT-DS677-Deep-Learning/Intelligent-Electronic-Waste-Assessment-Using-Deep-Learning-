@@ -194,9 +194,7 @@ echo "LD_LIBRARY_PATH: ${LD_LIBRARY_PATH}"
 
 "${PYTHON_EXECUTABLE}" -c "import torch, torchvision, transformers, pandas, numpy, scipy, sklearn; print('Environment imports passed'); print('PyTorch:', torch.__version__); print('TorchVision:', torchvision.__version__); print('Transformers:', transformers.__version__); print('SciPy:', scipy.__version__); print('scikit-learn:', sklearn.__version__); print('CUDA build:', torch.version.cuda); print('CUDA available:', torch.cuda.is_available()); print('GPU count:', torch.cuda.device_count())"
 
-echo "PyTorch and CUDA check:"
 
-python -c "import torch; print('PyTorch:', torch.__version__); print('CUDA available:', torch.cuda.is_available()); print('GPU count:', torch.cuda.device_count())"
 
 
 echo "GPU information:"
