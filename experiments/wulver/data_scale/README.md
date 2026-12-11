@@ -28,11 +28,16 @@ The subsets are class-stratified and nested:
 
 No validation or test image appears in any training subset.
 
-Directory Contents
-run_data_scale.py: ViT-B/16 training and evaluation program.
+Directory Contents 
+
+run_data_scale.py: ViT-B/16 training and evaluation program. 
+
 data_scale_array.sbatch: Wulver SLURM job array.
+
 requirements-wulver.txt: Python dependencies.
+
 indices/: fixed training, validation, and test indices.
+
 config/: manifests and experiment metadata.
 results/: completed data-scale result artifacts.
 logs/: SLURM standard-output and standard-error logs.
