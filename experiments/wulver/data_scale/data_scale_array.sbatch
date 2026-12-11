@@ -176,25 +176,23 @@ module purge
 module load CUDA
 
 
-if [ ! -f "${PROJECT_ROOT}/.venv/bin/activate" ]; then
+PYTHON_ENV="/course/2026/fall/ds/677/ikoutis/moe/envs/ds677x"
+PYTHON_EXECUTABLE="${PYTHON_ENV}/bin/python"
 
-    echo "ERROR: Python virtual environment not found."
-
-    echo "Expected: ${PROJECT_ROOT}/.venv/bin/activate"
-
-    echo "Create the environment before submitting the job."
-
+if [ ! -x "${PYTHON_EXECUTABLE}" ]; then
+    echo "ERROR: Python executable was not found."
+    echo "Expected: ${PYTHON_EXECUTABLE}"
     exit 1
-
 fi
 
+export LD_LIBRARY_PATH="${PYTHON_ENV}/lib:${LD_LIBRARY_PATH:-}"
 
-source "${PROJECT_ROOT}/.venv/bin/activate"
+echo "Python executable: ${PYTHON_EXECUTABLE}"
+echo "LD_LIBRARY_PATH: ${LD_LIBRARY_PATH}"
 
+"${PYTHON_EXECUTABLE}" --version
 
-echo "Python executable: $(which python)"
-
-python --version
+"${PYTHON_EXECUTABLE}" -c "import torch, torchvision, transformers, pandas, numpy, scipy, sklearn; print('Environment imports passed'); print('PyTorch:', torch.__version__); print('TorchVision:', torchvision.__version__); print('Transformers:', transformers.__version__); print('SciPy:', scipy.__version__); print('scikit-learn:', sklearn.__version__); print('CUDA build:', torch.version.cuda); print('CUDA available:', torch.cuda.is_available()); print('GPU count:', torch.cuda.device_count())"
 
 echo "PyTorch and CUDA check:"
 
@@ -210,7 +208,7 @@ nvidia-smi
 # Run one data-scale configuration
 # ============================================================
 
-python "${TRAINING_SCRIPT}" \
+ "${PYTHON_EXECUTABLE}" "${TRAINING_SCRIPT}" \
     --dataset-root "${ETID_DATASET_ROOT}" \
     --indices-dir "${INDICES_DIR}" \
     --output-root "${OUTPUT_ROOT}" \
