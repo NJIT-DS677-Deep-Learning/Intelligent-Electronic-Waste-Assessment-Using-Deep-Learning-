@@ -46,4 +46,34 @@ logs/: SLURM standard-output and standard-error logs.
 
 The 25%, 50%, and 75% configurations are submitted as a SLURM job array. The corrected full-data ViT-B/16 result is used as the 100% reference point.
 
+Completed Wulver Experiments
+The corrected ViT-B/16 data-scale sweep was executed successfully using SLURM job array 1773077.
 
+Task	Training Fraction	Images	Status
+0	25%	2,452	COMPLETED
+1	50%	4,915	COMPLETED
+2	75%	7,371	COMPLETED
+All three tasks completed with exit code 0:0.
+
+Results
+Results are stored in:
+
+results/fraction_25/
+results/fraction_50/
+results/fraction_75/
+results/data_scale_summary.csv
+Execution Logs
+Successful SLURM logs are stored in:
+
+logs/etid_vit_scale_1773077_0.out
+logs/etid_vit_scale_1773077_0.err
+logs/etid_vit_scale_1773077_1.out
+logs/etid_vit_scale_1773077_1.err
+logs/etid_vit_scale_1773077_2.out
+logs/etid_vit_scale_1773077_2.err
+Figures
+The final data-scale figures are available in:
+
+experiments/results/figures/
+
+The 100% reference comes from the earlier Kaggle experiment and should be interpreted with that methodological limitation.
