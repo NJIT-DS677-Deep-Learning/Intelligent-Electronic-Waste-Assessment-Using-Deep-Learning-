@@ -166,14 +166,12 @@ done
 
 echo "Required files verified successfully."
 
-
 # ============================================================
 # Load software environment
 # ============================================================
+
 # CUDA runtime is provided by the validated ds677x environment.
-# No CUDA module is required.
-
-
+# No CUDA module loading is required.
 
 
 PYTHON_ENV="/course/2026/fall/ds/677/ikoutis/moe/envs/ds677x"
