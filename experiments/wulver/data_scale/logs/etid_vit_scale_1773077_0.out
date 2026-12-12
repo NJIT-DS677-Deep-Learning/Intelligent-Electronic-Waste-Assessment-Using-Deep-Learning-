@@ -1,0 +1,237 @@
+============================================================
+ETID-v2 ViT-B/16 Data-Scale Experiment
+============================================================
+Start date: Sat Dec 12 04:43:08 AM EST 2026
+Host: n0802
+SLURM job ID: 1773078
+SLURM array job ID: 1773077
+SLURM array task ID: 0
+Training percentage: 25
+Project root: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-
+Experiment directory: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-/experiments/wulver/data_scale
+Indices directory: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-/experiments/wulver/data_scale/indices
+Output root: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-/experiments/wulver/data_scale/results
+Log directory: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-/experiments/wulver/data_scale/logs
+Dataset root: /course/2026/fall/ds/677/ikoutis/moe/dataset/ETID_v2/ETID_v2
+Training script: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-/experiments/wulver/data_scale/run_data_scale.py
+CUDA visible devices: 0
+Required files verified successfully.
+Python executable: /course/2026/fall/ds/677/ikoutis/moe/envs/ds677x/bin/python
+LD_LIBRARY_PATH: /course/2026/fall/ds/677/ikoutis/moe/envs/ds677x/lib:/apps/slurm/current/lib64/slurm:/apps/slurm/current/lib64
+Python 3.11.18
+Environment imports passed
+PyTorch: 2.15.0+cu132
+TorchVision: 0.29.2+cu132
+Transformers: 5.23.0
+SciPy: 1.17.1
+scikit-learn: 1.9.1
+CUDA build: 13.2
+CUDA available: True
+GPU count: 1
+GPU information:
+Sat Dec 12 04:45:24 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:3B:00.0 Off |                   On |
+| N/A   30C    P0             32W /  250W |     249MiB /  40960MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-PCIE-40GB          On  |   00000000:D8:00.0 Off |                   On |
+| N/A   31C    P0             31W /  250W |     249MiB /  40960MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| MIG devices:                                                                            |
++------------------+----------------------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |              Shared Memory-Usage |        Vol|        Shared         |
+|      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
+|                  |                                  |        ECC|                       |
+|==================+==================================+===========+=======================|
+|  0    3   0   0  |              71MiB /  9984MiB    | 28      0 |  2   0    1    0    0 |
+|                  |               0MiB /  6105MiB    |           |                       |
++------------------+----------------------------------+-----------+-----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+{
+  "status": "starting",
+  "percentage": 25,
+  "host": "n0802",
+  "gpu": "NVIDIA A100-PCIE-40GB MIG 2g.10gb",
+  "slurm_job_id": "1773078",
+  "slurm_array_task_id": "0"
+}
+{
+  "epoch": 1,
+  "learning_rate": 2e-05,
+  "train_loss": 2.356909167902699,
+  "train_accuracy": 0.4257748776508972,
+  "validation_loss": 1.5149034888287423,
+  "validation_accuracy": 0.7613851992409867,
+  "validation_precision_macro": 0.7598186830733384,
+  "validation_recall_macro": 0.7917534391738931,
+  "validation_macro_f1": 0.7644278891082678,
+  "epoch_seconds": 55.95838522911072
+}
+{
+  "epoch": 2,
+  "learning_rate": 1.9510565162951538e-05,
+  "train_loss": 0.8884696112565854,
+  "train_accuracy": 0.8874388254486134,
+  "validation_loss": 0.7815512482083952,
+  "validation_accuracy": 0.8885199240986718,
+  "validation_precision_macro": 0.8804345038502727,
+  "validation_recall_macro": 0.8951143793654216,
+  "validation_macro_f1": 0.8842014098234763,
+  "epoch_seconds": 39.34123682975769
+}
+{
+  "epoch": 3,
+  "learning_rate": 1.8090169943749477e-05,
+  "train_loss": 0.39538080214870697,
+  "train_accuracy": 0.9604404567699837,
+  "validation_loss": 0.5167175946470909,
+  "validation_accuracy": 0.9188804554079696,
+  "validation_precision_macro": 0.912949829220722,
+  "validation_recall_macro": 0.9147828203924363,
+  "validation_macro_f1": 0.9105041576321703,
+  "epoch_seconds": 40.838802337646484
+}
+{
+  "epoch": 4,
+  "learning_rate": 1.5877852522924733e-05,
+  "train_loss": 0.2143310712708151,
+  "train_accuracy": 0.9812398042414355,
+  "validation_loss": 0.41032395671621896,
+  "validation_accuracy": 0.9416508538899431,
+  "validation_precision_macro": 0.9420059218356844,
+  "validation_recall_macro": 0.9284147753901086,
+  "validation_macro_f1": 0.933570955896915,
+  "epoch_seconds": 41.143765926361084
+}
+{
+  "epoch": 5,
+  "learning_rate": 1.3090169943749475e-05,
+  "train_loss": 0.14237068000372627,
+  "train_accuracy": 0.9922512234910277,
+  "validation_loss": 0.35310949218341026,
+  "validation_accuracy": 0.9516129032258065,
+  "validation_precision_macro": 0.9500989748654634,
+  "validation_recall_macro": 0.9375758895974131,
+  "validation_macro_f1": 0.942813393076201,
+  "epoch_seconds": 40.914130449295044
+}
+{
+  "epoch": 6,
+  "learning_rate": 1e-05,
+  "train_loss": 0.10137931822660891,
+  "train_accuracy": 0.9951060358890701,
+  "validation_loss": 0.3254610944461551,
+  "validation_accuracy": 0.9554079696394687,
+  "validation_precision_macro": 0.9554894837540241,
+  "validation_recall_macro": 0.9397061997663138,
+  "validation_macro_f1": 0.9465008892844793,
+  "epoch_seconds": 41.76567268371582
+}
+{
+  "epoch": 7,
+  "learning_rate": 6.909830056250527e-06,
+  "train_loss": 0.08119579838500715,
+  "train_accuracy": 0.9967373572593801,
+  "validation_loss": 0.30751880053324765,
+  "validation_accuracy": 0.9558823529411765,
+  "validation_precision_macro": 0.9555933107906774,
+  "validation_recall_macro": 0.9399134288493733,
+  "validation_macro_f1": 0.9465808970698641,
+  "epoch_seconds": 39.64388656616211
+}
+{
+  "epoch": 8,
+  "learning_rate": 4.12214747707527e-06,
+  "train_loss": 0.07288210602024446,
+  "train_accuracy": 0.9979608482871125,
+  "validation_loss": 0.29802181151831625,
+  "validation_accuracy": 0.956831119544592,
+  "validation_precision_macro": 0.954930358991407,
+  "validation_recall_macro": 0.9405263665444007,
+  "validation_macro_f1": 0.9466684557409258,
+  "epoch_seconds": 38.12180256843567
+}
+{
+  "epoch": 9,
+  "learning_rate": 1.9098300562505266e-06,
+  "train_loss": 0.06660533656303878,
+  "train_accuracy": 0.9979608482871125,
+  "validation_loss": 0.29324295206359485,
+  "validation_accuracy": 0.9582542694497154,
+  "validation_precision_macro": 0.9566026578386919,
+  "validation_recall_macro": 0.940114084085672,
+  "validation_macro_f1": 0.9472579650809374,
+  "epoch_seconds": 37.59116005897522
+}
+{
+  "epoch": 10,
+  "learning_rate": 4.894348370484647e-07,
+  "train_loss": 0.06359861853120767,
+  "train_accuracy": 0.99836867862969,
+  "validation_loss": 0.2921359957225861,
+  "validation_accuracy": 0.9582542694497154,
+  "validation_precision_macro": 0.9566026578386919,
+  "validation_recall_macro": 0.940114084085672,
+  "validation_macro_f1": 0.9472579650809374,
+  "epoch_seconds": 41.22718930244446
+}
+===========================================================================
+DATA-SCALE EXPERIMENT COMPLETED
+===========================================================================
+{
+  "status": "completed",
+  "training_percentage": 25,
+  "training_samples": 2452,
+  "validation_samples": 2108,
+  "test_samples": 2109,
+  "epochs": 10,
+  "best_epoch": 9,
+  "best_validation_accuracy": 0.9582542694497154,
+  "best_validation_macro_f1": 0.9472579650809374,
+  "test_loss": 0.29404160888373654,
+  "test_accuracy": 0.9568515884305357,
+  "test_precision_macro": 0.9546334972288608,
+  "test_recall_macro": 0.9418472858973478,
+  "test_macro_f1": 0.9467695295257247,
+  "correct_test_predictions": 2018,
+  "incorrect_test_predictions": 91,
+  "total_parameters": 85816343,
+  "batch_size": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "model_name": "google/vit-base-patch16-224",
+  "selection_metric": "validation_macro_f1",
+  "elapsed_minutes": 14.576684010028838,
+  "hostname": "n0802",
+  "slurm_job_id": "1773078",
+  "slurm_array_task_id": "0",
+  "gpu_name": "NVIDIA A100-PCIE-40GB MIG 2g.10gb",
+  "python_version": "3.11.18",
+  "pytorch_version": "2.15.0+cu132",
+  "torchvision_version": "0.29.2+cu132",
+  "transformers_version": "5.23.0"
+}
+============================================================
+Data-scale task completed successfully.
+Training percentage: 25
+Result file: /mmfs1/course/2026/fall/ds/677/ikoutis/moe/Intelligent-Electronic-Waste-Assessment-Using-Deep-Learning-/experiments/wulver/data_scale/results/fraction_25/results.json
+End date: Sat Dec 12 05:00:31 AM EST 2026
+============================================================
