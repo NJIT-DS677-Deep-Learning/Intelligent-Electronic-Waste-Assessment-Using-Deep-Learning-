@@ -1,183 +1,176 @@
                                  # Intelligent Electronic Waste Assessment and Recycling Using Deep Learning
 
-## DS677 Deep Learning - Industry Application Track
+Intelligent Electronic Waste Assessment and Recycling Using Deep Learning
+DS677 Deep Learning | Industry Application Track
 
-**Student:** Mathany Elhassan
+Student: Mathany Elhassan
+Institution: New Jersey Institute of Technology (NJIT)
 
----
-# Intelligent Electronic Waste Assessment and Recycling Using Deep Learning
+Project Overview
+Electronic waste (e-waste) is a growing environmental challenge. Many discarded electronic devices contain reusable, repairable, or recyclable components.
 
-## DS677 Deep Learning - Industry Application Track
+This project investigates the use of deep learning for automatic classification of electronic waste components from images.
 
-**Student:** Mathany Elhassan
+The study compares ResNet50 and Vision Transformer (ViT-B/16), evaluates classification performance, and investigates the effect of training-data availability.
 
----
+The long-term objective is to support automated electronic waste assessment and circular-economy decision-support systems.
 
-# Project Overview
+Research Question
+Can a Vision Transformer (ViT-B/16) achieve higher classification performance than a ResNet50 baseline on ETID-v2 while maintaining robustness under realistic image perturbations?
 
-Electronic waste (e-waste) is one of the fastest-growing waste streams worldwide. Many discarded electronic devices still contain reusable, repairable, or recyclable components. Manual inspection is time-consuming and may lead to inconsistent decisions.
+Claim Statement
+We hypothesize that a Vision Transformer (ViT-B/16) based electronic waste assessment system can outperform a ResNet50 baseline in Accuracy and Macro-F1 while maintaining strong robustness under image perturbations such as noise and rotation.
 
-This project investigates whether Deep Learning models can automatically classify electronic waste components from images and support future recycling, repair, and reuse decision-support systems.
+An additional data-scale study investigates whether ViT-B/16 performance improves as training-data availability increases.
 
----
+Dataset
+Dataset: E-Tadweer Image Dataset Version 2 (ETID-v2)
 
-# Research Question
+Property	Value
+Total images	14,055
+Classes	23
+Training images	9,838
+Validation images	2,108
+Test images	2,109
+Random seed	42
+Example categories include Battery, Laptop, Mobile, Mouse, Keyboard, PCB, Capacitor, Headphone, Resistor, LED, and Charger Adaptor.
 
-Can a Vision Transformer (ViT) achieve higher classification performance than a ResNet50 baseline on the ETID-v2 dataset while maintaining robustness under realistic image perturbations?
+The experiments use fixed training, validation, and test partitions to support reproducible evaluation.
 
----
+Models
+ResNet50 Baseline
+ResNet50 was evaluated using transfer learning.
 
-# Claim Statement
+Vision Transformer
+The main architecture is ViT-B/16, initialized from:
 
-We hypothesize that a Vision Transformer (ViT-B/16) based electronic waste assessment system can outperform a ResNet50 baseline in terms of Accuracy and Macro-F1 score while maintaining strong robustness under image perturbations such as noise and rotation.
+google/vit-base-patch16-224
 
----
+Corrected Architecture Comparison
+Both models were evaluated on the same 2,109-image held-out test set.
 
-# Dataset
+Metric	ResNet50	ViT-B/16
+Accuracy	98.625%	98.767%
+Macro-Precision	98.408%	98.488%
+Macro-Recall	98.039%	98.436%
+Macro-F1	98.207%	98.440%
+Correct predictions	2,080	2,083
+ViT-B/16 achieved slightly higher point estimates than ResNet50.
 
-## E-Tadweer Image Dataset Version 2 (ETID-v2)
+However, the observed improvements were small.
 
-Dataset Statistics:
+Statistical Comparison
+A paired comparison was conducted using an exact McNemar test and a 5,000-sample paired bootstrap.
 
-- Total Images: 14,055
-- Total Classes: 23
+Statistical measure	Result
+Exact McNemar p-value	0.735879
+Accuracy difference	+0.142 percentage points
+Accuracy 95% bootstrap CI	[-0.379, +0.711] pp
+Macro-F1 difference	+0.233 percentage points
+Macro-F1 95% bootstrap CI	[-0.634, +1.075] pp
+Both confidence intervals include zero.
 
-Example Categories:
+Therefore, the experiment demonstrates a small observed ViT-B/16 advantage but does not establish statistically significant architectural superiority.
 
-- Battery
-- Laptop
-- Mobile
-- Mouse
-- Keyboard
-- PCB
-- Capacitor
-- Headphone
-- Resistor
-- Charger Adaptor
-- LED
-- And additional electronic waste categories
+Corrected Data-Scale Study
+ViT-B/16 was trained using nested, class-stratified subsets of the fixed ETID-v2 training split.
 
----
+The 25%, 50%, and 75% experiments were executed on NJIT Wulver using SLURM batch jobs.
 
-# Models
+The 100% result comes from the earlier Kaggle experiment.
 
-## Baseline Model
+Data-Scale Results
+Training fraction	Images	Test Accuracy	Test Macro-F1
+25%	2,452	95.69%	94.68%
+50%	4,915	97.96%	97.75%
+75%	7,371	98.01%	97.68%
+100% (Kaggle)	9,838	98.77%	98.44%
+Held-out Accuracy increased across the evaluated training-data fractions.
 
-ResNet50 (Transfer Learning)
+Macro-F1 improved substantially overall but was not strictly monotonic.
 
-## Main Model
+A small Macro-F1 decrease occurred between the 50% and 75% configurations.
 
-Vision Transformer (ViT-B/16)
+The 100% reference was obtained in a different execution environment, and full training-protocol equivalence has not yet been established.
 
----
+Data-Scale Performance Figure
+ETID-v2 Data-Scale Performance
 
-# Experiments
+Additional figures:
 
-## 1. Baseline Comparison
+Accuracy by training fraction
+Macro-F1 by training fraction
+Wulver Batch Execution
+The corrected data-scale experiments were executed using SLURM job array:
 
-Compare:
+1773077
 
-- ResNet50
-- Vision Transformer (ViT)
+Task	Training fraction	Status
+0	25%	COMPLETED
+1	50%	COMPLETED
+2	75%	COMPLETED
+All three tasks completed with exit code 0:0.
 
-Metrics:
+Reproducibility Files
+Wulver experiment directory
+Training script
+SLURM array script
+Training indices
+Experiment configuration
+Experiment results
+SLURM execution logs
+Data-scale summary
+Robustness Study
+The project also investigates robustness under image perturbations.
 
-- Accuracy
-- Precision
-- Recall
-- Macro-F1
+Gaussian Noise
+Noise level 0.05
+Noise level 0.10
+Noise level 0.20
+Rotation
+15 degrees
+30 degrees
+45 degrees
+Robustness artifacts are maintained separately under:
 
----
+experiments/robustness/
 
-## 2. Robustness Study
-
-Evaluate model performance under:
-
-### Gaussian Noise
-
-- Noise Level 0.05
-- Noise Level 0.10
-- Noise Level 0.20
-
-### Rotation
-
-- 15°
-- 30°
-- 45°
-
----
-
-## 3. Data Scale Sweep
-
-Train using:
-
-- 25% of training data
-- 50% of training data
-- 75% of training data
-- 100% of training data
-
----
-
-# Current Results
-
-## ResNet50 Baseline
-
-Best Validation Accuracy:
-
-**98.62%**
-
-Classification Performance:
-
-| Metric | Score |
-|----------|----------|
-| Accuracy | 97.34% |
-| Precision | 97.42% |
-| Recall | 96.76% |
-| Macro-F1 | 97.04% |
-
-The model achieved strong performance across 23 electronic waste categories and serves as the baseline for Vision Transformer experiments.
-
-# Repository Structure
-
-```text
-report/
-    Final report and project documentation
-
+Repository Structure
+README.md
 src/
-    Training, evaluation, and model code
-
-src/models/
-    ResNet50 and ViT implementations
-
 experiments/
-    Experimental results and analysis
-
+    baseline/
+    data_scale/
+    results/
+        figures/
+        summary/
+    robustness/
+    vit/
+    wulver/
+        data_scale/
+            config/
+            indices/
+            results/
+            logs/
+report/
 demo/
-    Demonstration notebooks
+Interpretation
+The corrected architecture comparison found slightly higher ViT-B/16 Accuracy and Macro-F1 than ResNet50, but paired statistical analysis did not establish a reliable architecture-level advantage.
 
-```
+The data-scale experiments showed a positive overall relationship between training-data availability and held-out classification performance.
 
----
+Accuracy increased across the evaluated fractions, while Macro-F1 exhibited a small non-monotonic change.
 
-# Future Work
+Future Work
+Future work includes:
 
-- Vision Transformer Training
-- Robustness Evaluation
-- Data Scale Sweep
-- Comparative Analysis
-- Circular Economy Decision Support Layer
-
----
-
-# Author
-
+Repeated training across multiple random seeds.
+Additional robustness evaluation.
+Further investigation of class-level errors.
+Verification of full protocol equivalence across execution environments.
+Development of a circular-economy decision-support layer.
+Author
 Mathany Elhassan
 
 DS677 Deep Learning
-
 New Jersey Institute of Technology (NJIT)
-
----
-
-
-
