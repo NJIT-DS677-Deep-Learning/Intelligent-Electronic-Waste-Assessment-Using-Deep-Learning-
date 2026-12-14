@@ -1,0 +1,15 @@
+{
+  "comparison": "ViT minus ResNet50",
+  "bootstrap_samples": 5000,
+  "seed": 42,
+  "accuracy_difference": -0.0009483167377903889,
+  "accuracy_ci_95": [
+    -0.00616405879563775,
+    0.004267425320056861
+  ],
+  "macro_f1_difference": 0.0047280987548740105,
+  "macro_f1_ci_95": [
+    -0.002563665452702704,
+    0.013091106555787567
+  ]
+}
