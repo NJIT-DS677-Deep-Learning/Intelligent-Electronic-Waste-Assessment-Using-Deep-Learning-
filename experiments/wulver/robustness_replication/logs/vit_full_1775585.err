@@ -1,0 +1,11 @@
+/home/moe/.bash_profile: line 9: cd: /course/2026/summer/ds/677/ikoutis/YOUR_UCID: Permission denied
+[transformers] You passed `num_labels=23` which is incompatible to the `id2label` map of length `1000`.
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 37/200 [00:00<00:00, 267.59it/s]Loading weights:  36%|███▌      | 71/200 [00:01<00:02, 59.54it/s] Loading weights: 100%|██████████| 200/200 [00:01<00:00, 189.84it/s]
+[transformers] [1mViTForImageClassification LOAD REPORT[0m from: google/vit-base-patch16-224
+Key               | Status   |                                                                                           
+------------------+----------+-------------------------------------------------------------------------------------------
+classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([1000]) vs model:torch.Size([23])          
+classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([1000, 768]) vs model:torch.Size([23, 768])
+
+Notes:
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.

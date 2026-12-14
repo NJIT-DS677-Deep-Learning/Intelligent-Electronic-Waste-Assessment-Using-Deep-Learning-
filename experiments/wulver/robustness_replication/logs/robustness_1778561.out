@@ -1,0 +1,5 @@
+CLEAN PREDICTIONS MATCH: resnet50
+{"model": "resnet50", "condition": "clean", "level": 0, "samples": 2109, "accuracy": 0.9881460407776197, "precision_macro": 0.9818780117517404, "recall_macro": 0.9797304470246132, "macro_f1": 0.9806909827393874}
+CLEAN PREDICTIONS MATCH: vit
+{"model": "vit", "condition": "clean", "level": 0, "samples": 2109, "accuracy": 0.9871977240398293, "precision_macro": 0.9893185238244299, "recall_macro": 0.9817907842364133, "macro_f1": 0.9854190814942614}
+ROBUSTNESS EVALUATION COMPLETED

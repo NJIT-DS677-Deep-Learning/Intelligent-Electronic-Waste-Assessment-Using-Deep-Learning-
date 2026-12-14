@@ -1,0 +1,208 @@
+==================================================
+ETID-v2 ViT-B/16 Full-Data Replication
+==================================================
+Host: n0802
+Job ID: 1775585
+Dataset: /course/2026/fall/ds/677/ikoutis/moe/dataset/ETID_v2/ETID_v2
+Python 3.11.18
+Sat Dec 12 23:29:07 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:3B:00.0 Off |                   On |
+| N/A   30C    P0             32W /  250W |     249MiB /  40960MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-PCIE-40GB          On  |   00000000:D8:00.0 Off |                   On |
+| N/A   31C    P0             31W /  250W |     249MiB /  40960MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| MIG devices:                                                                            |
++------------------+----------------------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |              Shared Memory-Usage |        Vol|        Shared         |
+|      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
+|                  |                                  |        ECC|                       |
+|==================+==================================+===========+=======================|
+|  0    3   0   0  |              71MiB /  9984MiB    | 28      0 |  2   0    1    0    0 |
+|                  |               0MiB /  6105MiB    |           |                       |
++------------------+----------------------------------+-----------+-----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+{
+  "status": "starting",
+  "percentage": 100,
+  "host": "n0802",
+  "gpu": "NVIDIA A100-PCIE-40GB MIG 2g.10gb",
+  "slurm_job_id": "1775585",
+  "slurm_array_task_id": ""
+}
+{
+  "epoch": 1,
+  "learning_rate": 2e-05,
+  "train_loss": 1.0617497780624021,
+  "train_accuracy": 0.7848139865826388,
+  "validation_loss": 0.294740474314572,
+  "validation_accuracy": 0.9468690702087287,
+  "validation_precision_macro": 0.9347180951466784,
+  "validation_recall_macro": 0.9490969738468756,
+  "validation_macro_f1": 0.9384550378379621,
+  "epoch_seconds": 168.24195289611816
+}
+{
+  "epoch": 2,
+  "learning_rate": 1.9510565162951538e-05,
+  "train_loss": 0.12741083198142358,
+  "train_accuracy": 0.9797723114454158,
+  "validation_loss": 0.1270184209269862,
+  "validation_accuracy": 0.9734345351043643,
+  "validation_precision_macro": 0.9691356319564193,
+  "validation_recall_macro": 0.9742306578712009,
+  "validation_macro_f1": 0.9713896419848215,
+  "epoch_seconds": 154.82876825332642
+}
+{
+  "epoch": 3,
+  "learning_rate": 1.8090169943749477e-05,
+  "train_loss": 0.04190638643398072,
+  "train_accuracy": 0.994409432811547,
+  "validation_loss": 0.09858061991052339,
+  "validation_accuracy": 0.9810246679316889,
+  "validation_precision_macro": 0.9785701108161632,
+  "validation_recall_macro": 0.9763054009405446,
+  "validation_macro_f1": 0.977298772221656,
+  "epoch_seconds": 151.40894222259521
+}
+{
+  "epoch": 4,
+  "learning_rate": 1.5877852522924733e-05,
+  "train_loss": 0.020280025200586985,
+  "train_accuracy": 0.9984752998576947,
+  "validation_loss": 0.08127022533195069,
+  "validation_accuracy": 0.9824478178368121,
+  "validation_precision_macro": 0.9811271239546795,
+  "validation_recall_macro": 0.9797600933499382,
+  "validation_macro_f1": 0.9803170208262818,
+  "epoch_seconds": 151.265620470047
+}
+{
+  "epoch": 5,
+  "learning_rate": 1.3090169943749475e-05,
+  "train_loss": 0.01219989292421663,
+  "train_accuracy": 0.9990851799146168,
+  "validation_loss": 0.07336619453578905,
+  "validation_accuracy": 0.9829222011385199,
+  "validation_precision_macro": 0.9797138218619411,
+  "validation_recall_macro": 0.978192331751078,
+  "validation_macro_f1": 0.978810741422256,
+  "epoch_seconds": 148.5621509552002
+}
+{
+  "epoch": 6,
+  "learning_rate": 1e-05,
+  "train_loss": 0.008530009358590815,
+  "train_accuracy": 0.999695059971539,
+  "validation_loss": 0.06826042836316397,
+  "validation_accuracy": 0.9857685009487666,
+  "validation_precision_macro": 0.986676260596694,
+  "validation_recall_macro": 0.9811254407049219,
+  "validation_macro_f1": 0.9837188586872926,
+  "epoch_seconds": 147.69050574302673
+}
+{
+  "epoch": 7,
+  "learning_rate": 6.909830056250527e-06,
+  "train_loss": 0.006702459126186064,
+  "train_accuracy": 0.999695059971539,
+  "validation_loss": 0.0679285058157918,
+  "validation_accuracy": 0.9857685009487666,
+  "validation_precision_macro": 0.9841506981448399,
+  "validation_recall_macro": 0.98165403730476,
+  "validation_macro_f1": 0.9827908975760483,
+  "epoch_seconds": 149.68053007125854
+}
+{
+  "epoch": 8,
+  "learning_rate": 4.12214747707527e-06,
+  "train_loss": 0.005277042945971496,
+  "train_accuracy": 0.9998983533238464,
+  "validation_loss": 0.06796671245494536,
+  "validation_accuracy": 0.9848197343453511,
+  "validation_precision_macro": 0.9862842332936128,
+  "validation_recall_macro": 0.9802844904578853,
+  "validation_macro_f1": 0.9830979726509316,
+  "epoch_seconds": 154.29737448692322
+}
+{
+  "epoch": 9,
+  "learning_rate": 1.9098300562505266e-06,
+  "train_loss": 0.005228143918374752,
+  "train_accuracy": 0.999695059971539,
+  "validation_loss": 0.06867470584838055,
+  "validation_accuracy": 0.9848197343453511,
+  "validation_precision_macro": 0.9850381097349075,
+  "validation_recall_macro": 0.980534082175138,
+  "validation_macro_f1": 0.9825851274796537,
+  "epoch_seconds": 157.01758813858032
+}
+{
+  "epoch": 10,
+  "learning_rate": 4.894348370484647e-07,
+  "train_loss": 0.004856671395842807,
+  "train_accuracy": 0.9998983533238464,
+  "validation_loss": 0.06830728414205152,
+  "validation_accuracy": 0.9848197343453511,
+  "validation_precision_macro": 0.9850381097349075,
+  "validation_recall_macro": 0.980534082175138,
+  "validation_macro_f1": 0.9825851274796537,
+  "epoch_seconds": 158.19856333732605
+}
+===========================================================================
+DATA-SCALE EXPERIMENT COMPLETED
+===========================================================================
+{
+  "status": "completed",
+  "training_percentage": 100,
+  "training_samples": 9838,
+  "validation_samples": 2108,
+  "test_samples": 2109,
+  "epochs": 10,
+  "best_epoch": 6,
+  "best_validation_accuracy": 0.9857685009487666,
+  "best_validation_macro_f1": 0.9837188586872926,
+  "test_loss": 0.07253981813534055,
+  "test_accuracy": 0.9871977240398293,
+  "test_precision_macro": 0.9893185238244299,
+  "test_recall_macro": 0.9817907842364133,
+  "test_macro_f1": 0.9854190814942614,
+  "correct_test_predictions": 2082,
+  "incorrect_test_predictions": 27,
+  "total_parameters": 85816343,
+  "batch_size": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "model_name": "google/vit-base-patch16-224",
+  "selection_metric": "validation_macro_f1",
+  "elapsed_minutes": 31.934264540672302,
+  "hostname": "n0802",
+  "slurm_job_id": "1775585",
+  "slurm_array_task_id": "",
+  "gpu_name": "NVIDIA A100-PCIE-40GB MIG 2g.10gb",
+  "python_version": "3.11.18",
+  "pytorch_version": "2.15.0+cu132",
+  "torchvision_version": "0.29.2+cu132",
+  "transformers_version": "5.23.0"
+}
+VIT FULL-DATA REPLICATION COMPLETED SUCCESSFULLY

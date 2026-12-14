@@ -1,0 +1,166 @@
+{
+  "status": "starting",
+  "percentage": 100,
+  "host": "n0802",
+  "gpu": "NVIDIA A100-PCIE-40GB MIG 2g.10gb",
+  "slurm_job_id": "1778371",
+  "slurm_array_task_id": ""
+}
+{
+  "epoch": 1,
+  "learning_rate": 0.0001,
+  "train_loss": 0.787448458026691,
+  "train_accuracy": 0.8230331368164261,
+  "validation_loss": 0.09564750430932308,
+  "validation_accuracy": 0.9710626185958254,
+  "validation_precision_macro": 0.9607706533503687,
+  "validation_recall_macro": 0.9805217798329184,
+  "validation_macro_f1": 0.9697814667081326,
+  "epoch_seconds": 146.55961537361145
+}
+{
+  "epoch": 2,
+  "learning_rate": 9.755282581475769e-05,
+  "train_loss": 0.0885534296253392,
+  "train_accuracy": 0.9711323439723522,
+  "validation_loss": 0.0944357364945665,
+  "validation_accuracy": 0.9748576850094877,
+  "validation_precision_macro": 0.9616316040767215,
+  "validation_recall_macro": 0.9809882693166763,
+  "validation_macro_f1": 0.9699602520466892,
+  "epoch_seconds": 139.06083798408508
+}
+{
+  "epoch": 3,
+  "learning_rate": 9.045084971874737e-05,
+  "train_loss": 0.04226904781166071,
+  "train_accuracy": 0.9866842854238667,
+  "validation_loss": 0.05384686670532941,
+  "validation_accuracy": 0.9843453510436433,
+  "validation_precision_macro": 0.9796685733761628,
+  "validation_recall_macro": 0.9826635275888268,
+  "validation_macro_f1": 0.9808507400839339,
+  "epoch_seconds": 133.4760959148407
+}
+{
+  "epoch": 4,
+  "learning_rate": 7.938926261462366e-05,
+  "train_loss": 0.02896214351641148,
+  "train_accuracy": 0.9890221589754015,
+  "validation_loss": 0.051038578352351906,
+  "validation_accuracy": 0.9881404174573055,
+  "validation_precision_macro": 0.9887704696979671,
+  "validation_recall_macro": 0.9866749465037706,
+  "validation_macro_f1": 0.9875743948803092,
+  "epoch_seconds": 135.89295196533203
+}
+{
+  "epoch": 5,
+  "learning_rate": 6.545084971874737e-05,
+  "train_loss": 0.016173919241664874,
+  "train_accuracy": 0.9936979060784712,
+  "validation_loss": 0.057112706889640506,
+  "validation_accuracy": 0.9905123339658444,
+  "validation_precision_macro": 0.9916876294207393,
+  "validation_recall_macro": 0.989123144733429,
+  "validation_macro_f1": 0.9902851844698393,
+  "epoch_seconds": 145.29943752288818
+}
+{
+  "epoch": 6,
+  "learning_rate": 4.9999999999999996e-05,
+  "train_loss": 0.011871641167116899,
+  "train_accuracy": 0.9965440130107746,
+  "validation_loss": 0.044149708769777245,
+  "validation_accuracy": 0.9919354838709677,
+  "validation_precision_macro": 0.9919657880317622,
+  "validation_recall_macro": 0.9886526639448858,
+  "validation_macro_f1": 0.990132714236856,
+  "epoch_seconds": 134.25133848190308
+}
+{
+  "epoch": 7,
+  "learning_rate": 3.454915028125263e-05,
+  "train_loss": 0.006685836326511144,
+  "train_accuracy": 0.9981703598292336,
+  "validation_loss": 0.04312932605994777,
+  "validation_accuracy": 0.9905123339658444,
+  "validation_precision_macro": 0.9906972263452968,
+  "validation_recall_macro": 0.9897267941014742,
+  "validation_macro_f1": 0.9900964706529211,
+  "epoch_seconds": 135.0833122730255
+}
+{
+  "epoch": 8,
+  "learning_rate": 2.0610737385376345e-05,
+  "train_loss": 0.004711821588492019,
+  "train_accuracy": 0.9984752998576947,
+  "validation_loss": 0.036878124907068495,
+  "validation_accuracy": 0.9924098671726755,
+  "validation_precision_macro": 0.9921261475445876,
+  "validation_recall_macro": 0.9893919274201693,
+  "validation_macro_f1": 0.9906754271328923,
+  "epoch_seconds": 135.39961981773376
+}
+{
+  "epoch": 9,
+  "learning_rate": 9.549150281252631e-06,
+  "train_loss": 0.003839984976272469,
+  "train_accuracy": 0.9987802398861557,
+  "validation_loss": 0.03722840162087762,
+  "validation_accuracy": 0.9928842504743833,
+  "validation_precision_macro": 0.9925089753359895,
+  "validation_recall_macro": 0.9910022333783014,
+  "validation_macro_f1": 0.9916533972001662,
+  "epoch_seconds": 136.426739692688
+}
+{
+  "epoch": 10,
+  "learning_rate": 2.447174185242323e-06,
+  "train_loss": 0.0035278708624787375,
+  "train_accuracy": 0.9990851799146168,
+  "validation_loss": 0.04125531224897962,
+  "validation_accuracy": 0.9943074003795066,
+  "validation_precision_macro": 0.9944404352670296,
+  "validation_recall_macro": 0.9918452493154987,
+  "validation_macro_f1": 0.9930582485949171,
+  "epoch_seconds": 139.09544372558594
+}
+===========================================================================
+RESNET50 FULL-DATA REPLICATION COMPLETED
+===========================================================================
+{
+  "status": "completed",
+  "training_percentage": 100,
+  "training_samples": 9838,
+  "validation_samples": 2108,
+  "test_samples": 2109,
+  "epochs": 10,
+  "best_epoch": 10,
+  "best_validation_accuracy": 0.9943074003795066,
+  "best_validation_macro_f1": 0.9930582485949171,
+  "test_loss": 0.07090194294726605,
+  "test_accuracy": 0.9881460407776197,
+  "test_precision_macro": 0.9818780117517404,
+  "test_recall_macro": 0.9797304470246132,
+  "test_macro_f1": 0.9806909827393874,
+  "correct_test_predictions": 2084,
+  "incorrect_test_predictions": 25,
+  "total_parameters": 23555159,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "model_name": "torchvision/resnet50-imagenet1k-v2",
+  "selection_metric": "validation_macro_f1",
+  "elapsed_minutes": 28.328001256783804,
+  "hostname": "n0802",
+  "slurm_job_id": "1778371",
+  "slurm_array_task_id": "",
+  "gpu_name": "NVIDIA A100-PCIE-40GB MIG 2g.10gb",
+  "python_version": "3.11.18",
+  "pytorch_version": "2.15.0+cu132",
+  "torchvision_version": "0.29.2+cu132",
+  "pretrained_weights": "ResNet50_Weights.IMAGENET1K_V2"
+}
+RESNET50 FULL-DATA REPLICATION COMPLETED SUCCESSFULLY
