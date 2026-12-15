@@ -90,3 +90,38 @@ demonstration of electronic component classification.
 
 It is not a validated automated recycling or
 hazardous-material assessment system.
+## Demonstration Status
+
+**Status: Proposed Prototype — Not Implemented**
+
+The final project includes completed model training,
+statistical evaluation, data-scale experiments,
+and robustness testing.
+
+An interactive classification application has not
+yet been implemented.
+
+## Proposed Workflow
+
+1. Upload an electronic component image.
+2. Select ResNet50 or ViT-B/16.
+3. Apply the model-specific preprocessing.
+4. Load the trained checkpoint.
+5. Generate a classification prediction.
+6. Display the predicted category and confidence score.
+
+## Safety and Limitations
+
+The proposed demo is intended for educational
+image classification.
+
+It is not a validated recycling decision system.
+
+Human review is required for safety-sensitive decisions.
+
+## Completed Experimental Evidence
+
+- [Wulver Experiments](../experiments/wulver/)
+- [Robustness Replication](../experiments/wulver/robustness_replication/)
+- [Research Figures](../experiments/results/figures/)
+- [Final Report](../report/final/)
