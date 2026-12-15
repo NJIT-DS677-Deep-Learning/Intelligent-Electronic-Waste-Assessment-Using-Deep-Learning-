@@ -1,0 +1,2110 @@
+prediction_position,sample_index,relative_path,true_label_id,true_label_name,predicted_label_id,predicted_label_name,confidence,correct
+0,10552,Mouse/mouse_1022.jpg,15,Mouse,15,Mouse,0.9998100399971008,True
+1,1905,Capacitor/capacitor_0159.jpg,3,Capacitor,3,Capacitor,0.9967407584190369,True
+2,12503,Resistor/resistor_0012.jpg,19,Resistor,19,Resistor,0.9996228218078613,True
+3,4486,Diode/diode_0301.jpg,6,Diode,6,Diode,0.9990981817245483,True
+4,1019,Battery/battery_1020.jpg,0,Battery,0,Battery,0.9976436495780945,True
+5,1059,Battery/battery_1060.jpg,0,Battery,13,Light Bulb,0.7527906894683838,False
+6,10385,Mouse/mouse_0855.jpg,15,Mouse,15,Mouse,0.9990665316581726,True
+7,10760,PCB/pcb_0138.jpg,16,PCB,16,PCB,0.9998040795326233,True
+8,12861,Resistor/resistor_0370.jpg,19,Resistor,19,Resistor,0.999731719493866,True
+9,2376,Capacitor/capacitor_0630.jpg,3,Capacitor,3,Capacitor,0.9974372386932373,True
+10,9006,Mobile/mobile_0596.jpg,14,Mobile,14,Mobile,0.9999662637710571,True
+11,13615,Transistor/transistor_0178.jpg,21,Transistor,3,Capacitor,0.469448447227478,False
+12,8777,Mobile/mobile_0367.jpg,14,Mobile,14,Mobile,0.999671459197998,True
+13,7757,Laptop/laptop_0072.jpg,12,Laptop,12,Laptop,0.8730475306510925,True
+14,2993,Capacitor/capacitor_1247.jpg,3,Capacitor,3,Capacitor,0.9999271631240845,True
+15,7627,LED/led_0939.jpg,11,LED,11,LED,0.9995929598808289,True
+16,13858,Variable Resistor/variable_resistor_0056.jpg,22,Variable Resistor,22,Variable Resistor,0.9998824596405029,True
+17,9794,Mouse/mouse_0264.jpg,15,Mouse,15,Mouse,0.9999210834503174,True
+18,2150,Capacitor/capacitor_0404.jpg,3,Capacitor,3,Capacitor,0.9990648627281189,True
+19,13963,Variable Resistor/variable_resistor_0161.jpg,22,Variable Resistor,22,Variable Resistor,0.9999681711196899,True
+20,6698,LED/led_0010.jpg,11,LED,11,LED,0.9992376565933228,True
+21,3139,Charger Adaptor/charger_adaptor_0081.jpg,4,Charger Adaptor,4,Charger Adaptor,0.998257577419281,True
+22,7724,Laptop/laptop_0039.jpg,12,Laptop,12,Laptop,0.9999310970306396,True
+23,7787,Laptop/laptop_0102.jpg,12,Laptop,12,Laptop,0.9994340538978577,True
+24,217,Battery/battery_0218.jpg,0,Battery,0,Battery,0.9998345375061035,True
+25,4692,Flashdrive/flashdrive_0100.jpg,7,Flashdrive,7,Flashdrive,0.9999909400939941,True
+26,6757,LED/led_0069.jpg,11,LED,11,LED,0.9998286962509155,True
+27,2740,Capacitor/capacitor_0994.jpg,3,Capacitor,3,Capacitor,0.9998131394386292,True
+28,935,Battery/battery_0936.jpg,0,Battery,0,Battery,0.9998871088027954,True
+29,4605,Flashdrive/flashdrive_0013.jpg,7,Flashdrive,3,Capacitor,0.5264520645141602,False
+30,12935,Resistor/resistor_0444.jpg,19,Resistor,19,Resistor,0.93790602684021,True
+31,13689,Transistor/transistor_0252.jpg,21,Transistor,21,Transistor,0.9988577365875244,True
+32,13037,Resistor/resistor_0546.jpg,19,Resistor,19,Resistor,0.9967085123062134,True
+33,7124,LED/led_0436.jpg,11,LED,11,LED,0.9971131086349487,True
+34,9458,Mobile/mobile_1048.jpg,14,Mobile,14,Mobile,0.9991558790206909,True
+35,4711,Flashdrive/flashdrive_0119.jpg,7,Flashdrive,7,Flashdrive,0.9999951124191284,True
+36,5725,Headphone/headphone_0945.jpg,8,Headphone,8,Headphone,0.9995496869087219,True
+37,9000,Mobile/mobile_0590.jpg,14,Mobile,14,Mobile,0.9713139533996582,True
+38,658,Battery/battery_0659.jpg,0,Battery,0,Battery,0.9997714161872864,True
+39,4322,Diode/diode_0137.jpg,6,Diode,6,Diode,0.9998817443847656,True
+40,1723,Cable/cable_0158.jpg,2,Cable,13,Light Bulb,0.7768298983573914,False
+41,11125,PCB/pcb_0503.jpg,16,PCB,16,PCB,0.9998284578323364,True
+42,14009,Variable Resistor/variable_resistor_0207.jpg,22,Variable Resistor,22,Variable Resistor,0.9998131394386292,True
+43,7026,LED/led_0338.jpg,11,LED,11,LED,0.999528169631958,True
+44,4308,Diode/diode_0123.jpg,6,Diode,6,Diode,0.9997064471244812,True
+45,11151,PCB/pcb_0529.jpg,16,PCB,16,PCB,0.9998629093170166,True
+46,8931,Mobile/mobile_0521.jpg,14,Mobile,14,Mobile,0.9984973669052124,True
+47,6522,Keyboard/keyboard_0520.jpg,10,Keyboard,10,Keyboard,0.9996787309646606,True
+48,13045,Resistor/resistor_0554.jpg,19,Resistor,19,Resistor,0.9993835687637329,True
+49,7874,Laptop/laptop_0189.jpg,12,Laptop,12,Laptop,0.9999585151672363,True
+50,3950,Charger Adaptor/charger_adaptor_0892.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997889399528503,True
+51,6247,Keyboard/keyboard_0245.jpg,10,Keyboard,10,Keyboard,0.9892345666885376,True
+52,13792,Transistor/transistor_0355.jpg,21,Transistor,21,Transistor,0.9998774528503418,True
+53,1069,Battery/battery_1070.jpg,0,Battery,0,Battery,0.9997819066047668,True
+54,10057,Mouse/mouse_0527.jpg,15,Mouse,15,Mouse,0.9996238946914673,True
+55,11239,PCB/pcb_0617.jpg,16,PCB,16,PCB,0.9998227953910828,True
+56,3724,Charger Adaptor/charger_adaptor_0666.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9993225336074829,True
+57,3135,Charger Adaptor/charger_adaptor_0077.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997038245201111,True
+58,11698,PCB/pcb_1076.jpg,16,PCB,16,PCB,0.9998646974563599,True
+59,4822,Headphone/headphone_0042.jpg,8,Headphone,8,Headphone,0.9996206760406494,True
+60,6837,LED/led_0149.jpg,11,LED,11,LED,0.9994158744812012,True
+61,13443,Transistor/transistor_0006.jpg,21,Transistor,21,Transistor,0.9993919134140015,True
+62,1409,Battery/battery_1410.jpg,0,Battery,0,Battery,0.9995991587638855,True
+63,8279,Light Bulb/light_bulb_0070.jpg,13,Light Bulb,13,Light Bulb,0.9999275207519531,True
+64,4586,Diode/diode_0401.jpg,6,Diode,6,Diode,0.9996451139450073,True
+65,8309,Light Bulb/light_bulb_0100.jpg,13,Light Bulb,13,Light Bulb,0.9999076128005981,True
+66,12971,Resistor/resistor_0480.jpg,19,Resistor,19,Resistor,0.9999511241912842,True
+67,2047,Capacitor/capacitor_0301.jpg,3,Capacitor,3,Capacitor,0.9996119141578674,True
+68,12450,Remote/remote_0528.jpg,18,Remote,18,Remote,0.9997747540473938,True
+69,12966,Resistor/resistor_0475.jpg,19,Resistor,19,Resistor,0.9995856881141663,True
+70,641,Battery/battery_0642.jpg,0,Battery,0,Battery,0.998406708240509,True
+71,4886,Headphone/headphone_0106.jpg,8,Headphone,8,Headphone,0.9998779296875,True
+72,2331,Capacitor/capacitor_0585.jpg,3,Capacitor,3,Capacitor,0.9996517896652222,True
+73,3747,Charger Adaptor/charger_adaptor_0689.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9837071299552917,True
+74,2887,Capacitor/capacitor_1141.jpg,3,Capacitor,3,Capacitor,0.9991681575775146,True
+75,4100,Digital Oscilloscope/digital_oscilloscope_0112.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999957084655762,True
+76,7871,Laptop/laptop_0186.jpg,12,Laptop,12,Laptop,0.999868631362915,True
+77,5766,Headphone/headphone_0986.jpg,8,Headphone,8,Headphone,0.9989481568336487,True
+78,1274,Battery/battery_1275.jpg,0,Battery,0,Battery,0.998961329460144,True
+79,3506,Charger Adaptor/charger_adaptor_0448.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9987731575965881,True
+80,2263,Capacitor/capacitor_0517.jpg,3,Capacitor,3,Capacitor,0.9996930360794067,True
+81,546,Battery/battery_0547.jpg,0,Battery,0,Battery,0.9904701709747314,True
+82,3913,Charger Adaptor/charger_adaptor_0855.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9819967150688171,True
+83,6770,LED/led_0082.jpg,11,LED,11,LED,0.9998059868812561,True
+84,9859,Mouse/mouse_0329.jpg,15,Mouse,15,Mouse,0.9986289739608765,True
+85,3237,Charger Adaptor/charger_adaptor_0179.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999185800552368,True
+86,1420,Battery/battery_1421.jpg,0,Battery,0,Battery,0.5093911290168762,True
+87,1062,Battery/battery_1063.jpg,0,Battery,0,Battery,0.999527096748352,True
+88,7722,Laptop/laptop_0037.jpg,12,Laptop,12,Laptop,0.9998836517333984,True
+89,5492,Headphone/headphone_0712.jpg,8,Headphone,8,Headphone,0.9994275569915771,True
+90,4447,Diode/diode_0262.jpg,6,Diode,6,Diode,0.9984925985336304,True
+91,8434,Mobile/mobile_0024.jpg,14,Mobile,14,Mobile,0.9890754222869873,True
+92,4027,Digital Oscilloscope/digital_oscilloscope_0039.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999877214431763,True
+93,4114,Digital Oscilloscope/digital_oscilloscope_0126.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.999975323677063,True
+94,2693,Capacitor/capacitor_0947.jpg,3,Capacitor,3,Capacitor,0.9996649026870728,True
+95,1294,Battery/battery_1295.jpg,0,Battery,0,Battery,0.999267041683197,True
+96,12332,Remote/remote_0410.jpg,18,Remote,18,Remote,0.9994327425956726,True
+97,7895,Laptop/laptop_0210.jpg,12,Laptop,14,Mobile,0.960768461227417,False
+98,758,Battery/battery_0759.jpg,0,Battery,0,Battery,0.9939404726028442,True
+99,9487,Mobile/mobile_1077.jpg,14,Mobile,14,Mobile,0.9995427131652832,True
+100,1483,Blood Pressure Monitor/blood_pressure_monitor_0061.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999836683273315,True
+101,2917,Capacitor/capacitor_1171.jpg,3,Capacitor,3,Capacitor,0.9993639588356018,True
+102,12294,Remote/remote_0372.jpg,18,Remote,18,Remote,0.9999699592590332,True
+103,13218,Resistor/resistor_0727.jpg,19,Resistor,19,Resistor,0.999790370464325,True
+104,6759,LED/led_0071.jpg,11,LED,11,LED,0.9943707585334778,True
+105,17,Battery/battery_0018.jpg,0,Battery,0,Battery,0.9994668364524841,True
+106,11585,PCB/pcb_0963.jpg,16,PCB,16,PCB,0.9998433589935303,True
+107,7905,Laptop/laptop_0220.jpg,12,Laptop,12,Laptop,0.9999574422836304,True
+108,1615,Cable/cable_0050.jpg,2,Cable,2,Cable,0.9997137188911438,True
+109,12876,Resistor/resistor_0385.jpg,19,Resistor,19,Resistor,0.999711811542511,True
+110,9418,Mobile/mobile_1008.jpg,14,Mobile,14,Mobile,0.9940837025642395,True
+111,3815,Charger Adaptor/charger_adaptor_0757.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9986467957496643,True
+112,11574,PCB/pcb_0952.jpg,16,PCB,16,PCB,0.9990703463554382,True
+113,10478,Mouse/mouse_0948.jpg,15,Mouse,15,Mouse,0.9996267557144165,True
+114,5286,Headphone/headphone_0506.jpg,8,Headphone,8,Headphone,0.9998039603233337,True
+115,4372,Diode/diode_0187.jpg,6,Diode,6,Diode,0.9998873472213745,True
+116,9310,Mobile/mobile_0900.jpg,14,Mobile,14,Mobile,0.9994193315505981,True
+117,1248,Battery/battery_1249.jpg,0,Battery,0,Battery,0.9994164705276489,True
+118,11333,PCB/pcb_0711.jpg,16,PCB,16,PCB,0.9996905326843262,True
+119,3679,Charger Adaptor/charger_adaptor_0621.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995265007019043,True
+120,2841,Capacitor/capacitor_1095.jpg,3,Capacitor,3,Capacitor,0.9994780421257019,True
+121,1972,Capacitor/capacitor_0226.jpg,3,Capacitor,3,Capacitor,0.9998612403869629,True
+122,8352,Light Bulb/light_bulb_0143.jpg,13,Light Bulb,13,Light Bulb,0.9993054866790771,True
+123,6756,LED/led_0068.jpg,11,LED,11,LED,0.9956639409065247,True
+124,9071,Mobile/mobile_0661.jpg,14,Mobile,14,Mobile,0.9996823072433472,True
+125,2683,Capacitor/capacitor_0937.jpg,3,Capacitor,3,Capacitor,0.9991402626037598,True
+126,6510,Keyboard/keyboard_0508.jpg,10,Keyboard,10,Keyboard,0.9992974996566772,True
+127,6832,LED/led_0144.jpg,11,LED,11,LED,0.9996373653411865,True
+128,9886,Mouse/mouse_0356.jpg,15,Mouse,15,Mouse,0.9998437166213989,True
+129,8267,Light Bulb/light_bulb_0058.jpg,13,Light Bulb,13,Light Bulb,0.9993927478790283,True
+130,6887,LED/led_0199.jpg,11,LED,11,LED,0.9984226226806641,True
+131,9525,Mobile/mobile_1115.jpg,14,Mobile,14,Mobile,0.9990766048431396,True
+132,6818,LED/led_0130.jpg,11,LED,11,LED,0.9999649524688721,True
+133,12806,Resistor/resistor_0315.jpg,19,Resistor,19,Resistor,0.9993694424629211,True
+134,13310,Smoke Detector/smoke_detector_0011.jpg,20,Smoke Detector,20,Smoke Detector,0.9996540546417236,True
+135,4089,Digital Oscilloscope/digital_oscilloscope_0101.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9982801675796509,True
+136,7569,LED/led_0881.jpg,11,LED,11,LED,0.9994229078292847,True
+137,8881,Mobile/mobile_0471.jpg,14,Mobile,14,Mobile,0.9995200634002686,True
+138,10328,Mouse/mouse_0798.jpg,15,Mouse,15,Mouse,0.9998553991317749,True
+139,556,Battery/battery_0557.jpg,0,Battery,0,Battery,0.9985858201980591,True
+140,12309,Remote/remote_0387.jpg,18,Remote,18,Remote,0.9999712705612183,True
+141,4946,Headphone/headphone_0166.jpg,8,Headphone,8,Headphone,0.999066174030304,True
+142,5140,Headphone/headphone_0360.jpg,8,Headphone,8,Headphone,0.9997454285621643,True
+143,7499,LED/led_0811.jpg,11,LED,11,LED,0.9998272061347961,True
+144,5730,Headphone/headphone_0950.jpg,8,Headphone,8,Headphone,0.9994482398033142,True
+145,5836,Headphone/headphone_1056.jpg,8,Headphone,8,Headphone,0.9956466555595398,True
+146,11860,Photovoltaic Panel/photovoltaic_panel_0095.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999972581863403,True
+147,11977,Remote/remote_0055.jpg,18,Remote,18,Remote,0.9997662901878357,True
+148,5305,Headphone/headphone_0525.jpg,8,Headphone,8,Headphone,0.9996901750564575,True
+149,1284,Battery/battery_1285.jpg,0,Battery,0,Battery,0.9992644190788269,True
+150,4099,Digital Oscilloscope/digital_oscilloscope_0111.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999974966049194,True
+151,5204,Headphone/headphone_0424.jpg,8,Headphone,8,Headphone,0.9994701743125916,True
+152,9164,Mobile/mobile_0754.jpg,14,Mobile,14,Mobile,0.9988148212432861,True
+153,4137,Digital Oscilloscope/digital_oscilloscope_0149.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999849796295166,True
+154,3180,Charger Adaptor/charger_adaptor_0122.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998804330825806,True
+155,9206,Mobile/mobile_0796.jpg,14,Mobile,14,Mobile,0.9992848038673401,True
+156,4550,Diode/diode_0365.jpg,6,Diode,6,Diode,0.9999769926071167,True
+157,11491,PCB/pcb_0869.jpg,16,PCB,16,PCB,0.9996854066848755,True
+158,11452,PCB/pcb_0830.jpg,16,PCB,16,PCB,0.999693751335144,True
+159,10276,Mouse/mouse_0746.jpg,15,Mouse,15,Mouse,0.9993531107902527,True
+160,6345,Keyboard/keyboard_0343.jpg,10,Keyboard,10,Keyboard,0.9909132719039917,True
+161,13719,Transistor/transistor_0282.jpg,21,Transistor,21,Transistor,0.9810665845870972,True
+162,8340,Light Bulb/light_bulb_0131.jpg,13,Light Bulb,13,Light Bulb,0.9997956156730652,True
+163,9447,Mobile/mobile_1037.jpg,14,Mobile,14,Mobile,0.9974193572998047,True
+164,13962,Variable Resistor/variable_resistor_0160.jpg,22,Variable Resistor,22,Variable Resistor,0.9999526739120483,True
+165,860,Battery/battery_0861.jpg,0,Battery,0,Battery,0.9999533891677856,True
+166,13090,Resistor/resistor_0599.jpg,19,Resistor,19,Resistor,0.9985625147819519,True
+167,9540,Mouse/mouse_0010.jpg,15,Mouse,15,Mouse,0.9992703795433044,True
+168,1484,Blood Pressure Monitor/blood_pressure_monitor_0062.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999732971191406,True
+169,2751,Capacitor/capacitor_1005.jpg,3,Capacitor,3,Capacitor,0.9992146492004395,True
+170,1547,Blood Pressure Monitor/blood_pressure_monitor_0125.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9990910291671753,True
+171,6170,Keyboard/keyboard_0168.jpg,10,Keyboard,10,Keyboard,0.999930739402771,True
+172,5684,Headphone/headphone_0904.jpg,8,Headphone,8,Headphone,0.9997252821922302,True
+173,1338,Battery/battery_1339.jpg,0,Battery,0,Battery,0.9988638162612915,True
+174,6235,Keyboard/keyboard_0233.jpg,10,Keyboard,10,Keyboard,0.9999990463256836,True
+175,345,Battery/battery_0346.jpg,0,Battery,0,Battery,0.9986763596534729,True
+176,6155,Keyboard/keyboard_0153.jpg,10,Keyboard,10,Keyboard,0.9953919649124146,True
+177,12396,Remote/remote_0474.jpg,18,Remote,18,Remote,0.9998393058776855,True
+178,7498,LED/led_0810.jpg,11,LED,11,LED,0.9996763467788696,True
+179,7808,Laptop/laptop_0123.jpg,12,Laptop,12,Laptop,0.9999669790267944,True
+180,4500,Diode/diode_0315.jpg,6,Diode,6,Diode,0.9998977184295654,True
+181,10473,Mouse/mouse_0943.jpg,15,Mouse,15,Mouse,0.9997128844261169,True
+182,9226,Mobile/mobile_0816.jpg,14,Mobile,14,Mobile,0.9998328685760498,True
+183,10947,PCB/pcb_0325.jpg,16,PCB,16,PCB,0.9995033740997314,True
+184,205,Battery/battery_0206.jpg,0,Battery,0,Battery,0.9998507499694824,True
+185,369,Battery/battery_0370.jpg,0,Battery,0,Battery,0.9987885355949402,True
+186,7782,Laptop/laptop_0097.jpg,12,Laptop,12,Laptop,0.9998363256454468,True
+187,4820,Headphone/headphone_0040.jpg,8,Headphone,8,Headphone,0.9934240579605103,True
+188,13828,Variable Resistor/variable_resistor_0026.jpg,22,Variable Resistor,22,Variable Resistor,0.9999878406524658,True
+189,6103,Keyboard/keyboard_0101.jpg,10,Keyboard,10,Keyboard,0.9999786615371704,True
+190,9994,Mouse/mouse_0464.jpg,15,Mouse,15,Mouse,0.9997209906578064,True
+191,10554,Mouse/mouse_1024.jpg,15,Mouse,15,Mouse,0.9994258880615234,True
+192,642,Battery/battery_0643.jpg,0,Battery,0,Battery,0.9991783499717712,True
+193,1426,Blood Pressure Monitor/blood_pressure_monitor_0004.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999896287918091,True
+194,2235,Capacitor/capacitor_0489.jpg,3,Capacitor,3,Capacitor,0.999768078327179,True
+195,12254,Remote/remote_0332.jpg,18,Remote,18,Remote,0.9990874528884888,True
+196,5854,Headphone/headphone_1074.jpg,8,Headphone,8,Headphone,0.99934321641922,True
+197,1314,Battery/battery_1315.jpg,0,Battery,0,Battery,0.9994839429855347,True
+198,4951,Headphone/headphone_0171.jpg,8,Headphone,8,Headphone,0.9973863959312439,True
+199,4508,Diode/diode_0323.jpg,6,Diode,6,Diode,0.9999163150787354,True
+200,2241,Capacitor/capacitor_0495.jpg,3,Capacitor,3,Capacitor,0.9994668364524841,True
+201,11944,Remote/remote_0022.jpg,18,Remote,14,Mobile,0.9213740825653076,False
+202,8485,Mobile/mobile_0075.jpg,14,Mobile,14,Mobile,0.9995418787002563,True
+203,7530,LED/led_0842.jpg,11,LED,11,LED,0.9996671676635742,True
+204,4061,Digital Oscilloscope/digital_oscilloscope_0073.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999929666519165,True
+205,13112,Resistor/resistor_0621.jpg,19,Resistor,19,Resistor,0.9998632669448853,True
+206,9461,Mobile/mobile_1051.jpg,14,Mobile,14,Mobile,0.999167799949646,True
+207,7612,LED/led_0924.jpg,11,LED,11,LED,0.9991538524627686,True
+208,6540,Keyboard/keyboard_0538.jpg,10,Keyboard,10,Keyboard,0.9995306730270386,True
+209,8869,Mobile/mobile_0459.jpg,14,Mobile,14,Mobile,0.9998921155929565,True
+210,2678,Capacitor/capacitor_0932.jpg,3,Capacitor,3,Capacitor,0.9996813535690308,True
+211,5273,Headphone/headphone_0493.jpg,8,Headphone,8,Headphone,0.9995512366294861,True
+212,9604,Mouse/mouse_0074.jpg,15,Mouse,15,Mouse,0.9672736525535583,True
+213,6602,Keyboard/keyboard_0600.jpg,10,Keyboard,10,Keyboard,0.9994427561759949,True
+214,1401,Battery/battery_1402.jpg,0,Battery,0,Battery,0.9935787916183472,True
+215,5737,Headphone/headphone_0957.jpg,8,Headphone,8,Headphone,0.999315619468689,True
+216,4567,Diode/diode_0382.jpg,6,Diode,6,Diode,0.999879002571106,True
+217,5739,Headphone/headphone_0959.jpg,8,Headphone,8,Headphone,0.9999300241470337,True
+218,8876,Mobile/mobile_0466.jpg,14,Mobile,14,Mobile,0.9999604225158691,True
+219,269,Battery/battery_0270.jpg,0,Battery,0,Battery,0.9996703863143921,True
+220,10648,PCB/pcb_0026.jpg,16,PCB,16,PCB,0.9998990297317505,True
+221,6689,LED/led_0001.jpg,11,LED,16,PCB,0.9365371465682983,False
+222,3563,Charger Adaptor/charger_adaptor_0505.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9987514019012451,True
+223,1699,Cable/cable_0134.jpg,2,Cable,4,Charger Adaptor,0.9757587909698486,False
+224,12693,Resistor/resistor_0202.jpg,19,Resistor,19,Resistor,0.9997166991233826,True
+225,12489,Remote/remote_0567.jpg,18,Remote,18,Remote,0.9998284578323364,True
+226,10147,Mouse/mouse_0617.jpg,15,Mouse,15,Mouse,0.9990864992141724,True
+227,8393,Light Bulb/light_bulb_0184.jpg,13,Light Bulb,13,Light Bulb,0.999993085861206,True
+228,11949,Remote/remote_0027.jpg,18,Remote,18,Remote,0.9998958110809326,True
+229,12433,Remote/remote_0511.jpg,18,Remote,18,Remote,0.999701201915741,True
+230,4484,Diode/diode_0299.jpg,6,Diode,6,Diode,0.9942439198493958,True
+231,805,Battery/battery_0806.jpg,0,Battery,0,Battery,0.999231219291687,True
+232,5107,Headphone/headphone_0327.jpg,8,Headphone,8,Headphone,0.9996359348297119,True
+233,6504,Keyboard/keyboard_0502.jpg,10,Keyboard,10,Keyboard,0.9997362494468689,True
+234,6160,Keyboard/keyboard_0158.jpg,10,Keyboard,10,Keyboard,0.998988926410675,True
+235,9110,Mobile/mobile_0700.jpg,14,Mobile,14,Mobile,0.9969269633293152,True
+236,6590,Keyboard/keyboard_0588.jpg,10,Keyboard,10,Keyboard,0.9997454285621643,True
+237,9317,Mobile/mobile_0907.jpg,14,Mobile,14,Mobile,0.9993594288825989,True
+238,2960,Capacitor/capacitor_1214.jpg,3,Capacitor,3,Capacitor,0.9995075464248657,True
+239,7754,Laptop/laptop_0069.jpg,12,Laptop,12,Laptop,0.9999792575836182,True
+240,12422,Remote/remote_0500.jpg,18,Remote,18,Remote,0.9995996356010437,True
+241,7475,LED/led_0787.jpg,11,LED,11,LED,0.9992128610610962,True
+242,9783,Mouse/mouse_0253.jpg,15,Mouse,15,Mouse,0.9998786449432373,True
+243,2055,Capacitor/capacitor_0309.jpg,3,Capacitor,3,Capacitor,0.9995703101158142,True
+244,3728,Charger Adaptor/charger_adaptor_0670.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9989709854125977,True
+245,9173,Mobile/mobile_0763.jpg,14,Mobile,14,Mobile,0.9994039535522461,True
+246,3670,Charger Adaptor/charger_adaptor_0612.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9989467263221741,True
+247,13803,Variable Resistor/variable_resistor_0001.jpg,22,Variable Resistor,16,PCB,0.9859094023704529,False
+248,13655,Transistor/transistor_0218.jpg,21,Transistor,21,Transistor,0.9976367950439453,True
+249,9672,Mouse/mouse_0142.jpg,15,Mouse,15,Mouse,0.9999322891235352,True
+250,9549,Mouse/mouse_0019.jpg,15,Mouse,15,Mouse,0.9995679259300232,True
+251,3514,Charger Adaptor/charger_adaptor_0456.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9994416832923889,True
+252,2560,Capacitor/capacitor_0814.jpg,3,Capacitor,3,Capacitor,0.9995941519737244,True
+253,8251,Light Bulb/light_bulb_0042.jpg,13,Light Bulb,13,Light Bulb,0.9999884366989136,True
+254,747,Battery/battery_0748.jpg,0,Battery,0,Battery,0.9981433153152466,True
+255,7297,LED/led_0609.jpg,11,LED,11,LED,0.9999352693557739,True
+256,3678,Charger Adaptor/charger_adaptor_0620.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992420673370361,True
+257,1701,Cable/cable_0136.jpg,2,Cable,2,Cable,0.9999682903289795,True
+258,1819,Capacitor/capacitor_0073.jpg,3,Capacitor,3,Capacitor,0.9992187023162842,True
+259,13895,Variable Resistor/variable_resistor_0093.jpg,22,Variable Resistor,22,Variable Resistor,0.9999017715454102,True
+260,12632,Resistor/resistor_0141.jpg,19,Resistor,19,Resistor,0.9968788623809814,True
+261,12967,Resistor/resistor_0476.jpg,19,Resistor,19,Resistor,0.9998070597648621,True
+262,8136,Laptop/laptop_0451.jpg,12,Laptop,12,Laptop,0.9990863800048828,True
+263,6739,LED/led_0051.jpg,11,LED,11,LED,0.8054500222206116,True
+264,11096,PCB/pcb_0474.jpg,16,PCB,16,PCB,0.999792754650116,True
+265,3931,Charger Adaptor/charger_adaptor_0873.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997017979621887,True
+266,5164,Headphone/headphone_0384.jpg,8,Headphone,8,Headphone,0.989364504814148,True
+267,2914,Capacitor/capacitor_1168.jpg,3,Capacitor,3,Capacitor,0.9994786381721497,True
+268,7478,LED/led_0790.jpg,11,LED,11,LED,0.9937250018119812,True
+269,1852,Capacitor/capacitor_0106.jpg,3,Capacitor,3,Capacitor,0.9993990659713745,True
+270,896,Battery/battery_0897.jpg,0,Battery,0,Battery,0.9996402263641357,True
+271,10167,Mouse/mouse_0637.jpg,15,Mouse,15,Mouse,0.9994518160820007,True
+272,10891,PCB/pcb_0269.jpg,16,PCB,16,PCB,0.9995182752609253,True
+273,8537,Mobile/mobile_0127.jpg,14,Mobile,14,Mobile,0.9999271631240845,True
+274,11420,PCB/pcb_0798.jpg,16,PCB,16,PCB,0.9998619556427002,True
+275,2977,Capacitor/capacitor_1231.jpg,3,Capacitor,3,Capacitor,0.9990648627281189,True
+276,12426,Remote/remote_0504.jpg,18,Remote,18,Remote,0.9998792409896851,True
+277,2835,Capacitor/capacitor_1089.jpg,3,Capacitor,3,Capacitor,0.9996340274810791,True
+278,2891,Capacitor/capacitor_1145.jpg,3,Capacitor,3,Capacitor,0.9998675584793091,True
+279,6840,LED/led_0152.jpg,11,LED,11,LED,0.9994338154792786,True
+280,5623,Headphone/headphone_0843.jpg,8,Headphone,8,Headphone,0.9999698400497437,True
+281,4020,Digital Oscilloscope/digital_oscilloscope_0032.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999243021011353,True
+282,12457,Remote/remote_0535.jpg,18,Remote,18,Remote,0.9999538660049438,True
+283,729,Battery/battery_0730.jpg,0,Battery,0,Battery,0.9994515776634216,True
+284,12590,Resistor/resistor_0099.jpg,19,Resistor,19,Resistor,0.9933317303657532,True
+285,1767,Capacitor/capacitor_0021.jpg,3,Capacitor,3,Capacitor,0.9969319105148315,True
+286,11017,PCB/pcb_0395.jpg,16,PCB,16,PCB,0.9994756579399109,True
+287,4652,Flashdrive/flashdrive_0060.jpg,7,Flashdrive,7,Flashdrive,0.9999834299087524,True
+288,7306,LED/led_0618.jpg,11,LED,11,LED,0.9999325275421143,True
+289,702,Battery/battery_0703.jpg,0,Battery,0,Battery,0.9985750913619995,True
+290,11561,PCB/pcb_0939.jpg,16,PCB,16,PCB,0.9988849759101868,True
+291,7168,LED/led_0480.jpg,11,LED,11,LED,0.9982624650001526,True
+292,4574,Diode/diode_0389.jpg,6,Diode,6,Diode,0.9999004602432251,True
+293,4346,Diode/diode_0161.jpg,6,Diode,6,Diode,0.9990466237068176,True
+294,7182,LED/led_0494.jpg,11,LED,11,LED,0.9997153878211975,True
+295,4721,Flashdrive/flashdrive_0129.jpg,7,Flashdrive,7,Flashdrive,0.9999998807907104,True
+296,5056,Headphone/headphone_0276.jpg,8,Headphone,8,Headphone,0.9895054697990417,True
+297,10192,Mouse/mouse_0662.jpg,15,Mouse,15,Mouse,0.999188244342804,True
+298,7584,LED/led_0896.jpg,11,LED,11,LED,0.9998687505722046,True
+299,5541,Headphone/headphone_0761.jpg,8,Headphone,8,Headphone,0.9991149306297302,True
+300,7423,LED/led_0735.jpg,11,LED,11,LED,0.9994763731956482,True
+301,6766,LED/led_0078.jpg,11,LED,11,LED,0.9988790154457092,True
+302,2717,Capacitor/capacitor_0971.jpg,3,Capacitor,3,Capacitor,0.9997965693473816,True
+303,9754,Mouse/mouse_0224.jpg,15,Mouse,15,Mouse,0.9993405938148499,True
+304,9706,Mouse/mouse_0176.jpg,15,Mouse,15,Mouse,0.9991733431816101,True
+305,11209,PCB/pcb_0587.jpg,16,PCB,16,PCB,0.9992844462394714,True
+306,4537,Diode/diode_0352.jpg,6,Diode,6,Diode,0.9998180270195007,True
+307,3929,Charger Adaptor/charger_adaptor_0871.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9985901713371277,True
+308,8700,Mobile/mobile_0290.jpg,14,Mobile,14,Mobile,0.9995614886283875,True
+309,4285,Diode/diode_0100.jpg,6,Diode,6,Diode,0.9998735189437866,True
+310,10999,PCB/pcb_0377.jpg,16,PCB,16,PCB,0.9996247291564941,True
+311,3552,Charger Adaptor/charger_adaptor_0494.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997662901878357,True
+312,12153,Remote/remote_0231.jpg,18,Remote,18,Remote,0.9999122619628906,True
+313,6058,Keyboard/keyboard_0056.jpg,10,Keyboard,10,Keyboard,0.9998205304145813,True
+314,8636,Mobile/mobile_0226.jpg,14,Mobile,14,Mobile,0.999681830406189,True
+315,5570,Headphone/headphone_0790.jpg,8,Headphone,8,Headphone,0.9976624250411987,True
+316,1154,Battery/battery_1155.jpg,0,Battery,0,Battery,0.9998250603675842,True
+317,2584,Capacitor/capacitor_0838.jpg,3,Capacitor,3,Capacitor,0.9999281167984009,True
+318,9329,Mobile/mobile_0919.jpg,14,Mobile,14,Mobile,0.9997842907905579,True
+319,463,Battery/battery_0464.jpg,0,Battery,0,Battery,0.9997597336769104,True
+320,6761,LED/led_0073.jpg,11,LED,11,LED,0.9778751134872437,True
+321,4884,Headphone/headphone_0104.jpg,8,Headphone,8,Headphone,0.9999232292175293,True
+322,13332,Smoke Detector/smoke_detector_0033.jpg,20,Smoke Detector,20,Smoke Detector,0.9998354911804199,True
+323,10443,Mouse/mouse_0913.jpg,15,Mouse,15,Mouse,0.9983958601951599,True
+324,6579,Keyboard/keyboard_0577.jpg,10,Keyboard,10,Keyboard,0.9998430013656616,True
+325,13174,Resistor/resistor_0683.jpg,19,Resistor,19,Resistor,0.9999057054519653,True
+326,1712,Cable/cable_0147.jpg,2,Cable,2,Cable,0.7671187520027161,True
+327,12733,Resistor/resistor_0242.jpg,19,Resistor,19,Resistor,0.9992375373840332,True
+328,7374,LED/led_0686.jpg,11,LED,11,LED,0.9968163371086121,True
+329,14018,Variable Resistor/variable_resistor_0216.jpg,22,Variable Resistor,22,Variable Resistor,0.9999325275421143,True
+330,11804,Photovoltaic Panel/photovoltaic_panel_0039.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999998807907104,True
+331,1152,Battery/battery_1153.jpg,0,Battery,0,Battery,0.9997991919517517,True
+332,8870,Mobile/mobile_0460.jpg,14,Mobile,14,Mobile,0.9999557733535767,True
+333,7135,LED/led_0447.jpg,11,LED,11,LED,0.9999610185623169,True
+334,12978,Resistor/resistor_0487.jpg,19,Resistor,19,Resistor,0.9995929598808289,True
+335,10782,PCB/pcb_0160.jpg,16,PCB,16,PCB,0.999657392501831,True
+336,12496,Resistor/resistor_0005.jpg,19,Resistor,19,Resistor,0.8836144804954529,True
+337,4991,Headphone/headphone_0211.jpg,8,Headphone,8,Headphone,0.9995290040969849,True
+338,4283,Diode/diode_0098.jpg,6,Diode,6,Diode,0.9987120628356934,True
+339,9524,Mobile/mobile_1114.jpg,14,Mobile,14,Mobile,0.998842179775238,True
+340,8515,Mobile/mobile_0105.jpg,14,Mobile,14,Mobile,0.9935290217399597,True
+341,3578,Charger Adaptor/charger_adaptor_0520.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9991229176521301,True
+342,13749,Transistor/transistor_0312.jpg,21,Transistor,21,Transistor,0.9995842576026917,True
+343,2850,Capacitor/capacitor_1104.jpg,3,Capacitor,3,Capacitor,0.9997153878211975,True
+344,8097,Laptop/laptop_0412.jpg,12,Laptop,12,Laptop,0.9996528625488281,True
+345,5376,Headphone/headphone_0596.jpg,8,Headphone,8,Headphone,0.9978260397911072,True
+346,9879,Mouse/mouse_0349.jpg,15,Mouse,15,Mouse,0.999721109867096,True
+347,7915,Laptop/laptop_0230.jpg,12,Laptop,12,Laptop,0.9987515211105347,True
+348,789,Battery/battery_0790.jpg,0,Battery,0,Battery,0.9987894892692566,True
+349,11774,Photovoltaic Panel/photovoltaic_panel_0009.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9997841715812683,True
+350,1868,Capacitor/capacitor_0122.jpg,3,Capacitor,3,Capacitor,0.9922401905059814,True
+351,7578,LED/led_0890.jpg,11,LED,11,LED,0.9997541308403015,True
+352,7811,Laptop/laptop_0126.jpg,12,Laptop,12,Laptop,0.998400866985321,True
+353,9932,Mouse/mouse_0402.jpg,15,Mouse,15,Mouse,0.9998563528060913,True
+354,8872,Mobile/mobile_0462.jpg,14,Mobile,14,Mobile,0.9992582201957703,True
+355,13050,Resistor/resistor_0559.jpg,19,Resistor,19,Resistor,0.9979423880577087,True
+356,7637,LED/led_0949.jpg,11,LED,11,LED,0.9997110962867737,True
+357,13413,Smoke Detector/smoke_detector_0114.jpg,20,Smoke Detector,20,Smoke Detector,0.999997615814209,True
+358,961,Battery/battery_0962.jpg,0,Battery,0,Battery,0.9996165037155151,True
+359,10144,Mouse/mouse_0614.jpg,15,Mouse,15,Mouse,0.7509433031082153,True
+360,3308,Charger Adaptor/charger_adaptor_0250.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998032450675964,True
+361,2269,Capacitor/capacitor_0523.jpg,3,Capacitor,3,Capacitor,0.9994791150093079,True
+362,975,Battery/battery_0976.jpg,0,Battery,0,Battery,0.999785840511322,True
+363,13315,Smoke Detector/smoke_detector_0016.jpg,20,Smoke Detector,20,Smoke Detector,0.9998971223831177,True
+364,10232,Mouse/mouse_0702.jpg,15,Mouse,15,Mouse,0.9995705485343933,True
+365,6003,Keyboard/keyboard_0001.jpg,10,Keyboard,10,Keyboard,0.9992454051971436,True
+366,11415,PCB/pcb_0793.jpg,16,PCB,16,PCB,0.9989519119262695,True
+367,8275,Light Bulb/light_bulb_0066.jpg,13,Light Bulb,13,Light Bulb,0.9992669224739075,True
+368,4862,Headphone/headphone_0082.jpg,8,Headphone,8,Headphone,0.952515184879303,True
+369,12337,Remote/remote_0415.jpg,18,Remote,18,Remote,0.9999370574951172,True
+370,10470,Mouse/mouse_0940.jpg,15,Mouse,15,Mouse,0.9997619986534119,True
+371,4891,Headphone/headphone_0111.jpg,8,Headphone,8,Headphone,0.9999275207519531,True
+372,8928,Mobile/mobile_0518.jpg,14,Mobile,14,Mobile,0.9996408224105835,True
+373,4812,Headphone/headphone_0032.jpg,8,Headphone,8,Headphone,0.9990334510803223,True
+374,11605,PCB/pcb_0983.jpg,16,PCB,16,PCB,0.9990979433059692,True
+375,5073,Headphone/headphone_0293.jpg,8,Headphone,8,Headphone,0.9965704679489136,True
+376,2645,Capacitor/capacitor_0899.jpg,3,Capacitor,3,Capacitor,0.999441921710968,True
+377,13161,Resistor/resistor_0670.jpg,19,Resistor,19,Resistor,0.9994688630104065,True
+378,13788,Transistor/transistor_0351.jpg,21,Transistor,21,Transistor,0.9999861717224121,True
+379,11188,PCB/pcb_0566.jpg,16,PCB,16,PCB,0.9994398951530457,True
+380,5852,Headphone/headphone_1072.jpg,8,Headphone,8,Headphone,0.9996460676193237,True
+381,8276,Light Bulb/light_bulb_0067.jpg,13,Light Bulb,13,Light Bulb,0.9999864101409912,True
+382,6570,Keyboard/keyboard_0568.jpg,10,Keyboard,10,Keyboard,0.9996715784072876,True
+383,2388,Capacitor/capacitor_0642.jpg,3,Capacitor,3,Capacitor,0.9995532631874084,True
+384,1523,Blood Pressure Monitor/blood_pressure_monitor_0101.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999823570251465,True
+385,12744,Resistor/resistor_0253.jpg,19,Resistor,19,Resistor,0.999847412109375,True
+386,3598,Charger Adaptor/charger_adaptor_0540.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998941421508789,True
+387,4074,Digital Oscilloscope/digital_oscilloscope_0086.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999368190765381,True
+388,8140,Laptop/laptop_0455.jpg,12,Laptop,12,Laptop,0.9993845224380493,True
+389,12953,Resistor/resistor_0462.jpg,19,Resistor,19,Resistor,0.9998602867126465,True
+390,2649,Capacitor/capacitor_0903.jpg,3,Capacitor,3,Capacitor,0.9991341233253479,True
+391,12018,Remote/remote_0096.jpg,18,Remote,18,Remote,0.9997671246528625,True
+392,10067,Mouse/mouse_0537.jpg,15,Mouse,15,Mouse,0.9998594522476196,True
+393,9460,Mobile/mobile_1050.jpg,14,Mobile,14,Mobile,0.999479353427887,True
+394,5621,Headphone/headphone_0841.jpg,8,Headphone,8,Headphone,0.9999895095825195,True
+395,4971,Headphone/headphone_0191.jpg,8,Headphone,8,Headphone,0.9993670582771301,True
+396,3044,Capacitor/capacitor_1298.jpg,3,Capacitor,3,Capacitor,0.9993423819541931,True
+397,9223,Mobile/mobile_0813.jpg,14,Mobile,14,Mobile,0.9993706345558167,True
+398,10626,PCB/pcb_0004.jpg,16,PCB,16,PCB,0.9995287656784058,True
+399,9687,Mouse/mouse_0157.jpg,15,Mouse,15,Mouse,0.9990940093994141,True
+400,8184,Laptop/laptop_0499.jpg,12,Laptop,12,Laptop,0.9996610879898071,True
+401,4335,Diode/diode_0150.jpg,6,Diode,6,Diode,0.9998492002487183,True
+402,3013,Capacitor/capacitor_1267.jpg,3,Capacitor,3,Capacitor,0.9992838501930237,True
+403,6587,Keyboard/keyboard_0585.jpg,10,Keyboard,10,Keyboard,0.9995222091674805,True
+404,10785,PCB/pcb_0163.jpg,16,PCB,16,PCB,0.9998226761817932,True
+405,5447,Headphone/headphone_0667.jpg,8,Headphone,8,Headphone,0.9998537302017212,True
+406,13081,Resistor/resistor_0590.jpg,19,Resistor,19,Resistor,0.9997995495796204,True
+407,2996,Capacitor/capacitor_1250.jpg,3,Capacitor,3,Capacitor,0.9996247291564941,True
+408,4981,Headphone/headphone_0201.jpg,8,Headphone,8,Headphone,0.9993661046028137,True
+409,8211,Light Bulb/light_bulb_0002.jpg,13,Light Bulb,13,Light Bulb,0.9993033409118652,True
+410,6539,Keyboard/keyboard_0537.jpg,10,Keyboard,10,Keyboard,0.9998032450675964,True
+411,11844,Photovoltaic Panel/photovoltaic_panel_0079.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999948740005493,True
+412,340,Battery/battery_0341.jpg,0,Battery,0,Battery,0.9992250204086304,True
+413,3982,Charger Adaptor/charger_adaptor_0924.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996627569198608,True
+414,11484,PCB/pcb_0862.jpg,16,PCB,16,PCB,0.9998817443847656,True
+415,7417,LED/led_0729.jpg,11,LED,11,LED,0.9996250867843628,True
+416,1598,Cable/cable_0033.jpg,2,Cable,2,Cable,0.9999732971191406,True
+417,320,Battery/battery_0321.jpg,0,Battery,0,Battery,0.9992830157279968,True
+418,13987,Variable Resistor/variable_resistor_0185.jpg,22,Variable Resistor,22,Variable Resistor,0.9999939203262329,True
+419,9300,Mobile/mobile_0890.jpg,14,Mobile,14,Mobile,0.9996201992034912,True
+420,2608,Capacitor/capacitor_0862.jpg,3,Capacitor,3,Capacitor,0.9998631477355957,True
+421,2051,Capacitor/capacitor_0305.jpg,3,Capacitor,3,Capacitor,0.999643087387085,True
+422,11627,PCB/pcb_1005.jpg,16,PCB,16,PCB,0.9998799562454224,True
+423,1813,Capacitor/capacitor_0067.jpg,3,Capacitor,3,Capacitor,0.998849630355835,True
+424,13893,Variable Resistor/variable_resistor_0091.jpg,22,Variable Resistor,22,Variable Resistor,0.9961686730384827,True
+425,9836,Mouse/mouse_0306.jpg,15,Mouse,15,Mouse,0.9997761845588684,True
+426,10880,PCB/pcb_0258.jpg,16,PCB,16,PCB,0.9993950128555298,True
+427,2327,Capacitor/capacitor_0581.jpg,3,Capacitor,3,Capacitor,0.9929715991020203,True
+428,13574,Transistor/transistor_0137.jpg,21,Transistor,21,Transistor,0.999932050704956,True
+429,3185,Charger Adaptor/charger_adaptor_0127.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996629953384399,True
+430,11705,PCB/pcb_1083.jpg,16,PCB,16,PCB,0.9996471405029297,True
+431,2555,Capacitor/capacitor_0809.jpg,3,Capacitor,3,Capacitor,0.9998610019683838,True
+432,13211,Resistor/resistor_0720.jpg,19,Resistor,19,Resistor,0.9996083378791809,True
+433,5406,Headphone/headphone_0626.jpg,8,Headphone,8,Headphone,0.9974034428596497,True
+434,1392,Battery/battery_1393.jpg,0,Battery,0,Battery,0.999563992023468,True
+435,10524,Mouse/mouse_0994.jpg,15,Mouse,15,Mouse,0.9995607733726501,True
+436,7878,Laptop/laptop_0193.jpg,12,Laptop,12,Laptop,0.9999172687530518,True
+437,16,Battery/battery_0017.jpg,0,Battery,0,Battery,0.9987794756889343,True
+438,7561,LED/led_0873.jpg,11,LED,11,LED,0.999860405921936,True
+439,11003,PCB/pcb_0381.jpg,16,PCB,16,PCB,0.9995790123939514,True
+440,8642,Mobile/mobile_0232.jpg,14,Mobile,14,Mobile,0.9998642206192017,True
+441,10518,Mouse/mouse_0988.jpg,15,Mouse,15,Mouse,0.9998014569282532,True
+442,4889,Headphone/headphone_0109.jpg,8,Headphone,8,Headphone,0.9924947023391724,True
+443,1295,Battery/battery_1296.jpg,0,Battery,0,Battery,0.9998326301574707,True
+444,7253,LED/led_0565.jpg,11,LED,11,LED,0.9997183680534363,True
+445,13390,Smoke Detector/smoke_detector_0091.jpg,20,Smoke Detector,20,Smoke Detector,0.8574833869934082,True
+446,1359,Battery/battery_1360.jpg,0,Battery,0,Battery,0.9995823502540588,True
+447,9980,Mouse/mouse_0450.jpg,15,Mouse,15,Mouse,0.9998956918716431,True
+448,11092,PCB/pcb_0470.jpg,16,PCB,16,PCB,0.999671220779419,True
+449,8468,Mobile/mobile_0058.jpg,14,Mobile,14,Mobile,0.9988030195236206,True
+450,10882,PCB/pcb_0260.jpg,16,PCB,16,PCB,0.9993597865104675,True
+451,11989,Remote/remote_0067.jpg,18,Remote,18,Remote,0.9998757839202881,True
+452,5095,Headphone/headphone_0315.jpg,8,Headphone,6,Diode,0.2129751741886139,False
+453,9316,Mobile/mobile_0906.jpg,14,Mobile,14,Mobile,0.9993137121200562,True
+454,2231,Capacitor/capacitor_0485.jpg,3,Capacitor,3,Capacitor,0.9998257756233215,True
+455,1569,Cable/cable_0004.jpg,2,Cable,2,Cable,0.9970710277557373,True
+456,13214,Resistor/resistor_0723.jpg,19,Resistor,19,Resistor,0.999729573726654,True
+457,10574,Mouse/mouse_1044.jpg,15,Mouse,15,Mouse,0.9995550513267517,True
+458,7052,LED/led_0364.jpg,11,LED,11,LED,0.9996929168701172,True
+459,6996,LED/led_0308.jpg,11,LED,11,LED,0.9998620748519897,True
+460,1669,Cable/cable_0104.jpg,2,Cable,2,Cable,0.9999604225158691,True
+461,180,Battery/battery_0181.jpg,0,Battery,0,Battery,0.9999372959136963,True
+462,7263,LED/led_0575.jpg,11,LED,11,LED,0.9998025298118591,True
+463,10080,Mouse/mouse_0550.jpg,15,Mouse,15,Mouse,0.9967425465583801,True
+464,8847,Mobile/mobile_0437.jpg,14,Mobile,14,Mobile,0.9974822402000427,True
+465,4856,Headphone/headphone_0076.jpg,8,Headphone,8,Headphone,0.9948680400848389,True
+466,1833,Capacitor/capacitor_0087.jpg,3,Capacitor,3,Capacitor,0.9998760223388672,True
+467,9976,Mouse/mouse_0446.jpg,15,Mouse,15,Mouse,0.9997950196266174,True
+468,1525,Blood Pressure Monitor/blood_pressure_monitor_0103.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999847412109375,True
+469,10050,Mouse/mouse_0520.jpg,15,Mouse,15,Mouse,0.9991594552993774,True
+470,3252,Charger Adaptor/charger_adaptor_0194.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9994683861732483,True
+471,5472,Headphone/headphone_0692.jpg,8,Headphone,8,Headphone,0.9999295473098755,True
+472,9813,Mouse/mouse_0283.jpg,15,Mouse,15,Mouse,0.999440610408783,True
+473,7345,LED/led_0657.jpg,11,LED,11,LED,0.9997852444648743,True
+474,12132,Remote/remote_0210.jpg,18,Remote,18,Remote,0.9999580383300781,True
+475,5897,IC/ic_0006.jpg,9,IC,9,IC,0.9999202489852905,True
+476,11114,PCB/pcb_0492.jpg,16,PCB,16,PCB,0.9992234706878662,True
+477,9148,Mobile/mobile_0738.jpg,14,Mobile,14,Mobile,0.9989343285560608,True
+478,6530,Keyboard/keyboard_0528.jpg,10,Keyboard,10,Keyboard,0.9998387098312378,True
+479,488,Battery/battery_0489.jpg,0,Battery,0,Battery,0.99980229139328,True
+480,6072,Keyboard/keyboard_0070.jpg,10,Keyboard,10,Keyboard,0.9997671246528625,True
+481,3964,Charger Adaptor/charger_adaptor_0906.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9994993209838867,True
+482,1554,Blood Pressure Monitor/blood_pressure_monitor_0132.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999796152114868,True
+483,794,Battery/battery_0795.jpg,0,Battery,0,Battery,0.9985606074333191,True
+484,13224,Resistor/resistor_0733.jpg,19,Resistor,19,Resistor,0.9996458292007446,True
+485,13601,Transistor/transistor_0164.jpg,21,Transistor,21,Transistor,0.9999779462814331,True
+486,6795,LED/led_0107.jpg,11,LED,11,LED,0.999408483505249,True
+487,6325,Keyboard/keyboard_0323.jpg,10,Keyboard,10,Keyboard,0.9999864101409912,True
+488,2728,Capacitor/capacitor_0982.jpg,3,Capacitor,3,Capacitor,0.9986365437507629,True
+489,11807,Photovoltaic Panel/photovoltaic_panel_0042.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999946355819702,True
+490,9726,Mouse/mouse_0196.jpg,15,Mouse,15,Mouse,0.9999198913574219,True
+491,8694,Mobile/mobile_0284.jpg,14,Mobile,14,Mobile,0.9995679259300232,True
+492,12242,Remote/remote_0320.jpg,18,Remote,18,Remote,0.9999027252197266,True
+493,13269,Resistor/resistor_0778.jpg,19,Resistor,19,Resistor,0.9931701421737671,True
+494,11951,Remote/remote_0029.jpg,18,Remote,18,Remote,0.999925971031189,True
+495,2244,Capacitor/capacitor_0498.jpg,3,Capacitor,3,Capacitor,0.9998414516448975,True
+496,4150,Digital Oscilloscope/digital_oscilloscope_0162.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.7356526851654053,True
+497,9873,Mouse/mouse_0343.jpg,15,Mouse,15,Mouse,0.9998188614845276,True
+498,831,Battery/battery_0832.jpg,0,Battery,0,Battery,0.9997014403343201,True
+499,2441,Capacitor/capacitor_0695.jpg,3,Capacitor,3,Capacitor,0.9974738955497742,True
+500,2863,Capacitor/capacitor_1117.jpg,3,Capacitor,3,Capacitor,0.9993815422058105,True
+501,6421,Keyboard/keyboard_0419.jpg,10,Keyboard,10,Keyboard,0.9997772574424744,True
+502,5417,Headphone/headphone_0637.jpg,8,Headphone,8,Headphone,0.9998680353164673,True
+503,6308,Keyboard/keyboard_0306.jpg,10,Keyboard,10,Keyboard,0.9998879432678223,True
+504,11295,PCB/pcb_0673.jpg,16,PCB,16,PCB,0.9997360110282898,True
+505,7027,LED/led_0339.jpg,11,LED,11,LED,0.9994441866874695,True
+506,10792,PCB/pcb_0170.jpg,16,PCB,16,PCB,0.9995819926261902,True
+507,9401,Mobile/mobile_0991.jpg,14,Mobile,14,Mobile,0.9998760223388672,True
+508,11164,PCB/pcb_0542.jpg,16,PCB,16,PCB,0.9997630715370178,True
+509,8774,Mobile/mobile_0364.jpg,14,Mobile,14,Mobile,0.9973854422569275,True
+510,13227,Resistor/resistor_0736.jpg,19,Resistor,19,Resistor,0.9997885823249817,True
+511,12410,Remote/remote_0488.jpg,18,Remote,18,Remote,0.9995323419570923,True
+512,856,Battery/battery_0857.jpg,0,Battery,0,Battery,0.9995585083961487,True
+513,8838,Mobile/mobile_0428.jpg,14,Mobile,14,Mobile,0.9977801442146301,True
+514,202,Battery/battery_0203.jpg,0,Battery,0,Battery,0.9993200302124023,True
+515,160,Battery/battery_0161.jpg,0,Battery,0,Battery,0.9999064207077026,True
+516,13291,Resistor/resistor_0800.jpg,19,Resistor,19,Resistor,0.9994955062866211,True
+517,1816,Capacitor/capacitor_0070.jpg,3,Capacitor,3,Capacitor,0.999672532081604,True
+518,1183,Battery/battery_1184.jpg,0,Battery,0,Battery,0.9998024106025696,True
+519,12373,Remote/remote_0451.jpg,18,Remote,18,Remote,0.9997484087944031,True
+520,10686,PCB/pcb_0064.jpg,16,PCB,16,PCB,0.9996961355209351,True
+521,6560,Keyboard/keyboard_0558.jpg,10,Keyboard,10,Keyboard,0.9998258948326111,True
+522,246,Battery/battery_0247.jpg,0,Battery,0,Battery,0.9996615648269653,True
+523,853,Battery/battery_0854.jpg,0,Battery,0,Battery,0.9999604225158691,True
+524,11987,Remote/remote_0065.jpg,18,Remote,18,Remote,0.9999837875366211,True
+525,8195,Laptop/laptop_0510.jpg,12,Laptop,12,Laptop,0.998969316482544,True
+526,12024,Remote/remote_0102.jpg,18,Remote,18,Remote,0.9987375140190125,True
+527,7604,LED/led_0916.jpg,11,LED,11,LED,0.999631404876709,True
+528,2205,Capacitor/capacitor_0459.jpg,3,Capacitor,3,Capacitor,0.9999269247055054,True
+529,5488,Headphone/headphone_0708.jpg,8,Headphone,8,Headphone,0.9983649849891663,True
+530,4655,Flashdrive/flashdrive_0063.jpg,7,Flashdrive,7,Flashdrive,0.9999988079071045,True
+531,13653,Transistor/transistor_0216.jpg,21,Transistor,21,Transistor,0.9996451139450073,True
+532,12030,Remote/remote_0108.jpg,18,Remote,18,Remote,0.999906063079834,True
+533,11024,PCB/pcb_0402.jpg,16,PCB,16,PCB,0.9997707009315491,True
+534,6403,Keyboard/keyboard_0401.jpg,10,Keyboard,10,Keyboard,0.9996927976608276,True
+535,9916,Mouse/mouse_0386.jpg,15,Mouse,15,Mouse,0.9994762539863586,True
+536,4887,Headphone/headphone_0107.jpg,8,Headphone,8,Headphone,0.9994183778762817,True
+537,4415,Diode/diode_0230.jpg,6,Diode,6,Diode,0.9996121525764465,True
+538,12864,Resistor/resistor_0373.jpg,19,Resistor,19,Resistor,0.9996873140335083,True
+539,13279,Resistor/resistor_0788.jpg,19,Resistor,19,Resistor,0.9998981952667236,True
+540,8463,Mobile/mobile_0053.jpg,14,Mobile,14,Mobile,0.9986226558685303,True
+541,6822,LED/led_0134.jpg,11,LED,11,LED,0.9997243285179138,True
+542,8693,Mobile/mobile_0283.jpg,14,Mobile,14,Mobile,0.9998950958251953,True
+543,190,Battery/battery_0191.jpg,0,Battery,0,Battery,0.9994090795516968,True
+544,7214,LED/led_0526.jpg,11,LED,11,LED,0.9999192953109741,True
+545,2805,Capacitor/capacitor_1059.jpg,3,Capacitor,3,Capacitor,0.9999294281005859,True
+546,3975,Charger Adaptor/charger_adaptor_0917.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998708963394165,True
+547,2255,Capacitor/capacitor_0509.jpg,3,Capacitor,3,Capacitor,0.9997376799583435,True
+548,3847,Charger Adaptor/charger_adaptor_0789.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9980666041374207,True
+549,1275,Battery/battery_1276.jpg,0,Battery,0,Battery,0.9992815852165222,True
+550,12142,Remote/remote_0220.jpg,18,Remote,18,Remote,0.9997020363807678,True
+551,10810,PCB/pcb_0188.jpg,16,PCB,16,PCB,0.9987818598747253,True
+552,1565,Blood Pressure Monitor/blood_pressure_monitor_0143.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999581575393677,True
+553,9379,Mobile/mobile_0969.jpg,14,Mobile,14,Mobile,0.9997949004173279,True
+554,5331,Headphone/headphone_0551.jpg,8,Headphone,8,Headphone,0.9989500641822815,True
+555,6181,Keyboard/keyboard_0179.jpg,10,Keyboard,10,Keyboard,0.9999029636383057,True
+556,11914,Photovoltaic Panel/photovoltaic_panel_0149.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999821186065674,True
+557,11200,PCB/pcb_0578.jpg,16,PCB,16,PCB,0.9994530081748962,True
+558,12000,Remote/remote_0078.jpg,18,Remote,18,Remote,0.9997580647468567,True
+559,2957,Capacitor/capacitor_1211.jpg,3,Capacitor,3,Capacitor,0.9998252987861633,True
+560,6926,LED/led_0238.jpg,11,LED,11,LED,0.9992713332176208,True
+561,12517,Resistor/resistor_0026.jpg,19,Resistor,19,Resistor,0.9994878768920898,True
+562,13259,Resistor/resistor_0768.jpg,19,Resistor,19,Resistor,0.9997530579566956,True
+563,8062,Laptop/laptop_0377.jpg,12,Laptop,12,Laptop,0.9979268312454224,True
+564,4423,Diode/diode_0238.jpg,6,Diode,6,Diode,0.9994304776191711,True
+565,8522,Mobile/mobile_0112.jpg,14,Mobile,14,Mobile,0.7964964509010315,True
+566,6585,Keyboard/keyboard_0583.jpg,10,Keyboard,10,Keyboard,0.9997429251670837,True
+567,4793,Headphone/headphone_0013.jpg,8,Headphone,8,Headphone,0.9991127848625183,True
+568,9152,Mobile/mobile_0742.jpg,14,Mobile,14,Mobile,0.999502420425415,True
+569,1195,Battery/battery_1196.jpg,0,Battery,0,Battery,0.7554033994674683,True
+570,10558,Mouse/mouse_1028.jpg,15,Mouse,15,Mouse,0.9983017444610596,True
+571,625,Battery/battery_0626.jpg,0,Battery,0,Battery,0.9997963309288025,True
+572,12643,Resistor/resistor_0152.jpg,19,Resistor,19,Resistor,0.9998335838317871,True
+573,2156,Capacitor/capacitor_0410.jpg,3,Capacitor,3,Capacitor,0.9997640252113342,True
+574,10682,PCB/pcb_0060.jpg,16,PCB,16,PCB,0.9993470311164856,True
+575,4141,Digital Oscilloscope/digital_oscilloscope_0153.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999967813491821,True
+576,13674,Transistor/transistor_0237.jpg,21,Transistor,21,Transistor,0.9975559711456299,True
+577,11722,PCB/pcb_1100.jpg,16,PCB,16,PCB,0.9996638298034668,True
+578,2496,Capacitor/capacitor_0750.jpg,3,Capacitor,3,Capacitor,0.9980383515357971,True
+579,11175,PCB/pcb_0553.jpg,16,PCB,16,PCB,0.9995487332344055,True
+580,11113,PCB/pcb_0491.jpg,16,PCB,16,PCB,0.9994538426399231,True
+581,10515,Mouse/mouse_0985.jpg,15,Mouse,15,Mouse,0.999923825263977,True
+582,7944,Laptop/laptop_0259.jpg,12,Laptop,12,Laptop,0.9991414546966553,True
+583,9843,Mouse/mouse_0313.jpg,15,Mouse,15,Mouse,0.999907374382019,True
+584,5855,Headphone/headphone_1075.jpg,8,Headphone,8,Headphone,0.9995798468589783,True
+585,3445,Charger Adaptor/charger_adaptor_0387.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997629523277283,True
+586,13105,Resistor/resistor_0614.jpg,19,Resistor,19,Resistor,0.9997332692146301,True
+587,5832,Headphone/headphone_1052.jpg,8,Headphone,8,Headphone,0.9999747276306152,True
+588,12453,Remote/remote_0531.jpg,18,Remote,18,Remote,0.9999104738235474,True
+589,13801,Transistor/transistor_0364.jpg,21,Transistor,21,Transistor,0.9998395442962646,True
+590,6044,Keyboard/keyboard_0042.jpg,10,Keyboard,10,Keyboard,0.9997174143791199,True
+591,9301,Mobile/mobile_0891.jpg,14,Mobile,14,Mobile,0.9979337453842163,True
+592,5827,Headphone/headphone_1047.jpg,8,Headphone,8,Headphone,0.9990077614784241,True
+593,4460,Diode/diode_0275.jpg,6,Diode,6,Diode,0.9999631643295288,True
+594,5429,Headphone/headphone_0649.jpg,8,Headphone,8,Headphone,0.9909573793411255,True
+595,12551,Resistor/resistor_0060.jpg,19,Resistor,19,Resistor,0.9983699917793274,True
+596,10371,Mouse/mouse_0841.jpg,15,Mouse,15,Mouse,0.9981409311294556,True
+597,159,Battery/battery_0160.jpg,0,Battery,0,Battery,0.999446451663971,True
+598,8299,Light Bulb/light_bulb_0090.jpg,13,Light Bulb,13,Light Bulb,0.9995866417884827,True
+599,12084,Remote/remote_0162.jpg,18,Remote,18,Remote,0.9994338154792786,True
+600,1287,Battery/battery_1288.jpg,0,Battery,0,Battery,0.9998055100440979,True
+601,13210,Resistor/resistor_0719.jpg,19,Resistor,19,Resistor,0.999527096748352,True
+602,2091,Capacitor/capacitor_0345.jpg,3,Capacitor,3,Capacitor,0.9995090961456299,True
+603,12708,Resistor/resistor_0217.jpg,19,Resistor,19,Resistor,0.9983106851577759,True
+604,10924,PCB/pcb_0302.jpg,16,PCB,16,PCB,0.9992133378982544,True
+605,5066,Headphone/headphone_0286.jpg,8,Headphone,8,Headphone,0.9989940524101257,True
+606,6642,Keyboard/keyboard_0640.jpg,10,Keyboard,10,Keyboard,0.999945878982544,True
+607,8843,Mobile/mobile_0433.jpg,14,Mobile,14,Mobile,0.9997096657752991,True
+608,2771,Capacitor/capacitor_1025.jpg,3,Capacitor,3,Capacitor,0.9992930889129639,True
+609,10154,Mouse/mouse_0624.jpg,15,Mouse,15,Mouse,0.9977951049804688,True
+610,8003,Laptop/laptop_0318.jpg,12,Laptop,12,Laptop,0.9966436624526978,True
+611,5769,Headphone/headphone_0989.jpg,8,Headphone,8,Headphone,0.9971515536308289,True
+612,2843,Capacitor/capacitor_1097.jpg,3,Capacitor,3,Capacitor,0.9999395608901978,True
+613,9084,Mobile/mobile_0674.jpg,14,Mobile,14,Mobile,0.9999650716781616,True
+614,6673,Keyboard/keyboard_0671.jpg,10,Keyboard,10,Keyboard,0.999812662601471,True
+615,3866,Charger Adaptor/charger_adaptor_0808.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999822199344635,True
+616,8031,Laptop/laptop_0346.jpg,12,Laptop,12,Laptop,0.9991797804832458,True
+617,9185,Mobile/mobile_0775.jpg,14,Mobile,14,Mobile,0.9994705319404602,True
+618,2715,Capacitor/capacitor_0969.jpg,3,Capacitor,3,Capacitor,0.9991649389266968,True
+619,127,Battery/battery_0128.jpg,0,Battery,0,Battery,0.9988765120506287,True
+620,8566,Mobile/mobile_0156.jpg,14,Mobile,14,Mobile,0.9996640682220459,True
+621,6842,LED/led_0154.jpg,11,LED,11,LED,0.9987346529960632,True
+622,1913,Capacitor/capacitor_0167.jpg,3,Capacitor,3,Capacitor,0.9980400204658508,True
+623,13755,Transistor/transistor_0318.jpg,21,Transistor,21,Transistor,0.9998786449432373,True
+624,6638,Keyboard/keyboard_0636.jpg,10,Keyboard,10,Keyboard,0.9998784065246582,True
+625,9729,Mouse/mouse_0199.jpg,15,Mouse,15,Mouse,0.9997275471687317,True
+626,586,Battery/battery_0587.jpg,0,Battery,0,Battery,0.9994958639144897,True
+627,13525,Transistor/transistor_0088.jpg,21,Transistor,21,Transistor,0.999966025352478,True
+628,13743,Transistor/transistor_0306.jpg,21,Transistor,21,Transistor,0.9995920062065125,True
+629,13517,Transistor/transistor_0080.jpg,21,Transistor,21,Transistor,0.9999960660934448,True
+630,3126,Charger Adaptor/charger_adaptor_0068.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998555183410645,True
+631,4671,Flashdrive/flashdrive_0079.jpg,7,Flashdrive,7,Flashdrive,0.9999985694885254,True
+632,10601,Mouse/mouse_1071.jpg,15,Mouse,15,Mouse,0.991068959236145,True
+633,4750,Flashdrive/flashdrive_0158.jpg,7,Flashdrive,7,Flashdrive,0.9999502897262573,True
+634,11643,PCB/pcb_1021.jpg,16,PCB,16,PCB,0.9996521472930908,True
+635,6791,LED/led_0103.jpg,11,LED,11,LED,0.9962162375450134,True
+636,12669,Resistor/resistor_0178.jpg,19,Resistor,19,Resistor,0.9971580505371094,True
+637,1684,Cable/cable_0119.jpg,2,Cable,2,Cable,0.9516756534576416,True
+638,3336,Charger Adaptor/charger_adaptor_0278.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996771812438965,True
+639,8551,Mobile/mobile_0141.jpg,14,Mobile,14,Mobile,0.9965793490409851,True
+640,13532,Transistor/transistor_0095.jpg,21,Transistor,21,Transistor,0.9999910593032837,True
+641,4388,Diode/diode_0203.jpg,6,Diode,6,Diode,0.9990808963775635,True
+642,10942,PCB/pcb_0320.jpg,16,PCB,16,PCB,0.9996926784515381,True
+643,6489,Keyboard/keyboard_0487.jpg,10,Keyboard,10,Keyboard,0.999492883682251,True
+644,6090,Keyboard/keyboard_0088.jpg,10,Keyboard,10,Keyboard,0.9999713897705078,True
+645,11957,Remote/remote_0035.jpg,18,Remote,18,Remote,0.9951050281524658,True
+646,13884,Variable Resistor/variable_resistor_0082.jpg,22,Variable Resistor,22,Variable Resistor,0.9999805688858032,True
+647,4143,Digital Oscilloscope/digital_oscilloscope_0155.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999442100524902,True
+648,13953,Variable Resistor/variable_resistor_0151.jpg,22,Variable Resistor,22,Variable Resistor,0.9999262094497681,True
+649,905,Battery/battery_0906.jpg,0,Battery,0,Battery,0.9999567270278931,True
+650,4747,Flashdrive/flashdrive_0155.jpg,7,Flashdrive,7,Flashdrive,0.9999940395355225,True
+651,13384,Smoke Detector/smoke_detector_0085.jpg,20,Smoke Detector,20,Smoke Detector,0.9999392032623291,True
+652,1906,Capacitor/capacitor_0160.jpg,3,Capacitor,3,Capacitor,0.9996793270111084,True
+653,3746,Charger Adaptor/charger_adaptor_0688.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9985382556915283,True
+654,11810,Photovoltaic Panel/photovoltaic_panel_0045.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999667406082153,True
+655,2295,Capacitor/capacitor_0549.jpg,3,Capacitor,3,Capacitor,0.999491810798645,True
+656,8972,Mobile/mobile_0562.jpg,14,Mobile,14,Mobile,0.9998461008071899,True
+657,12943,Resistor/resistor_0452.jpg,19,Resistor,19,Resistor,0.9989482760429382,True
+658,3607,Charger Adaptor/charger_adaptor_0549.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999719858169556,True
+659,11945,Remote/remote_0023.jpg,18,Remote,18,Remote,0.9999874830245972,True
+660,12417,Remote/remote_0495.jpg,18,Remote,18,Remote,0.9995550513267517,True
+661,9636,Mouse/mouse_0106.jpg,15,Mouse,15,Mouse,0.8757891654968262,True
+662,8842,Mobile/mobile_0432.jpg,14,Mobile,14,Mobile,0.9997724890708923,True
+663,7354,LED/led_0666.jpg,11,LED,11,LED,0.9992077946662903,True
+664,2308,Capacitor/capacitor_0562.jpg,3,Capacitor,3,Capacitor,0.9963292479515076,True
+665,10423,Mouse/mouse_0893.jpg,15,Mouse,15,Mouse,0.9989641904830933,True
+666,9833,Mouse/mouse_0303.jpg,15,Mouse,15,Mouse,0.9994593262672424,True
+667,2690,Capacitor/capacitor_0944.jpg,3,Capacitor,3,Capacitor,0.9991071820259094,True
+668,5579,Headphone/headphone_0799.jpg,8,Headphone,8,Headphone,0.9969907999038696,True
+669,2410,Capacitor/capacitor_0664.jpg,3,Capacitor,3,Capacitor,0.999632716178894,True
+670,6775,LED/led_0087.jpg,11,LED,11,LED,0.9997974038124084,True
+671,10261,Mouse/mouse_0731.jpg,15,Mouse,15,Mouse,0.9990872144699097,True
+672,10381,Mouse/mouse_0851.jpg,15,Mouse,15,Mouse,0.9996463060379028,True
+673,9635,Mouse/mouse_0105.jpg,15,Mouse,15,Mouse,0.9992777705192566,True
+674,13922,Variable Resistor/variable_resistor_0120.jpg,22,Variable Resistor,22,Variable Resistor,0.9999852180480957,True
+675,6342,Keyboard/keyboard_0340.jpg,10,Keyboard,10,Keyboard,0.9475748538970947,True
+676,11503,PCB/pcb_0881.jpg,16,PCB,16,PCB,0.9999556541442871,True
+677,5796,Headphone/headphone_1016.jpg,8,Headphone,8,Headphone,0.9979763627052307,True
+678,11369,PCB/pcb_0747.jpg,16,PCB,16,PCB,0.9996082186698914,True
+679,9668,Mouse/mouse_0138.jpg,15,Mouse,15,Mouse,0.4958694577217102,True
+680,5557,Headphone/headphone_0777.jpg,8,Headphone,8,Headphone,0.9997535347938538,True
+681,5456,Headphone/headphone_0676.jpg,8,Headphone,8,Headphone,0.9988017082214355,True
+682,11319,PCB/pcb_0697.jpg,16,PCB,16,PCB,0.9993769526481628,True
+683,10046,Mouse/mouse_0516.jpg,15,Mouse,15,Mouse,0.993492066860199,True
+684,12172,Remote/remote_0250.jpg,18,Remote,18,Remote,0.999944806098938,True
+685,9423,Mobile/mobile_1013.jpg,14,Mobile,14,Mobile,0.9996705055236816,True
+686,9043,Mobile/mobile_0633.jpg,14,Mobile,14,Mobile,0.9985468983650208,True
+687,8329,Light Bulb/light_bulb_0120.jpg,13,Light Bulb,13,Light Bulb,0.9997572302818298,True
+688,7588,LED/led_0900.jpg,11,LED,11,LED,0.9997895359992981,True
+689,6491,Keyboard/keyboard_0489.jpg,10,Keyboard,10,Keyboard,0.9994837045669556,True
+690,1332,Battery/battery_1333.jpg,0,Battery,0,Battery,0.9985994696617126,True
+691,5686,Headphone/headphone_0906.jpg,8,Headphone,8,Headphone,0.9998563528060913,True
+692,1162,Battery/battery_1163.jpg,0,Battery,0,Battery,0.9997979998588562,True
+693,8330,Light Bulb/light_bulb_0121.jpg,13,Light Bulb,13,Light Bulb,0.9999129772186279,True
+694,10243,Mouse/mouse_0713.jpg,15,Mouse,15,Mouse,0.9988154172897339,True
+695,2716,Capacitor/capacitor_0970.jpg,3,Capacitor,3,Capacitor,0.9990383386611938,True
+696,5927,IC/ic_0036.jpg,9,IC,9,IC,0.9999876022338867,True
+697,7761,Laptop/laptop_0076.jpg,12,Laptop,12,Laptop,0.9999278783798218,True
+698,11953,Remote/remote_0031.jpg,18,Remote,18,Remote,0.9998346567153931,True
+699,12612,Resistor/resistor_0121.jpg,19,Resistor,19,Resistor,0.9998506307601929,True
+700,7688,Laptop/laptop_0003.jpg,12,Laptop,12,Laptop,0.9920178651809692,True
+701,3727,Charger Adaptor/charger_adaptor_0669.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9991544485092163,True
+702,6914,LED/led_0226.jpg,11,LED,11,LED,0.9998093247413635,True
+703,8394,Light Bulb/light_bulb_0185.jpg,13,Light Bulb,13,Light Bulb,0.9997045397758484,True
+704,9002,Mobile/mobile_0592.jpg,14,Mobile,14,Mobile,0.9752711057662964,True
+705,2686,Capacitor/capacitor_0940.jpg,3,Capacitor,3,Capacitor,0.998471200466156,True
+706,5125,Headphone/headphone_0345.jpg,8,Headphone,8,Headphone,0.9991922974586487,True
+707,992,Battery/battery_0993.jpg,0,Battery,0,Battery,0.9989840388298035,True
+708,8106,Laptop/laptop_0421.jpg,12,Laptop,12,Laptop,0.9996911287307739,True
+709,1474,Blood Pressure Monitor/blood_pressure_monitor_0052.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999791383743286,True
+710,11098,PCB/pcb_0476.jpg,16,PCB,16,PCB,0.999518632888794,True
+711,9446,Mobile/mobile_1036.jpg,14,Mobile,14,Mobile,0.9993284940719604,True
+712,2755,Capacitor/capacitor_1009.jpg,3,Capacitor,3,Capacitor,0.9985837936401367,True
+713,2790,Capacitor/capacitor_1044.jpg,3,Capacitor,3,Capacitor,0.9829577803611755,True
+714,6409,Keyboard/keyboard_0407.jpg,10,Keyboard,10,Keyboard,0.9999039173126221,True
+715,1396,Battery/battery_1397.jpg,0,Battery,0,Battery,0.9452930688858032,True
+716,7245,LED/led_0557.jpg,11,LED,11,LED,0.9993377327919006,True
+717,472,Battery/battery_0473.jpg,0,Battery,0,Battery,0.9998403787612915,True
+718,8669,Mobile/mobile_0259.jpg,14,Mobile,14,Mobile,0.9997978806495667,True
+719,2535,Capacitor/capacitor_0789.jpg,3,Capacitor,3,Capacitor,0.9993746876716614,True
+720,10357,Mouse/mouse_0827.jpg,15,Mouse,15,Mouse,0.9987508058547974,True
+721,8825,Mobile/mobile_0415.jpg,14,Mobile,14,Mobile,0.6567955613136292,True
+722,12468,Remote/remote_0546.jpg,18,Remote,18,Remote,0.9994650483131409,True
+723,6956,LED/led_0268.jpg,11,LED,11,LED,0.999933123588562,True
+724,1044,Battery/battery_1045.jpg,0,Battery,0,Battery,0.9989727735519409,True
+725,11004,PCB/pcb_0382.jpg,16,PCB,16,PCB,0.9991173148155212,True
+726,4727,Flashdrive/flashdrive_0135.jpg,7,Flashdrive,7,Flashdrive,0.9999995231628418,True
+727,1887,Capacitor/capacitor_0141.jpg,3,Capacitor,3,Capacitor,0.9991840720176697,True
+728,3316,Charger Adaptor/charger_adaptor_0258.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996711015701294,True
+729,577,Battery/battery_0578.jpg,0,Battery,0,Battery,0.9990062117576599,True
+730,13883,Variable Resistor/variable_resistor_0081.jpg,22,Variable Resistor,22,Variable Resistor,0.9999270439147949,True
+731,10925,PCB/pcb_0303.jpg,16,PCB,16,PCB,0.998757004737854,True
+732,207,Battery/battery_0208.jpg,0,Battery,0,Battery,0.9994307160377502,True
+733,13231,Resistor/resistor_0740.jpg,19,Resistor,19,Resistor,0.9992637038230896,True
+734,7770,Laptop/laptop_0085.jpg,12,Laptop,12,Laptop,0.9999427795410156,True
+735,6565,Keyboard/keyboard_0563.jpg,10,Keyboard,10,Keyboard,0.9997743964195251,True
+736,1016,Battery/battery_1017.jpg,0,Battery,0,Battery,0.9997125267982483,True
+737,8529,Mobile/mobile_0119.jpg,14,Mobile,14,Mobile,0.999713122844696,True
+738,6966,LED/led_0278.jpg,11,LED,11,LED,0.999556839466095,True
+739,7734,Laptop/laptop_0049.jpg,12,Laptop,12,Laptop,0.9999834299087524,True
+740,13986,Variable Resistor/variable_resistor_0184.jpg,22,Variable Resistor,22,Variable Resistor,0.9999969005584717,True
+741,5865,Headphone/headphone_1085.jpg,8,Headphone,8,Headphone,0.9996284246444702,True
+742,895,Battery/battery_0896.jpg,0,Battery,0,Battery,0.9999682903289795,True
+743,877,Battery/battery_0878.jpg,0,Battery,0,Battery,0.9987658262252808,True
+744,11937,Remote/remote_0015.jpg,18,Remote,18,Remote,0.9999282360076904,True
+745,1153,Battery/battery_1154.jpg,0,Battery,0,Battery,0.9999014139175415,True
+746,6429,Keyboard/keyboard_0427.jpg,10,Keyboard,10,Keyboard,0.9978064894676208,True
+747,11825,Photovoltaic Panel/photovoltaic_panel_0060.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999915361404419,True
+748,7961,Laptop/laptop_0276.jpg,12,Laptop,12,Laptop,0.9998136162757874,True
+749,7307,LED/led_0619.jpg,11,LED,11,LED,0.9998830556869507,True
+750,9044,Mobile/mobile_0634.jpg,14,Mobile,14,Mobile,0.9299925565719604,True
+751,9875,Mouse/mouse_0345.jpg,15,Mouse,15,Mouse,0.9997765421867371,True
+752,4469,Diode/diode_0284.jpg,6,Diode,6,Diode,0.9999117851257324,True
+753,153,Battery/battery_0154.jpg,0,Battery,0,Battery,0.9979877471923828,True
+754,6277,Keyboard/keyboard_0275.jpg,10,Keyboard,10,Keyboard,0.9999895095825195,True
+755,5513,Headphone/headphone_0733.jpg,8,Headphone,8,Headphone,0.9997110962867737,True
+756,5173,Headphone/headphone_0393.jpg,8,Headphone,8,Headphone,0.9998273849487305,True
+757,2461,Capacitor/capacitor_0715.jpg,3,Capacitor,3,Capacitor,0.9913941025733948,True
+758,4702,Flashdrive/flashdrive_0110.jpg,7,Flashdrive,7,Flashdrive,0.999969482421875,True
+759,12480,Remote/remote_0558.jpg,18,Remote,18,Remote,0.9998037219047546,True
+760,9252,Mobile/mobile_0842.jpg,14,Mobile,14,Mobile,0.9990286827087402,True
+761,1678,Cable/cable_0113.jpg,2,Cable,2,Cable,0.9999946355819702,True
+762,2379,Capacitor/capacitor_0633.jpg,3,Capacitor,3,Capacitor,0.9125902652740479,True
+763,2633,Capacitor/capacitor_0887.jpg,3,Capacitor,3,Capacitor,0.9995717406272888,True
+764,4319,Diode/diode_0134.jpg,6,Diode,6,Diode,0.999823272228241,True
+765,12253,Remote/remote_0331.jpg,18,Remote,18,Remote,0.999054491519928,True
+766,2074,Capacitor/capacitor_0328.jpg,3,Capacitor,3,Capacitor,0.9992245435714722,True
+767,11261,PCB/pcb_0639.jpg,16,PCB,16,PCB,0.9983918070793152,True
+768,10312,Mouse/mouse_0782.jpg,15,Mouse,15,Mouse,0.9949098229408264,True
+769,9821,Mouse/mouse_0291.jpg,15,Mouse,15,Mouse,0.9994714856147766,True
+770,5818,Headphone/headphone_1038.jpg,8,Headphone,8,Headphone,0.9998010993003845,True
+771,12181,Remote/remote_0259.jpg,18,Remote,18,Remote,0.9996063113212585,True
+772,13450,Transistor/transistor_0013.jpg,21,Transistor,21,Transistor,0.9996546506881714,True
+773,5590,Headphone/headphone_0810.jpg,8,Headphone,8,Headphone,0.9974395036697388,True
+774,11458,PCB/pcb_0836.jpg,16,PCB,16,PCB,0.999239444732666,True
+775,10709,PCB/pcb_0087.jpg,16,PCB,16,PCB,0.9998223185539246,True
+776,4239,Diode/diode_0054.jpg,6,Diode,6,Diode,0.9860157370567322,True
+777,12363,Remote/remote_0441.jpg,18,Remote,18,Remote,0.9999332427978516,True
+778,5253,Headphone/headphone_0473.jpg,8,Headphone,8,Headphone,0.999921441078186,True
+779,13248,Resistor/resistor_0757.jpg,19,Resistor,19,Resistor,0.9995377063751221,True
+780,11683,PCB/pcb_1061.jpg,16,PCB,16,PCB,0.9985139966011047,True
+781,779,Battery/battery_0780.jpg,0,Battery,0,Battery,0.9988823533058167,True
+782,883,Battery/battery_0884.jpg,0,Battery,0,Battery,0.9997429251670837,True
+783,9587,Mouse/mouse_0057.jpg,15,Mouse,15,Mouse,0.9992415904998779,True
+784,11747,PCB/pcb_1125.jpg,16,PCB,0,Battery,0.9747146964073181,False
+785,2702,Capacitor/capacitor_0956.jpg,3,Capacitor,3,Capacitor,0.9998513460159302,True
+786,12987,Resistor/resistor_0496.jpg,19,Resistor,19,Resistor,0.9997958540916443,True
+787,2845,Capacitor/capacitor_1099.jpg,3,Capacitor,3,Capacitor,0.9998776912689209,True
+788,11433,PCB/pcb_0811.jpg,16,PCB,16,PCB,0.999332845211029,True
+789,3637,Charger Adaptor/charger_adaptor_0579.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999376118183136,True
+790,1264,Battery/battery_1265.jpg,0,Battery,0,Battery,0.9988942742347717,True
+791,4927,Headphone/headphone_0147.jpg,8,Headphone,8,Headphone,0.9977235198020935,True
+792,7490,LED/led_0802.jpg,11,LED,11,LED,0.9982055425643921,True
+793,5991,IC/ic_0100.jpg,9,IC,9,IC,0.9999959468841553,True
+794,3663,Charger Adaptor/charger_adaptor_0605.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9985055923461914,True
+795,2446,Capacitor/capacitor_0700.jpg,3,Capacitor,3,Capacitor,0.9994471669197083,True
+796,8559,Mobile/mobile_0149.jpg,14,Mobile,14,Mobile,0.9998477697372437,True
+797,4881,Headphone/headphone_0101.jpg,8,Headphone,8,Headphone,0.9999719858169556,True
+798,11456,PCB/pcb_0834.jpg,16,PCB,16,PCB,0.9991441965103149,True
+799,5935,IC/ic_0044.jpg,9,IC,9,IC,0.9999936819076538,True
+800,5259,Headphone/headphone_0479.jpg,8,Headphone,8,Headphone,0.9992146492004395,True
+801,8170,Laptop/laptop_0485.jpg,12,Laptop,12,Laptop,0.9986385703086853,True
+802,8043,Laptop/laptop_0358.jpg,12,Laptop,12,Laptop,0.9996058344841003,True
+803,317,Battery/battery_0318.jpg,0,Battery,0,Battery,0.999688982963562,True
+804,10152,Mouse/mouse_0622.jpg,15,Mouse,15,Mouse,0.9787962436676025,True
+805,12664,Resistor/resistor_0173.jpg,19,Resistor,19,Resistor,0.9997252821922302,True
+806,2404,Capacitor/capacitor_0658.jpg,3,Capacitor,3,Capacitor,0.9980911612510681,True
+807,13073,Resistor/resistor_0582.jpg,19,Resistor,19,Resistor,0.9997050166130066,True
+808,11332,PCB/pcb_0710.jpg,16,PCB,16,PCB,0.9996321201324463,True
+809,4662,Flashdrive/flashdrive_0070.jpg,7,Flashdrive,7,Flashdrive,0.9999970197677612,True
+810,659,Battery/battery_0660.jpg,0,Battery,0,Battery,0.9987169504165649,True
+811,3246,Charger Adaptor/charger_adaptor_0188.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999915361404419,True
+812,9591,Mouse/mouse_0061.jpg,15,Mouse,15,Mouse,0.999488353729248,True
+813,2974,Capacitor/capacitor_1228.jpg,3,Capacitor,3,Capacitor,0.9998582601547241,True
+814,1795,Capacitor/capacitor_0049.jpg,3,Capacitor,3,Capacitor,0.9993353486061096,True
+815,3537,Charger Adaptor/charger_adaptor_0479.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999796450138092,True
+816,1267,Battery/battery_1268.jpg,0,Battery,0,Battery,0.9987687468528748,True
+817,9769,Mouse/mouse_0239.jpg,15,Mouse,15,Mouse,0.9998654127120972,True
+818,3550,Charger Adaptor/charger_adaptor_0492.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999204874038696,True
+819,2527,Capacitor/capacitor_0781.jpg,3,Capacitor,3,Capacitor,0.9998167157173157,True
+820,2884,Capacitor/capacitor_1138.jpg,3,Capacitor,3,Capacitor,0.9993647933006287,True
+821,1021,Battery/battery_1022.jpg,0,Battery,0,Battery,0.999828577041626,True
+822,6972,LED/led_0284.jpg,11,LED,11,LED,0.9997876286506653,True
+823,1135,Battery/battery_1136.jpg,0,Battery,0,Battery,0.9998652935028076,True
+824,1339,Battery/battery_1340.jpg,0,Battery,0,Battery,0.9996334314346313,True
+825,4392,Diode/diode_0207.jpg,6,Diode,6,Diode,0.999933123588562,True
+826,8906,Mobile/mobile_0496.jpg,14,Mobile,14,Mobile,0.9968144297599792,True
+827,6484,Keyboard/keyboard_0482.jpg,10,Keyboard,10,Keyboard,0.9994291663169861,True
+828,5792,Headphone/headphone_1012.jpg,8,Headphone,8,Headphone,0.9988370537757874,True
+829,12898,Resistor/resistor_0407.jpg,19,Resistor,19,Resistor,0.9987230896949768,True
+830,14015,Variable Resistor/variable_resistor_0213.jpg,22,Variable Resistor,22,Variable Resistor,0.9999688863754272,True
+831,2165,Capacitor/capacitor_0419.jpg,3,Capacitor,3,Capacitor,0.9999537467956543,True
+832,3349,Charger Adaptor/charger_adaptor_0291.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999824583530426,True
+833,5012,Headphone/headphone_0232.jpg,8,Headphone,8,Headphone,0.9992713332176208,True
+834,1447,Blood Pressure Monitor/blood_pressure_monitor_0025.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999655485153198,True
+835,2000,Capacitor/capacitor_0254.jpg,3,Capacitor,3,Capacitor,0.998928964138031,True
+836,11379,PCB/pcb_0757.jpg,16,PCB,16,PCB,0.9998903274536133,True
+837,11961,Remote/remote_0039.jpg,18,Remote,18,Remote,0.9981793165206909,True
+838,8631,Mobile/mobile_0221.jpg,14,Mobile,14,Mobile,0.9863791465759277,True
+839,6672,Keyboard/keyboard_0670.jpg,10,Keyboard,10,Keyboard,0.9999315738677979,True
+840,12860,Resistor/resistor_0369.jpg,19,Resistor,19,Resistor,0.9999063014984131,True
+841,6030,Keyboard/keyboard_0028.jpg,10,Keyboard,10,Keyboard,0.9819461703300476,True
+842,3997,Digital Oscilloscope/digital_oscilloscope_0009.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999624490737915,True
+843,10055,Mouse/mouse_0525.jpg,15,Mouse,15,Mouse,0.9996418952941895,True
+844,7215,LED/led_0527.jpg,11,LED,11,LED,0.9998127818107605,True
+845,7888,Laptop/laptop_0203.jpg,12,Laptop,12,Laptop,0.9965824484825134,True
+846,10446,Mouse/mouse_0916.jpg,15,Mouse,15,Mouse,0.9995481371879578,True
+847,4456,Diode/diode_0271.jpg,6,Diode,6,Diode,0.9999669790267944,True
+848,3503,Charger Adaptor/charger_adaptor_0445.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998655319213867,True
+849,517,Battery/battery_0518.jpg,0,Battery,0,Battery,0.9989160299301147,True
+850,7820,Laptop/laptop_0135.jpg,12,Laptop,12,Laptop,0.9970021843910217,True
+851,10717,PCB/pcb_0095.jpg,16,PCB,16,PCB,0.999717652797699,True
+852,3065,Charger Adaptor/charger_adaptor_0007.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9986866116523743,True
+853,12317,Remote/remote_0395.jpg,18,Remote,18,Remote,0.9991903901100159,True
+854,8754,Mobile/mobile_0344.jpg,14,Mobile,14,Mobile,0.9999160766601562,True
+855,10151,Mouse/mouse_0621.jpg,15,Mouse,15,Mouse,0.9932714104652405,True
+856,6383,Keyboard/keyboard_0381.jpg,10,Keyboard,10,Keyboard,0.9999499320983887,True
+857,606,Battery/battery_0607.jpg,0,Battery,0,Battery,0.9992983341217041,True
+858,13311,Smoke Detector/smoke_detector_0012.jpg,20,Smoke Detector,20,Smoke Detector,0.9998922348022461,True
+859,3513,Charger Adaptor/charger_adaptor_0455.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9990648627281189,True
+860,6807,LED/led_0119.jpg,11,LED,11,LED,0.9991297125816345,True
+861,7643,LED/led_0955.jpg,11,LED,11,LED,0.9998621940612793,True
+862,11578,PCB/pcb_0956.jpg,16,PCB,16,PCB,0.9994149208068848,True
+863,1579,Cable/cable_0014.jpg,2,Cable,2,Cable,0.9939963817596436,True
+864,22,Battery/battery_0023.jpg,0,Battery,0,Battery,0.9995515942573547,True
+865,8143,Laptop/laptop_0458.jpg,12,Laptop,12,Laptop,0.9992594122886658,True
+866,9364,Mobile/mobile_0954.jpg,14,Mobile,14,Mobile,0.9981837868690491,True
+867,8179,Laptop/laptop_0494.jpg,12,Laptop,12,Laptop,0.9994264841079712,True
+868,13643,Transistor/transistor_0206.jpg,21,Transistor,21,Transistor,0.9999822378158569,True
+869,3726,Charger Adaptor/charger_adaptor_0668.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995495676994324,True
+870,7515,LED/led_0827.jpg,11,LED,11,LED,0.9998646974563599,True
+871,6702,LED/led_0014.jpg,11,LED,11,LED,0.9960620999336243,True
+872,10550,Mouse/mouse_1020.jpg,15,Mouse,15,Mouse,0.9997658133506775,True
+873,5224,Headphone/headphone_0444.jpg,8,Headphone,8,Headphone,0.9998002648353577,True
+874,13393,Smoke Detector/smoke_detector_0094.jpg,20,Smoke Detector,20,Smoke Detector,0.9999287128448486,True
+875,4244,Diode/diode_0059.jpg,6,Diode,6,Diode,0.9999902248382568,True
+876,11418,PCB/pcb_0796.jpg,16,PCB,16,PCB,0.999900221824646,True
+877,3837,Charger Adaptor/charger_adaptor_0779.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999386072158813,True
+878,1236,Battery/battery_1237.jpg,0,Battery,0,Battery,0.9996902942657471,True
+879,12188,Remote/remote_0266.jpg,18,Remote,18,Remote,0.9998791217803955,True
+880,12926,Resistor/resistor_0435.jpg,19,Resistor,19,Resistor,0.9996713399887085,True
+881,6706,LED/led_0018.jpg,11,LED,11,LED,0.9994877576828003,True
+882,13854,Variable Resistor/variable_resistor_0052.jpg,22,Variable Resistor,22,Variable Resistor,0.9999567270278931,True
+883,2539,Capacitor/capacitor_0793.jpg,3,Capacitor,3,Capacitor,0.9997527003288269,True
+884,12969,Resistor/resistor_0478.jpg,19,Resistor,19,Resistor,0.9996128678321838,True
+885,14017,Variable Resistor/variable_resistor_0215.jpg,22,Variable Resistor,22,Variable Resistor,0.9999481439590454,True
+886,9809,Mouse/mouse_0279.jpg,15,Mouse,15,Mouse,0.9998786449432373,True
+887,12847,Resistor/resistor_0356.jpg,19,Resistor,19,Resistor,0.9998575448989868,True
+888,13886,Variable Resistor/variable_resistor_0084.jpg,22,Variable Resistor,22,Variable Resistor,0.9998561143875122,True
+889,959,Battery/battery_0960.jpg,0,Battery,0,Battery,0.9995455145835876,True
+890,6625,Keyboard/keyboard_0623.jpg,10,Keyboard,10,Keyboard,0.9998118281364441,True
+891,5795,Headphone/headphone_1015.jpg,8,Headphone,8,Headphone,0.9983354210853577,True
+892,1386,Battery/battery_1387.jpg,0,Battery,0,Battery,0.9999010562896729,True
+893,5508,Headphone/headphone_0728.jpg,8,Headphone,8,Headphone,0.9987437129020691,True
+894,1307,Battery/battery_1308.jpg,0,Battery,0,Battery,0.994932234287262,True
+895,1180,Battery/battery_1181.jpg,0,Battery,0,Battery,0.9996966123580933,True
+896,8488,Mobile/mobile_0078.jpg,14,Mobile,14,Mobile,0.999679446220398,True
+897,4899,Headphone/headphone_0119.jpg,8,Headphone,8,Headphone,0.9993799924850464,True
+898,5048,Headphone/headphone_0268.jpg,8,Headphone,8,Headphone,0.9991496801376343,True
+899,4129,Digital Oscilloscope/digital_oscilloscope_0141.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9998832941055298,True
+900,11149,PCB/pcb_0527.jpg,16,PCB,16,PCB,0.9998759031295776,True
+901,8385,Light Bulb/light_bulb_0176.jpg,13,Light Bulb,13,Light Bulb,0.9999661445617676,True
+902,12419,Remote/remote_0497.jpg,18,Remote,18,Remote,0.9997220635414124,True
+903,12851,Resistor/resistor_0360.jpg,19,Resistor,19,Resistor,0.9988147020339966,True
+904,1129,Battery/battery_1130.jpg,0,Battery,0,Battery,0.9996715784072876,True
+905,9619,Mouse/mouse_0089.jpg,15,Mouse,15,Mouse,0.9992156028747559,True
+906,2127,Capacitor/capacitor_0381.jpg,3,Capacitor,3,Capacitor,0.9999761581420898,True
+907,7510,LED/led_0822.jpg,11,LED,11,LED,0.9996721744537354,True
+908,2009,Capacitor/capacitor_0263.jpg,3,Capacitor,3,Capacitor,0.9996098875999451,True
+909,5921,IC/ic_0030.jpg,9,IC,9,IC,0.9999945163726807,True
+910,2166,Capacitor/capacitor_0420.jpg,3,Capacitor,3,Capacitor,0.9999567270278931,True
+911,1492,Blood Pressure Monitor/blood_pressure_monitor_0070.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9948727488517761,True
+912,13826,Variable Resistor/variable_resistor_0024.jpg,22,Variable Resistor,22,Variable Resistor,0.9999837875366211,True
+913,459,Battery/battery_0460.jpg,0,Battery,0,Battery,0.9998461008071899,True
+914,8449,Mobile/mobile_0039.jpg,14,Mobile,14,Mobile,0.9990947246551514,True
+915,330,Battery/battery_0331.jpg,0,Battery,0,Battery,0.9988540410995483,True
+916,11921,Photovoltaic Panel/photovoltaic_panel_0156.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999978542327881,True
+917,4771,Flashdrive/flashdrive_0179.jpg,7,Flashdrive,7,Flashdrive,0.9998098015785217,True
+918,7513,LED/led_0825.jpg,11,LED,11,LED,0.999708354473114,True
+919,3600,Charger Adaptor/charger_adaptor_0542.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998328685760498,True
+920,3616,Charger Adaptor/charger_adaptor_0558.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999138593673706,True
+921,10575,Mouse/mouse_1045.jpg,15,Mouse,15,Mouse,0.979395866394043,True
+922,2419,Capacitor/capacitor_0673.jpg,3,Capacitor,3,Capacitor,0.9998842477798462,True
+923,5748,Headphone/headphone_0968.jpg,8,Headphone,8,Headphone,0.9966570138931274,True
+924,1051,Battery/battery_1052.jpg,0,Battery,0,Battery,0.9995301961898804,True
+925,11965,Remote/remote_0043.jpg,18,Remote,18,Remote,0.9998457431793213,True
+926,3014,Capacitor/capacitor_1268.jpg,3,Capacitor,3,Capacitor,0.9996046423912048,True
+927,8386,Light Bulb/light_bulb_0177.jpg,13,Light Bulb,13,Light Bulb,0.9861490726470947,True
+928,10142,Mouse/mouse_0612.jpg,15,Mouse,15,Mouse,0.9993182420730591,True
+929,3916,Charger Adaptor/charger_adaptor_0858.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9534343481063843,True
+930,8616,Mobile/mobile_0206.jpg,14,Mobile,14,Mobile,0.9994471669197083,True
+931,6836,LED/led_0148.jpg,11,LED,11,LED,0.9993606209754944,True
+932,1158,Battery/battery_1159.jpg,0,Battery,0,Battery,0.9998476505279541,True
+933,563,Battery/battery_0564.jpg,0,Battery,0,Battery,0.9994534850120544,True
+934,8070,Laptop/laptop_0385.jpg,12,Laptop,12,Laptop,0.9962206482887268,True
+935,10186,Mouse/mouse_0656.jpg,15,Mouse,15,Mouse,0.9997838139533997,True
+936,2057,Capacitor/capacitor_0311.jpg,3,Capacitor,3,Capacitor,0.9997298121452332,True
+937,2191,Capacitor/capacitor_0445.jpg,3,Capacitor,3,Capacitor,0.9999064207077026,True
+938,2605,Capacitor/capacitor_0859.jpg,3,Capacitor,3,Capacitor,0.9994463324546814,True
+939,91,Battery/battery_0092.jpg,0,Battery,0,Battery,0.9993382096290588,True
+940,1346,Battery/battery_1347.jpg,0,Battery,0,Battery,0.9997195601463318,True
+941,10450,Mouse/mouse_0920.jpg,15,Mouse,15,Mouse,0.999605119228363,True
+942,12491,Remote/remote_0569.jpg,18,Remote,18,Remote,0.9998044371604919,True
+943,13527,Transistor/transistor_0090.jpg,21,Transistor,21,Transistor,0.9987793564796448,True
+944,7212,LED/led_0524.jpg,11,LED,11,LED,0.9997945427894592,True
+945,154,Battery/battery_0155.jpg,0,Battery,0,Battery,0.9947996139526367,True
+946,1104,Battery/battery_1105.jpg,0,Battery,0,Battery,0.9973938465118408,True
+947,9184,Mobile/mobile_0774.jpg,14,Mobile,14,Mobile,0.9998300075531006,True
+948,1577,Cable/cable_0012.jpg,2,Cable,2,Cable,0.9997718930244446,True
+949,7698,Laptop/laptop_0013.jpg,12,Laptop,12,Laptop,0.9999613761901855,True
+950,7289,LED/led_0601.jpg,11,LED,11,LED,0.3229299485683441,True
+951,12428,Remote/remote_0506.jpg,18,Remote,18,Remote,0.9999134540557861,True
+952,960,Battery/battery_0961.jpg,0,Battery,0,Battery,0.9991029500961304,True
+953,8098,Laptop/laptop_0413.jpg,12,Laptop,12,Laptop,0.9996515512466431,True
+954,13961,Variable Resistor/variable_resistor_0159.jpg,22,Variable Resistor,22,Variable Resistor,0.9999821186065674,True
+955,5833,Headphone/headphone_1053.jpg,8,Headphone,8,Headphone,0.9685845971107483,True
+956,7990,Laptop/laptop_0305.jpg,12,Laptop,12,Laptop,0.9995781779289246,True
+957,2049,Capacitor/capacitor_0303.jpg,3,Capacitor,3,Capacitor,0.9999159574508667,True
+958,6802,LED/led_0114.jpg,11,LED,11,LED,0.9997970461845398,True
+959,5479,Headphone/headphone_0699.jpg,8,Headphone,8,Headphone,0.9990357160568237,True
+960,8426,Mobile/mobile_0016.jpg,14,Mobile,14,Mobile,0.9994170665740967,True
+961,11119,PCB/pcb_0497.jpg,16,PCB,16,PCB,0.9998828172683716,True
+962,5519,Headphone/headphone_0739.jpg,8,Headphone,8,Headphone,0.9997881054878235,True
+963,11778,Photovoltaic Panel/photovoltaic_panel_0013.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9739184379577637,True
+964,11299,PCB/pcb_0677.jpg,16,PCB,16,PCB,0.998072624206543,True
+965,1774,Capacitor/capacitor_0028.jpg,3,Capacitor,3,Capacitor,0.9993687272071838,True
+966,14028,Variable Resistor/variable_resistor_0226.jpg,22,Variable Resistor,22,Variable Resistor,0.999972939491272,True
+967,4597,Flashdrive/flashdrive_0005.jpg,7,Flashdrive,7,Flashdrive,0.9999969005584717,True
+968,2321,Capacitor/capacitor_0575.jpg,3,Capacitor,3,Capacitor,0.9883881211280823,True
+969,6535,Keyboard/keyboard_0533.jpg,10,Keyboard,10,Keyboard,0.9998059868812561,True
+970,7699,Laptop/laptop_0014.jpg,12,Laptop,12,Laptop,0.9999227523803711,True
+971,6446,Keyboard/keyboard_0444.jpg,10,Keyboard,10,Keyboard,0.9998582601547241,True
+972,9403,Mobile/mobile_0993.jpg,14,Mobile,14,Mobile,0.9991586208343506,True
+973,13824,Variable Resistor/variable_resistor_0022.jpg,22,Variable Resistor,22,Variable Resistor,0.999958872795105,True
+974,3955,Charger Adaptor/charger_adaptor_0897.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998784065246582,True
+975,6442,Keyboard/keyboard_0440.jpg,10,Keyboard,10,Keyboard,0.9997506737709045,True
+976,6964,LED/led_0276.jpg,11,LED,11,LED,0.9995436072349548,True
+977,6137,Keyboard/keyboard_0135.jpg,10,Keyboard,10,Keyboard,0.9996117949485779,True
+978,4648,Flashdrive/flashdrive_0056.jpg,7,Flashdrive,7,Flashdrive,0.9989670515060425,True
+979,469,Battery/battery_0470.jpg,0,Battery,0,Battery,0.9998675584793091,True
+980,11447,PCB/pcb_0825.jpg,16,PCB,16,PCB,0.9984544515609741,True
+981,2338,Capacitor/capacitor_0592.jpg,3,Capacitor,3,Capacitor,0.9997667670249939,True
+982,4258,Diode/diode_0073.jpg,6,Diode,6,Diode,0.9983073472976685,True
+983,9553,Mouse/mouse_0023.jpg,15,Mouse,15,Mouse,0.9989522695541382,True
+984,11610,PCB/pcb_0988.jpg,16,PCB,16,PCB,0.9996805191040039,True
+985,10259,Mouse/mouse_0729.jpg,15,Mouse,15,Mouse,0.9999257326126099,True
+986,12088,Remote/remote_0166.jpg,18,Remote,18,Remote,0.9995112419128418,True
+987,1011,Battery/battery_1012.jpg,0,Battery,0,Battery,0.9701107740402222,True
+988,3131,Charger Adaptor/charger_adaptor_0073.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998723268508911,True
+989,9203,Mobile/mobile_0793.jpg,14,Mobile,14,Mobile,0.9995307922363281,True
+990,2276,Capacitor/capacitor_0530.jpg,3,Capacitor,3,Capacitor,0.9994920492172241,True
+991,6094,Keyboard/keyboard_0092.jpg,10,Keyboard,10,Keyboard,0.9998161196708679,True
+992,1640,Cable/cable_0075.jpg,2,Cable,2,Cable,0.9999819993972778,True
+993,6027,Keyboard/keyboard_0025.jpg,10,Keyboard,10,Keyboard,0.9995230436325073,True
+994,2896,Capacitor/capacitor_1150.jpg,3,Capacitor,3,Capacitor,0.9996016621589661,True
+995,9111,Mobile/mobile_0701.jpg,14,Mobile,14,Mobile,0.9994239807128906,True
+996,5261,Headphone/headphone_0481.jpg,8,Headphone,8,Headphone,0.9996217489242554,True
+997,8565,Mobile/mobile_0155.jpg,14,Mobile,14,Mobile,0.9863808751106262,True
+998,7667,LED/led_0979.jpg,11,LED,11,LED,0.9977471232414246,True
+999,12601,Resistor/resistor_0110.jpg,19,Resistor,6,Diode,0.07393907010555267,False
+1000,7669,LED/led_0981.jpg,11,LED,11,LED,0.999697208404541,True
+1001,9280,Mobile/mobile_0870.jpg,14,Mobile,14,Mobile,0.9933765530586243,True
+1002,12222,Remote/remote_0300.jpg,18,Remote,18,Remote,0.999962329864502,True
+1003,6663,Keyboard/keyboard_0661.jpg,10,Keyboard,10,Keyboard,0.9996185302734375,True
+1004,13276,Resistor/resistor_0785.jpg,19,Resistor,19,Resistor,0.9997085928916931,True
+1005,2901,Capacitor/capacitor_1155.jpg,3,Capacitor,3,Capacitor,0.9997690320014954,True
+1006,9124,Mobile/mobile_0714.jpg,14,Mobile,14,Mobile,0.9979498982429504,True
+1007,257,Battery/battery_0258.jpg,0,Battery,0,Battery,0.9987176656723022,True
+1008,10763,PCB/pcb_0141.jpg,16,PCB,16,PCB,0.9997197985649109,True
+1009,2723,Capacitor/capacitor_0977.jpg,3,Capacitor,3,Capacitor,0.9983668923377991,True
+1010,1944,Capacitor/capacitor_0198.jpg,3,Capacitor,3,Capacitor,0.9994858503341675,True
+1011,13146,Resistor/resistor_0655.jpg,19,Resistor,19,Resistor,0.9999725818634033,True
+1012,11537,PCB/pcb_0915.jpg,16,PCB,16,PCB,0.9997137188911438,True
+1013,6430,Keyboard/keyboard_0428.jpg,10,Keyboard,10,Keyboard,0.9997630715370178,True
+1014,5607,Headphone/headphone_0827.jpg,8,Headphone,8,Headphone,0.9996591806411743,True
+1015,537,Battery/battery_0538.jpg,0,Battery,0,Battery,0.9989504814147949,True
+1016,12552,Resistor/resistor_0061.jpg,19,Resistor,19,Resistor,0.9985582232475281,True
+1017,6679,Keyboard/keyboard_0677.jpg,10,Keyboard,10,Keyboard,0.9998563528060913,True
+1018,5007,Headphone/headphone_0227.jpg,8,Headphone,8,Headphone,0.9998703002929688,True
+1019,5008,Headphone/headphone_0228.jpg,8,Headphone,8,Headphone,0.999594509601593,True
+1020,10655,PCB/pcb_0033.jpg,16,PCB,16,PCB,0.9991180300712585,True
+1021,6780,LED/led_0092.jpg,11,LED,11,LED,0.9992780089378357,True
+1022,4838,Headphone/headphone_0058.jpg,8,Headphone,8,Headphone,0.9997039437294006,True
+1023,11932,Remote/remote_0010.jpg,18,Remote,18,Remote,0.9999425411224365,True
+1024,5151,Headphone/headphone_0371.jpg,8,Headphone,8,Headphone,0.9996837377548218,True
+1025,8646,Mobile/mobile_0236.jpg,14,Mobile,14,Mobile,0.999796450138092,True
+1026,9585,Mouse/mouse_0055.jpg,15,Mouse,15,Mouse,0.9989857077598572,True
+1027,9281,Mobile/mobile_0871.jpg,14,Mobile,14,Mobile,0.9987840056419373,True
+1028,4363,Diode/diode_0178.jpg,6,Diode,6,Diode,0.9999630451202393,True
+1029,10594,Mouse/mouse_1064.jpg,15,Mouse,15,Mouse,0.9991788268089294,True
+1030,9837,Mouse/mouse_0307.jpg,15,Mouse,15,Mouse,0.9994737505912781,True
+1031,13483,Transistor/transistor_0046.jpg,21,Transistor,21,Transistor,0.9999562501907349,True
+1032,854,Battery/battery_0855.jpg,0,Battery,0,Battery,0.9998089671134949,True
+1033,11522,PCB/pcb_0900.jpg,16,PCB,16,PCB,0.9999364614486694,True
+1034,11513,PCB/pcb_0891.jpg,16,PCB,16,PCB,0.9999072551727295,True
+1035,11404,PCB/pcb_0782.jpg,16,PCB,16,PCB,0.9999386072158813,True
+1036,3438,Charger Adaptor/charger_adaptor_0380.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9993484616279602,True
+1037,8361,Light Bulb/light_bulb_0152.jpg,13,Light Bulb,13,Light Bulb,0.9999775886535645,True
+1038,9123,Mobile/mobile_0713.jpg,14,Mobile,14,Mobile,0.9994895458221436,True
+1039,12593,Resistor/resistor_0102.jpg,19,Resistor,19,Resistor,0.9917287230491638,True
+1040,12849,Resistor/resistor_0358.jpg,19,Resistor,19,Resistor,0.9986502528190613,True
+1041,9641,Mouse/mouse_0111.jpg,15,Mouse,15,Mouse,0.9903208613395691,True
+1042,13658,Transistor/transistor_0221.jpg,21,Transistor,21,Transistor,0.9998519420623779,True
+1043,5876,Headphone/headphone_1096.jpg,8,Headphone,8,Headphone,0.9951209425926208,True
+1044,1020,Battery/battery_1021.jpg,0,Battery,0,Battery,0.9985244870185852,True
+1045,13123,Resistor/resistor_0632.jpg,19,Resistor,19,Resistor,0.9997735619544983,True
+1046,8252,Light Bulb/light_bulb_0043.jpg,13,Light Bulb,13,Light Bulb,0.9997267127037048,True
+1047,7085,LED/led_0397.jpg,11,LED,11,LED,0.9993183612823486,True
+1048,913,Battery/battery_0914.jpg,0,Battery,0,Battery,0.9987012147903442,True
+1049,13834,Variable Resistor/variable_resistor_0032.jpg,22,Variable Resistor,22,Variable Resistor,0.9994900226593018,True
+1050,1755,Capacitor/capacitor_0009.jpg,3,Capacitor,3,Capacitor,0.9990031123161316,True
+1051,4404,Diode/diode_0219.jpg,6,Diode,6,Diode,0.9991893172264099,True
+1052,7261,LED/led_0573.jpg,11,LED,11,LED,0.9994692206382751,True
+1053,2670,Capacitor/capacitor_0924.jpg,3,Capacitor,3,Capacitor,0.9996559619903564,True
+1054,8282,Light Bulb/light_bulb_0073.jpg,13,Light Bulb,8,Headphone,0.5068191289901733,False
+1055,13436,Smoke Detector/smoke_detector_0137.jpg,20,Smoke Detector,20,Smoke Detector,0.9999953508377075,True
+1056,11037,PCB/pcb_0415.jpg,16,PCB,16,PCB,0.9995570778846741,True
+1057,3145,Charger Adaptor/charger_adaptor_0087.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999524354934692,True
+1058,10383,Mouse/mouse_0853.jpg,15,Mouse,15,Mouse,0.9987573623657227,True
+1059,9412,Mobile/mobile_1002.jpg,14,Mobile,14,Mobile,0.999404788017273,True
+1060,9802,Mouse/mouse_0272.jpg,15,Mouse,15,Mouse,0.9998968839645386,True
+1061,3899,Charger Adaptor/charger_adaptor_0841.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995063543319702,True
+1062,8814,Mobile/mobile_0404.jpg,14,Mobile,14,Mobile,0.9998080134391785,True
+1063,4183,Digital Oscilloscope/digital_oscilloscope_0195.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999210834503174,True
+1064,4160,Digital Oscilloscope/digital_oscilloscope_0172.jpg,5,Digital Oscilloscope,20,Smoke Detector,0.9827102422714233,False
+1065,11107,PCB/pcb_0485.jpg,16,PCB,16,PCB,0.9998459815979004,True
+1066,3807,Charger Adaptor/charger_adaptor_0749.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999485015869141,True
+1067,8300,Light Bulb/light_bulb_0091.jpg,13,Light Bulb,13,Light Bulb,0.99937903881073,True
+1068,496,Battery/battery_0497.jpg,0,Battery,0,Battery,0.9997621178627014,True
+1069,10379,Mouse/mouse_0849.jpg,15,Mouse,15,Mouse,0.9987634420394897,True
+1070,10708,PCB/pcb_0086.jpg,16,PCB,16,PCB,0.9997649788856506,True
+1071,6597,Keyboard/keyboard_0595.jpg,10,Keyboard,10,Keyboard,0.9998574256896973,True
+1072,9340,Mobile/mobile_0930.jpg,14,Mobile,14,Mobile,0.9995879530906677,True
+1073,2415,Capacitor/capacitor_0669.jpg,3,Capacitor,3,Capacitor,0.9993682503700256,True
+1074,6864,LED/led_0176.jpg,11,LED,11,LED,0.9999538660049438,True
+1075,1728,Cable/cable_0163.jpg,2,Cable,2,Cable,0.9996216297149658,True
+1076,8435,Mobile/mobile_0025.jpg,14,Mobile,14,Mobile,0.8326565027236938,True
+1077,2466,Capacitor/capacitor_0720.jpg,3,Capacitor,3,Capacitor,0.9996916055679321,True
+1078,7749,Laptop/laptop_0064.jpg,12,Laptop,12,Laptop,0.9997170567512512,True
+1079,5752,Headphone/headphone_0972.jpg,8,Headphone,8,Headphone,0.9993323683738708,True
+1080,4580,Diode/diode_0395.jpg,6,Diode,6,Diode,0.9999121427536011,True
+1081,1756,Capacitor/capacitor_0010.jpg,3,Capacitor,3,Capacitor,0.9939467906951904,True
+1082,6817,LED/led_0129.jpg,11,LED,11,LED,0.999935507774353,True
+1083,10405,Mouse/mouse_0875.jpg,15,Mouse,15,Mouse,0.9992884397506714,True
+1084,7424,LED/led_0736.jpg,11,LED,11,LED,0.9999315738677979,True
+1085,11740,PCB/pcb_1118.jpg,16,PCB,16,PCB,0.9464432001113892,True
+1086,13339,Smoke Detector/smoke_detector_0040.jpg,20,Smoke Detector,20,Smoke Detector,0.9997639060020447,True
+1087,4458,Diode/diode_0273.jpg,6,Diode,6,Diode,0.9998598098754883,True
+1088,12473,Remote/remote_0551.jpg,18,Remote,18,Remote,0.9997761845588684,True
+1089,11271,PCB/pcb_0649.jpg,16,PCB,16,PCB,0.9998632669448853,True
+1090,10447,Mouse/mouse_0917.jpg,15,Mouse,15,Mouse,0.9995265007019043,True
+1091,6805,LED/led_0117.jpg,11,LED,11,LED,0.9997817873954773,True
+1092,12616,Resistor/resistor_0125.jpg,19,Resistor,19,Resistor,0.9998459815979004,True
+1093,9068,Mobile/mobile_0658.jpg,14,Mobile,14,Mobile,0.9996483325958252,True
+1094,2278,Capacitor/capacitor_0532.jpg,3,Capacitor,3,Capacitor,0.9986787438392639,True
+1095,6311,Keyboard/keyboard_0309.jpg,10,Keyboard,10,Keyboard,0.9997785687446594,True
+1096,833,Battery/battery_0834.jpg,0,Battery,0,Battery,0.9993547797203064,True
+1097,391,Battery/battery_0392.jpg,0,Battery,0,Battery,0.9994789958000183,True
+1098,5920,IC/ic_0029.jpg,9,IC,9,IC,0.9999961853027344,True
+1099,3419,Charger Adaptor/charger_adaptor_0361.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992527365684509,True
+1100,10313,Mouse/mouse_0783.jpg,15,Mouse,15,Mouse,0.9998087286949158,True
+1101,1623,Cable/cable_0058.jpg,2,Cable,2,Cable,0.9996916055679321,True
+1102,2124,Capacitor/capacitor_0378.jpg,3,Capacitor,3,Capacitor,0.9999045133590698,True
+1103,9515,Mobile/mobile_1105.jpg,14,Mobile,14,Mobile,0.9998576641082764,True
+1104,7327,LED/led_0639.jpg,11,LED,11,LED,0.9995154142379761,True
+1105,11846,Photovoltaic Panel/photovoltaic_panel_0081.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999970197677612,True
+1106,5580,Headphone/headphone_0800.jpg,8,Headphone,8,Headphone,0.9983032941818237,True
+1107,4560,Diode/diode_0375.jpg,6,Diode,6,Diode,0.9994694590568542,True
+1108,10745,PCB/pcb_0123.jpg,16,PCB,16,PCB,0.9998264908790588,True
+1109,5144,Headphone/headphone_0364.jpg,8,Headphone,8,Headphone,0.9980573058128357,True
+1110,9688,Mouse/mouse_0158.jpg,15,Mouse,15,Mouse,0.9995487332344055,True
+1111,5556,Headphone/headphone_0776.jpg,8,Headphone,8,Headphone,0.997648298740387,True
+1112,7884,Laptop/laptop_0199.jpg,12,Laptop,12,Laptop,0.9999799728393555,True
+1113,2326,Capacitor/capacitor_0580.jpg,3,Capacitor,3,Capacitor,0.986108124256134,True
+1114,1628,Cable/cable_0063.jpg,2,Cable,2,Cable,0.9999485015869141,True
+1115,6427,Keyboard/keyboard_0425.jpg,10,Keyboard,10,Keyboard,0.9996507167816162,True
+1116,564,Battery/battery_0565.jpg,0,Battery,0,Battery,0.9992807507514954,True
+1117,6697,LED/led_0009.jpg,11,LED,11,LED,0.9988968372344971,True
+1118,11280,PCB/pcb_0658.jpg,16,PCB,16,PCB,0.9999229907989502,True
+1119,8451,Mobile/mobile_0041.jpg,14,Mobile,14,Mobile,0.9996054768562317,True
+1120,8533,Mobile/mobile_0123.jpg,14,Mobile,6,Diode,0.28742924332618713,False
+1121,10025,Mouse/mouse_0495.jpg,15,Mouse,15,Mouse,0.9999568462371826,True
+1122,6128,Keyboard/keyboard_0126.jpg,10,Keyboard,10,Keyboard,0.999468982219696,True
+1123,10881,PCB/pcb_0259.jpg,16,PCB,16,PCB,0.9996065497398376,True
+1124,9593,Mouse/mouse_0063.jpg,15,Mouse,15,Mouse,0.9967652559280396,True
+1125,3077,Charger Adaptor/charger_adaptor_0019.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997387528419495,True
+1126,10329,Mouse/mouse_0799.jpg,15,Mouse,15,Mouse,0.9998599290847778,True
+1127,4588,Diode/diode_0403.jpg,6,Diode,6,Diode,0.9920997023582458,True
+1128,6644,Keyboard/keyboard_0642.jpg,10,Keyboard,10,Keyboard,0.9993725419044495,True
+1129,5909,IC/ic_0018.jpg,9,IC,9,IC,0.9999891519546509,True
+1130,13057,Resistor/resistor_0566.jpg,19,Resistor,19,Resistor,0.9975073933601379,True
+1131,5938,IC/ic_0047.jpg,9,IC,9,IC,0.9999992847442627,True
+1132,12372,Remote/remote_0450.jpg,18,Remote,18,Remote,0.9998243451118469,True
+1133,9145,Mobile/mobile_0735.jpg,14,Mobile,14,Mobile,0.9992840886116028,True
+1134,13970,Variable Resistor/variable_resistor_0168.jpg,22,Variable Resistor,22,Variable Resistor,0.9999784231185913,True
+1135,866,Battery/battery_0867.jpg,0,Battery,0,Battery,0.99960857629776,True
+1136,10796,PCB/pcb_0174.jpg,16,PCB,16,PCB,0.999779999256134,True
+1137,10833,PCB/pcb_0211.jpg,16,PCB,16,PCB,0.998473584651947,True
+1138,9259,Mobile/mobile_0849.jpg,14,Mobile,14,Mobile,0.9996739625930786,True
+1139,8866,Mobile/mobile_0456.jpg,14,Mobile,14,Mobile,0.9990183115005493,True
+1140,5090,Headphone/headphone_0310.jpg,8,Headphone,8,Headphone,0.9800785779953003,True
+1141,1227,Battery/battery_1228.jpg,0,Battery,0,Battery,0.9994012117385864,True
+1142,5129,Headphone/headphone_0349.jpg,8,Headphone,8,Headphone,0.9999101161956787,True
+1143,13541,Transistor/transistor_0104.jpg,21,Transistor,21,Transistor,0.9999809265136719,True
+1144,11583,PCB/pcb_0961.jpg,16,PCB,16,PCB,0.9996229410171509,True
+1145,5689,Headphone/headphone_0909.jpg,8,Headphone,8,Headphone,0.9998302459716797,True
+1146,1109,Battery/battery_1110.jpg,0,Battery,0,Battery,0.9993840456008911,True
+1147,6410,Keyboard/keyboard_0408.jpg,10,Keyboard,10,Keyboard,0.9982661604881287,True
+1148,6959,LED/led_0271.jpg,11,LED,11,LED,0.9998806715011597,True
+1149,13770,Transistor/transistor_0333.jpg,21,Transistor,21,Transistor,0.9999957084655762,True
+1150,6336,Keyboard/keyboard_0334.jpg,10,Keyboard,10,Keyboard,0.9999572038650513,True
+1151,1244,Battery/battery_1245.jpg,0,Battery,0,Battery,0.9986866116523743,True
+1152,146,Battery/battery_0147.jpg,0,Battery,0,Battery,0.9979512095451355,True
+1153,8781,Mobile/mobile_0371.jpg,14,Mobile,14,Mobile,0.9998980760574341,True
+1154,2710,Capacitor/capacitor_0964.jpg,3,Capacitor,3,Capacitor,0.999845027923584,True
+1155,13141,Resistor/resistor_0650.jpg,19,Resistor,19,Resistor,0.999243974685669,True
+1156,6369,Keyboard/keyboard_0367.jpg,10,Keyboard,10,Keyboard,0.9999653100967407,True
+1157,2377,Capacitor/capacitor_0631.jpg,3,Capacitor,3,Capacitor,0.9976882934570312,True
+1158,3093,Charger Adaptor/charger_adaptor_0035.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998911619186401,True
+1159,4,Battery/battery_0005.jpg,0,Battery,0,Battery,0.9982510209083557,True
+1160,4076,Digital Oscilloscope/digital_oscilloscope_0088.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9989676475524902,True
+1161,10663,PCB/pcb_0041.jpg,16,PCB,16,PCB,0.9990025162696838,True
+1162,7269,LED/led_0581.jpg,11,LED,11,LED,0.9999871253967285,True
+1163,10867,PCB/pcb_0245.jpg,16,PCB,16,PCB,0.9990403056144714,True
+1164,1770,Capacitor/capacitor_0024.jpg,3,Capacitor,3,Capacitor,0.9996421337127686,True
+1165,10888,PCB/pcb_0266.jpg,16,PCB,16,PCB,0.9997404217720032,True
+1166,10029,Mouse/mouse_0499.jpg,15,Mouse,15,Mouse,0.9998724460601807,True
+1167,6617,Keyboard/keyboard_0615.jpg,10,Keyboard,10,Keyboard,0.9998428821563721,True
+1168,4268,Diode/diode_0083.jpg,6,Diode,6,Diode,0.9998763799667358,True
+1169,10903,PCB/pcb_0281.jpg,16,PCB,16,PCB,0.9996347427368164,True
+1170,1683,Cable/cable_0118.jpg,2,Cable,7,Flashdrive,0.39138394594192505,False
+1171,2533,Capacitor/capacitor_0787.jpg,3,Capacitor,3,Capacitor,0.9997673630714417,True
+1172,2272,Capacitor/capacitor_0526.jpg,3,Capacitor,3,Capacitor,0.9950467348098755,True
+1173,3408,Charger Adaptor/charger_adaptor_0350.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997867941856384,True
+1174,10136,Mouse/mouse_0606.jpg,15,Mouse,15,Mouse,0.9996095299720764,True
+1175,1796,Capacitor/capacitor_0050.jpg,3,Capacitor,3,Capacitor,0.9998894929885864,True
+1176,12893,Resistor/resistor_0402.jpg,19,Resistor,19,Resistor,0.9988179802894592,True
+1177,13321,Smoke Detector/smoke_detector_0022.jpg,20,Smoke Detector,20,Smoke Detector,0.9999966621398926,True
+1178,8171,Laptop/laptop_0486.jpg,12,Laptop,12,Laptop,0.9997709393501282,True
+1179,5724,Headphone/headphone_0944.jpg,8,Headphone,8,Headphone,0.9997156262397766,True
+1180,11695,PCB/pcb_1073.jpg,16,PCB,16,PCB,0.9998726844787598,True
+1181,12020,Remote/remote_0098.jpg,18,Remote,18,Remote,0.999901533126831,True
+1182,800,Battery/battery_0801.jpg,0,Battery,0,Battery,0.9988870024681091,True
+1183,3634,Charger Adaptor/charger_adaptor_0576.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9985356330871582,True
+1184,7577,LED/led_0889.jpg,11,LED,11,LED,0.9991801381111145,True
+1185,95,Battery/battery_0096.jpg,0,Battery,0,Battery,0.9994018077850342,True
+1186,13267,Resistor/resistor_0776.jpg,19,Resistor,19,Resistor,0.9999352693557739,True
+1187,11850,Photovoltaic Panel/photovoltaic_panel_0085.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999806880950928,True
+1188,5542,Headphone/headphone_0762.jpg,8,Headphone,8,Headphone,0.9970881342887878,True
+1189,10337,Mouse/mouse_0807.jpg,15,Mouse,15,Mouse,0.9979720711708069,True
+1190,13186,Resistor/resistor_0695.jpg,19,Resistor,19,Resistor,0.9997486472129822,True
+1191,9270,Mobile/mobile_0860.jpg,14,Mobile,14,Mobile,0.9994762539863586,True
+1192,5642,Headphone/headphone_0862.jpg,8,Headphone,8,Headphone,0.9999433755874634,True
+1193,455,Battery/battery_0456.jpg,0,Battery,0,Battery,0.9995417594909668,True
+1194,1238,Battery/battery_1239.jpg,0,Battery,0,Battery,0.9999663829803467,True
+1195,279,Battery/battery_0280.jpg,0,Battery,0,Battery,0.9998379945755005,True
+1196,4676,Flashdrive/flashdrive_0084.jpg,7,Flashdrive,7,Flashdrive,0.9999687671661377,True
+1197,10577,Mouse/mouse_1047.jpg,15,Mouse,15,Mouse,0.9905378818511963,True
+1198,2351,Capacitor/capacitor_0605.jpg,3,Capacitor,3,Capacitor,0.9996689558029175,True
+1199,6678,Keyboard/keyboard_0676.jpg,10,Keyboard,10,Keyboard,0.9999064207077026,True
+1200,1653,Cable/cable_0088.jpg,2,Cable,2,Cable,0.9999879598617554,True
+1201,8671,Mobile/mobile_0261.jpg,14,Mobile,14,Mobile,0.999964714050293,True
+1202,11124,PCB/pcb_0502.jpg,16,PCB,16,PCB,0.9998775720596313,True
+1203,8745,Mobile/mobile_0335.jpg,14,Mobile,14,Mobile,0.9988571405410767,True
+1204,1317,Battery/battery_1318.jpg,0,Battery,0,Battery,0.9989603757858276,True
+1205,2048,Capacitor/capacitor_0302.jpg,3,Capacitor,3,Capacitor,0.996570348739624,True
+1206,9409,Mobile/mobile_0999.jpg,14,Mobile,14,Mobile,0.9992696642875671,True
+1207,12296,Remote/remote_0374.jpg,18,Remote,18,Remote,0.9999306201934814,True
+1208,709,Battery/battery_0710.jpg,0,Battery,0,Battery,0.9979051351547241,True
+1209,5440,Headphone/headphone_0660.jpg,8,Headphone,8,Headphone,0.9993124008178711,True
+1210,10964,PCB/pcb_0342.jpg,16,PCB,16,PCB,0.9993840456008911,True
+1211,7054,LED/led_0366.jpg,11,LED,11,LED,0.999524712562561,True
+1212,4233,Diode/diode_0048.jpg,6,Diode,6,Diode,0.9998799562454224,True
+1213,3293,Charger Adaptor/charger_adaptor_0235.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995818734169006,True
+1214,1745,Cable/cable_0180.jpg,2,Cable,2,Cable,0.9999008178710938,True
+1215,5310,Headphone/headphone_0530.jpg,8,Headphone,8,Headphone,0.9993811845779419,True
+1216,6349,Keyboard/keyboard_0347.jpg,10,Keyboard,10,Keyboard,0.9999762773513794,True
+1217,4957,Headphone/headphone_0177.jpg,8,Headphone,8,Headphone,0.9988607168197632,True
+1218,1602,Cable/cable_0037.jpg,2,Cable,2,Cable,0.9961082339286804,True
+1219,3446,Charger Adaptor/charger_adaptor_0388.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997808337211609,True
+1220,10875,PCB/pcb_0253.jpg,16,PCB,16,PCB,0.9994021654129028,True
+1221,3089,Charger Adaptor/charger_adaptor_0031.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995647072792053,True
+1222,12052,Remote/remote_0130.jpg,18,Remote,18,Remote,0.9948999285697937,True
+1223,13364,Smoke Detector/smoke_detector_0065.jpg,20,Smoke Detector,20,Smoke Detector,0.9949383735656738,True
+1224,12158,Remote/remote_0236.jpg,18,Remote,18,Remote,0.9998340606689453,True
+1225,1045,Battery/battery_1046.jpg,0,Battery,0,Battery,0.9986757636070251,True
+1226,3838,Charger Adaptor/charger_adaptor_0780.jpg,4,Charger Adaptor,4,Charger Adaptor,0.5460866093635559,True
+1227,5755,Headphone/headphone_0975.jpg,8,Headphone,8,Headphone,0.9942055344581604,True
+1228,4336,Diode/diode_0151.jpg,6,Diode,6,Diode,0.9999200105667114,True
+1229,3828,Charger Adaptor/charger_adaptor_0770.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992809891700745,True
+1230,7056,LED/led_0368.jpg,11,LED,11,LED,0.9992002844810486,True
+1231,5839,Headphone/headphone_1059.jpg,8,Headphone,8,Headphone,0.9723165035247803,True
+1232,10113,Mouse/mouse_0583.jpg,15,Mouse,15,Mouse,0.9996923208236694,True
+1233,10623,PCB/pcb_0001.jpg,16,PCB,16,PCB,0.999660849571228,True
+1234,2823,Capacitor/capacitor_1077.jpg,3,Capacitor,3,Capacitor,0.9992648959159851,True
+1235,4565,Diode/diode_0380.jpg,6,Diode,6,Diode,0.9999071359634399,True
+1236,12408,Remote/remote_0486.jpg,18,Remote,18,Remote,0.999860405921936,True
+1237,4885,Headphone/headphone_0105.jpg,8,Headphone,8,Headphone,0.999862551689148,True
+1238,8395,Light Bulb/light_bulb_0186.jpg,13,Light Bulb,8,Headphone,0.8487173914909363,False
+1239,2330,Capacitor/capacitor_0584.jpg,3,Capacitor,3,Capacitor,0.9997096657752991,True
+1240,9656,Mouse/mouse_0126.jpg,15,Mouse,15,Mouse,0.9732251167297363,True
+1241,6865,LED/led_0177.jpg,11,LED,11,LED,0.9998939037322998,True
+1242,4367,Diode/diode_0182.jpg,6,Diode,6,Diode,0.9999518394470215,True
+1243,222,Battery/battery_0223.jpg,0,Battery,0,Battery,0.9998356103897095,True
+1244,13202,Resistor/resistor_0711.jpg,19,Resistor,19,Resistor,0.9995548129081726,True
+1245,5017,Headphone/headphone_0237.jpg,8,Headphone,8,Headphone,0.9926559925079346,True
+1246,11245,PCB/pcb_0623.jpg,16,PCB,16,PCB,0.9998559951782227,True
+1247,8637,Mobile/mobile_0227.jpg,14,Mobile,14,Mobile,0.9983804225921631,True
+1248,387,Battery/battery_0388.jpg,0,Battery,0,Battery,0.9996185302734375,True
+1249,7572,LED/led_0884.jpg,11,LED,11,LED,0.9998886585235596,True
+1250,11673,PCB/pcb_1051.jpg,16,PCB,16,PCB,0.9997959733009338,True
+1251,12974,Resistor/resistor_0483.jpg,19,Resistor,19,Resistor,0.9995131492614746,True
+1252,13569,Transistor/transistor_0132.jpg,21,Transistor,21,Transistor,0.999910831451416,True
+1253,13745,Transistor/transistor_0308.jpg,21,Transistor,21,Transistor,0.9998583793640137,True
+1254,12938,Resistor/resistor_0447.jpg,19,Resistor,19,Resistor,0.9975963234901428,True
+1255,5452,Headphone/headphone_0672.jpg,8,Headphone,8,Headphone,0.9997604489326477,True
+1256,5718,Headphone/headphone_0938.jpg,8,Headphone,8,Headphone,0.9991275668144226,True
+1257,6542,Keyboard/keyboard_0540.jpg,10,Keyboard,10,Keyboard,0.9988018274307251,True
+1258,9156,Mobile/mobile_0746.jpg,14,Mobile,14,Mobile,0.9989097118377686,True
+1259,11462,PCB/pcb_0840.jpg,16,PCB,16,PCB,0.9994213581085205,True
+1260,3508,Charger Adaptor/charger_adaptor_0450.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9983633160591125,True
+1261,8005,Laptop/laptop_0320.jpg,12,Laptop,12,Laptop,0.9988333582878113,True
+1262,9999,Mouse/mouse_0469.jpg,15,Mouse,15,Mouse,0.9999176263809204,True
+1263,9219,Mobile/mobile_0809.jpg,14,Mobile,14,Mobile,0.9915555119514465,True
+1264,1231,Battery/battery_1232.jpg,0,Battery,0,Battery,0.9997108578681946,True
+1265,2081,Capacitor/capacitor_0335.jpg,3,Capacitor,3,Capacitor,0.9997863173484802,True
+1266,5364,Headphone/headphone_0584.jpg,8,Headphone,8,Headphone,0.9982587695121765,True
+1267,13694,Transistor/transistor_0257.jpg,21,Transistor,21,Transistor,0.9998525381088257,True
+1268,4480,Diode/diode_0295.jpg,6,Diode,6,Diode,0.9991287589073181,True
+1269,3731,Charger Adaptor/charger_adaptor_0673.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9990637898445129,True
+1270,5892,IC/ic_0001.jpg,9,IC,9,IC,0.9999914169311523,True
+1271,11368,PCB/pcb_0746.jpg,16,PCB,16,PCB,0.9995551705360413,True
+1272,2267,Capacitor/capacitor_0521.jpg,3,Capacitor,3,Capacitor,0.9994953870773315,True
+1273,13852,Variable Resistor/variable_resistor_0050.jpg,22,Variable Resistor,22,Variable Resistor,0.9999830722808838,True
+1274,8121,Laptop/laptop_0436.jpg,12,Laptop,12,Laptop,0.9992586970329285,True
+1275,11301,PCB/pcb_0679.jpg,16,PCB,16,PCB,0.9983569979667664,True
+1276,1898,Capacitor/capacitor_0152.jpg,3,Capacitor,3,Capacitor,0.9974767565727234,True
+1277,12318,Remote/remote_0396.jpg,18,Remote,18,Remote,0.9995706677436829,True
+1278,3421,Charger Adaptor/charger_adaptor_0363.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999079704284668,True
+1279,761,Battery/battery_0762.jpg,0,Battery,0,Battery,0.9997608065605164,True
+1280,7507,LED/led_0819.jpg,11,LED,11,LED,0.9993095397949219,True
+1281,12588,Resistor/resistor_0097.jpg,19,Resistor,19,Resistor,0.9983620047569275,True
+1282,3402,Charger Adaptor/charger_adaptor_0344.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999775886535645,True
+1283,2089,Capacitor/capacitor_0343.jpg,3,Capacitor,3,Capacitor,0.9998419284820557,True
+1284,685,Battery/battery_0686.jpg,0,Battery,0,Battery,0.9995924830436707,True
+1285,13451,Transistor/transistor_0014.jpg,21,Transistor,21,Transistor,0.999749481678009,True
+1286,3163,Charger Adaptor/charger_adaptor_0105.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996875524520874,True
+1287,10433,Mouse/mouse_0903.jpg,15,Mouse,15,Mouse,0.9950761198997498,True
+1288,2988,Capacitor/capacitor_1242.jpg,3,Capacitor,3,Capacitor,0.999716579914093,True
+1289,4558,Diode/diode_0373.jpg,6,Diode,6,Diode,0.9998965263366699,True
+1290,4811,Headphone/headphone_0031.jpg,8,Headphone,8,Headphone,0.945672333240509,True
+1291,3055,Capacitor/capacitor_1309.jpg,3,Capacitor,3,Capacitor,0.9988105297088623,True
+1292,4169,Digital Oscilloscope/digital_oscilloscope_0181.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999963045120239,True
+1293,3676,Charger Adaptor/charger_adaptor_0618.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995478987693787,True
+1294,13134,Resistor/resistor_0643.jpg,19,Resistor,19,Resistor,0.9998985528945923,True
+1295,293,Battery/battery_0294.jpg,0,Battery,0,Battery,0.9993844032287598,True
+1296,7506,LED/led_0818.jpg,11,LED,11,LED,0.9994472861289978,True
+1297,3171,Charger Adaptor/charger_adaptor_0113.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999774158000946,True
+1298,13967,Variable Resistor/variable_resistor_0165.jpg,22,Variable Resistor,22,Variable Resistor,0.9999518394470215,True
+1299,7679,LED/led_0991.jpg,11,LED,11,LED,0.999755322933197,True
+1300,8427,Mobile/mobile_0017.jpg,14,Mobile,14,Mobile,0.9981821775436401,True
+1301,749,Battery/battery_0750.jpg,0,Battery,0,Battery,0.9956728219985962,True
+1302,121,Battery/battery_0122.jpg,0,Battery,0,Battery,0.9994370341300964,True
+1303,3965,Charger Adaptor/charger_adaptor_0907.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9967755675315857,True
+1304,11388,PCB/pcb_0766.jpg,16,PCB,16,PCB,0.9994487166404724,True
+1305,2998,Capacitor/capacitor_1252.jpg,3,Capacitor,3,Capacitor,0.9999715089797974,True
+1306,12768,Resistor/resistor_0277.jpg,19,Resistor,19,Resistor,0.9996371269226074,True
+1307,9132,Mobile/mobile_0722.jpg,14,Mobile,14,Mobile,0.9991934895515442,True
+1308,1644,Cable/cable_0079.jpg,2,Cable,2,Cable,0.9999983310699463,True
+1309,11089,PCB/pcb_0467.jpg,16,PCB,16,PCB,0.9990805387496948,True
+1310,5497,Headphone/headphone_0717.jpg,8,Headphone,8,Headphone,0.9981037378311157,True
+1311,12988,Resistor/resistor_0497.jpg,19,Resistor,19,Resistor,0.9994766116142273,True
+1312,13346,Smoke Detector/smoke_detector_0047.jpg,20,Smoke Detector,20,Smoke Detector,0.999963641166687,True
+1313,12603,Resistor/resistor_0112.jpg,19,Resistor,19,Resistor,0.9996932744979858,True
+1314,12671,Resistor/resistor_0180.jpg,19,Resistor,19,Resistor,0.9980782270431519,True
+1315,3259,Charger Adaptor/charger_adaptor_0201.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998747110366821,True
+1316,8798,Mobile/mobile_0388.jpg,14,Mobile,14,Mobile,0.9980834722518921,True
+1317,3099,Charger Adaptor/charger_adaptor_0041.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9983543157577515,True
+1318,12425,Remote/remote_0503.jpg,18,Remote,18,Remote,0.999815046787262,True
+1319,2597,Capacitor/capacitor_0851.jpg,3,Capacitor,3,Capacitor,0.9998875856399536,True
+1320,9057,Mobile/mobile_0647.jpg,14,Mobile,14,Mobile,0.9980219602584839,True
+1321,13068,Resistor/resistor_0577.jpg,19,Resistor,19,Resistor,0.9990621209144592,True
+1322,9468,Mobile/mobile_1058.jpg,14,Mobile,14,Mobile,0.999606192111969,True
+1323,8916,Mobile/mobile_0506.jpg,14,Mobile,14,Mobile,0.9995406866073608,True
+1324,951,Battery/battery_0952.jpg,0,Battery,0,Battery,0.9987196922302246,True
+1325,5291,Headphone/headphone_0511.jpg,8,Headphone,8,Headphone,0.9998396635055542,True
+1326,6173,Keyboard/keyboard_0171.jpg,10,Keyboard,10,Keyboard,0.9999340772628784,True
+1327,6505,Keyboard/keyboard_0503.jpg,10,Keyboard,10,Keyboard,0.9995632767677307,True
+1328,8896,Mobile/mobile_0486.jpg,14,Mobile,14,Mobile,0.9987044334411621,True
+1329,2375,Capacitor/capacitor_0629.jpg,3,Capacitor,3,Capacitor,0.9999322891235352,True
+1330,12781,Resistor/resistor_0290.jpg,19,Resistor,19,Resistor,0.9994009733200073,True
+1331,10929,PCB/pcb_0307.jpg,16,PCB,16,PCB,0.9992755055427551,True
+1332,13111,Resistor/resistor_0620.jpg,19,Resistor,19,Resistor,0.9995942711830139,True
+1333,11853,Photovoltaic Panel/photovoltaic_panel_0088.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999980926513672,True
+1334,3369,Charger Adaptor/charger_adaptor_0311.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997397065162659,True
+1335,5589,Headphone/headphone_0809.jpg,8,Headphone,8,Headphone,0.9981402158737183,True
+1336,7956,Laptop/laptop_0271.jpg,12,Laptop,12,Laptop,0.9991334080696106,True
+1337,8873,Mobile/mobile_0463.jpg,14,Mobile,14,Mobile,0.999897837638855,True
+1338,4053,Digital Oscilloscope/digital_oscilloscope_0065.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999972581863403,True
+1339,11163,PCB/pcb_0541.jpg,16,PCB,16,PCB,0.9997045397758484,True
+1340,13665,Transistor/transistor_0228.jpg,21,Transistor,21,Transistor,0.9999321699142456,True
+1341,1113,Battery/battery_1114.jpg,0,Battery,0,Battery,0.9908080697059631,True
+1342,6687,Keyboard/keyboard_0685.jpg,10,Keyboard,10,Keyboard,0.9989697933197021,True
+1343,5337,Headphone/headphone_0557.jpg,8,Headphone,8,Headphone,0.9991938471794128,True
+1344,2422,Capacitor/capacitor_0676.jpg,3,Capacitor,3,Capacitor,0.866503894329071,True
+1345,6820,LED/led_0132.jpg,11,LED,11,LED,0.9999063014984131,True
+1346,9162,Mobile/mobile_0752.jpg,14,Mobile,14,Mobile,0.9993448853492737,True
+1347,7711,Laptop/laptop_0026.jpg,12,Laptop,12,Laptop,0.9997711777687073,True
+1348,13065,Resistor/resistor_0574.jpg,19,Resistor,19,Resistor,0.9997648596763611,True
+1349,46,Battery/battery_0047.jpg,0,Battery,0,Battery,0.9988493919372559,True
+1350,9348,Mobile/mobile_0938.jpg,14,Mobile,14,Mobile,0.9999209642410278,True
+1351,5791,Headphone/headphone_1011.jpg,8,Headphone,8,Headphone,0.9979304075241089,True
+1352,8243,Light Bulb/light_bulb_0034.jpg,13,Light Bulb,13,Light Bulb,0.9999927282333374,True
+1353,7337,LED/led_0649.jpg,11,LED,11,LED,0.9993184804916382,True
+1354,719,Battery/battery_0720.jpg,0,Battery,0,Battery,0.9987634420394897,True
+1355,8021,Laptop/laptop_0336.jpg,12,Laptop,12,Laptop,0.9993963241577148,True
+1356,5814,Headphone/headphone_1034.jpg,8,Headphone,8,Headphone,0.9997630715370178,True
+1357,3716,Charger Adaptor/charger_adaptor_0658.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9982268214225769,True
+1358,7917,Laptop/laptop_0232.jpg,12,Laptop,12,Laptop,0.9999544620513916,True
+1359,12255,Remote/remote_0333.jpg,18,Remote,18,Remote,0.9996140599250793,True
+1360,10876,PCB/pcb_0254.jpg,16,PCB,16,PCB,0.9996922016143799,True
+1361,13203,Resistor/resistor_0712.jpg,19,Resistor,19,Resistor,0.9973516464233398,True
+1362,12148,Remote/remote_0226.jpg,18,Remote,18,Remote,0.9995669722557068,True
+1363,7284,LED/led_0596.jpg,11,LED,11,LED,0.9999979734420776,True
+1364,8746,Mobile/mobile_0336.jpg,14,Mobile,14,Mobile,0.9998190999031067,True
+1365,3464,Charger Adaptor/charger_adaptor_0406.jpg,4,Charger Adaptor,4,Charger Adaptor,0.998056173324585,True
+1366,7639,LED/led_0951.jpg,11,LED,11,LED,0.999754011631012,True
+1367,4808,Headphone/headphone_0028.jpg,8,Headphone,8,Headphone,0.9996523857116699,True
+1368,12842,Resistor/resistor_0351.jpg,19,Resistor,19,Resistor,0.9999240636825562,True
+1369,2949,Capacitor/capacitor_1203.jpg,3,Capacitor,3,Capacitor,0.9995705485343933,True
+1370,6255,Keyboard/keyboard_0253.jpg,10,Keyboard,10,Keyboard,0.9997829794883728,True
+1371,8581,Mobile/mobile_0171.jpg,14,Mobile,14,Mobile,0.9941102862358093,True
+1372,2749,Capacitor/capacitor_1003.jpg,3,Capacitor,3,Capacitor,0.9992054104804993,True
+1373,7249,LED/led_0561.jpg,11,LED,11,LED,0.9998478889465332,True
+1374,5506,Headphone/headphone_0726.jpg,8,Headphone,8,Headphone,0.9988724589347839,True
+1375,8855,Mobile/mobile_0445.jpg,14,Mobile,14,Mobile,0.9999693632125854,True
+1376,4507,Diode/diode_0322.jpg,6,Diode,6,Diode,0.9994551539421082,True
+1377,10622,Mouse/mouse_1092.jpg,15,Mouse,15,Mouse,0.9988821148872375,True
+1378,6877,LED/led_0189.jpg,11,LED,11,LED,0.9999668598175049,True
+1379,4397,Diode/diode_0212.jpg,6,Diode,6,Diode,0.9998637437820435,True
+1380,5759,Headphone/headphone_0979.jpg,8,Headphone,8,Headphone,0.9827517867088318,True
+1381,1025,Battery/battery_1026.jpg,0,Battery,0,Battery,0.9987175464630127,True
+1382,3291,Charger Adaptor/charger_adaptor_0233.jpg,4,Charger Adaptor,4,Charger Adaptor,0.998902440071106,True
+1383,10970,PCB/pcb_0348.jpg,16,PCB,16,PCB,0.9995903372764587,True
+1384,5610,Headphone/headphone_0830.jpg,8,Headphone,8,Headphone,0.9996341466903687,True
+1385,5459,Headphone/headphone_0679.jpg,8,Headphone,8,Headphone,0.998343825340271,True
+1386,2817,Capacitor/capacitor_1071.jpg,3,Capacitor,3,Capacitor,0.9997078776359558,True
+1387,8199,Laptop/laptop_0514.jpg,12,Laptop,12,Laptop,0.9999924898147583,True
+1388,2054,Capacitor/capacitor_0308.jpg,3,Capacitor,3,Capacitor,0.9998865127563477,True
+1389,253,Battery/battery_0254.jpg,0,Battery,0,Battery,0.9992949962615967,True
+1390,13567,Transistor/transistor_0130.jpg,21,Transistor,21,Transistor,0.9988059997558594,True
+1391,13097,Resistor/resistor_0606.jpg,19,Resistor,19,Resistor,0.9990864992141724,True
+1392,5231,Headphone/headphone_0451.jpg,8,Headphone,8,Headphone,0.9992402791976929,True
+1393,9876,Mouse/mouse_0346.jpg,15,Mouse,15,Mouse,0.9997492432594299,True
+1394,5849,Headphone/headphone_1069.jpg,8,Headphone,8,Headphone,0.9996237754821777,True
+1395,3976,Charger Adaptor/charger_adaptor_0918.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997510313987732,True
+1396,12066,Remote/remote_0144.jpg,18,Remote,18,Remote,0.9997784495353699,True
+1397,6591,Keyboard/keyboard_0589.jpg,10,Keyboard,10,Keyboard,0.999281108379364,True
+1398,10126,Mouse/mouse_0596.jpg,15,Mouse,15,Mouse,0.998944103717804,True
+1399,769,Battery/battery_0770.jpg,0,Battery,0,Battery,0.9989952445030212,True
+1400,10817,PCB/pcb_0195.jpg,16,PCB,16,PCB,0.9994937181472778,True
+1401,7893,Laptop/laptop_0208.jpg,12,Laptop,12,Laptop,0.9997259974479675,True
+1402,10743,PCB/pcb_0121.jpg,16,PCB,16,PCB,0.9998206496238708,True
+1403,766,Battery/battery_0767.jpg,0,Battery,0,Battery,0.9989206790924072,True
+1404,12361,Remote/remote_0439.jpg,18,Remote,18,Remote,0.9994812607765198,True
+1405,8583,Mobile/mobile_0173.jpg,14,Mobile,14,Mobile,0.9972825050354004,True
+1406,7204,LED/led_0516.jpg,11,LED,11,LED,0.9977153539657593,True
+1407,9159,Mobile/mobile_0749.jpg,14,Mobile,14,Mobile,0.9994022846221924,True
+1408,1184,Battery/battery_1185.jpg,0,Battery,0,Battery,0.9995610117912292,True
+1409,13277,Resistor/resistor_0786.jpg,19,Resistor,19,Resistor,0.9995874762535095,True
+1410,10698,PCB/pcb_0076.jpg,16,PCB,16,PCB,0.9996839761734009,True
+1411,6917,LED/led_0229.jpg,11,LED,11,LED,0.9997026324272156,True
+1412,13182,Resistor/resistor_0691.jpg,19,Resistor,19,Resistor,0.9999113082885742,True
+1413,10647,PCB/pcb_0025.jpg,16,PCB,16,PCB,0.9990527033805847,True
+1414,3462,Charger Adaptor/charger_adaptor_0404.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995404481887817,True
+1415,9760,Mouse/mouse_0230.jpg,15,Mouse,15,Mouse,0.9998440742492676,True
+1416,3809,Charger Adaptor/charger_adaptor_0751.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9605247974395752,True
+1417,13589,Transistor/transistor_0152.jpg,21,Transistor,21,Transistor,0.9999853372573853,True
+1418,6298,Keyboard/keyboard_0296.jpg,10,Keyboard,10,Keyboard,0.9999957084655762,True
+1419,9830,Mouse/mouse_0300.jpg,15,Mouse,15,Mouse,0.9988515377044678,True
+1420,134,Battery/battery_0135.jpg,0,Battery,0,Battery,0.9995050430297852,True
+1421,6238,Keyboard/keyboard_0236.jpg,10,Keyboard,10,Keyboard,0.9999709129333496,True
+1422,4724,Flashdrive/flashdrive_0132.jpg,7,Flashdrive,7,Flashdrive,0.9999979734420776,True
+1423,4312,Diode/diode_0127.jpg,6,Diode,6,Diode,0.9999226331710815,True
+1424,9349,Mobile/mobile_0939.jpg,14,Mobile,14,Mobile,0.9998224377632141,True
+1425,6321,Keyboard/keyboard_0319.jpg,10,Keyboard,10,Keyboard,0.9999648332595825,True
+1426,35,Battery/battery_0036.jpg,0,Battery,0,Battery,0.9991723299026489,True
+1427,11514,PCB/pcb_0892.jpg,16,PCB,16,PCB,0.9996073842048645,True
+1428,2434,Capacitor/capacitor_0688.jpg,3,Capacitor,3,Capacitor,0.9979463219642639,True
+1429,5049,Headphone/headphone_0269.jpg,8,Headphone,8,Headphone,0.9995629191398621,True
+1430,1383,Battery/battery_1384.jpg,0,Battery,0,Battery,0.9995988011360168,True
+1431,10366,Mouse/mouse_0836.jpg,15,Mouse,15,Mouse,0.9981396198272705,True
+1432,9431,Mobile/mobile_1021.jpg,14,Mobile,14,Mobile,0.9997591376304626,True
+1433,5500,Headphone/headphone_0720.jpg,8,Headphone,8,Headphone,0.9990662932395935,True
+1434,11862,Photovoltaic Panel/photovoltaic_panel_0097.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999890327453613,True
+1435,12609,Resistor/resistor_0118.jpg,19,Resistor,19,Resistor,0.998806357383728,True
+1436,11836,Photovoltaic Panel/photovoltaic_panel_0071.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999728202819824,True
+1437,9497,Mobile/mobile_1087.jpg,14,Mobile,14,Mobile,0.6368911862373352,True
+1438,12578,Resistor/resistor_0087.jpg,19,Resistor,19,Resistor,0.9932233095169067,True
+1439,5391,Headphone/headphone_0611.jpg,8,Headphone,8,Headphone,0.9999011754989624,True
+1440,11727,PCB/pcb_1105.jpg,16,PCB,16,PCB,0.999902606010437,True
+1441,5846,Headphone/headphone_1066.jpg,8,Headphone,8,Headphone,0.998105525970459,True
+1442,4429,Diode/diode_0244.jpg,6,Diode,6,Diode,0.999861478805542,True
+1443,4013,Digital Oscilloscope/digital_oscilloscope_0025.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9998841285705566,True
+1444,7565,LED/led_0877.jpg,11,LED,11,LED,0.9996833801269531,True
+1445,3039,Capacitor/capacitor_1293.jpg,3,Capacitor,3,Capacitor,0.9995046854019165,True
+1446,2839,Capacitor/capacitor_1093.jpg,3,Capacitor,3,Capacitor,0.9651843309402466,True
+1447,2756,Capacitor/capacitor_1010.jpg,3,Capacitor,3,Capacitor,0.9996076226234436,True
+1448,646,Battery/battery_0647.jpg,0,Battery,0,Battery,0.9990894794464111,True
+1449,12641,Resistor/resistor_0150.jpg,19,Resistor,19,Resistor,0.9999728202819824,True
+1450,13399,Smoke Detector/smoke_detector_0100.jpg,20,Smoke Detector,20,Smoke Detector,0.9895721673965454,True
+1451,2501,Capacitor/capacitor_0755.jpg,3,Capacitor,3,Capacitor,0.9996445178985596,True
+1452,315,Battery/battery_0316.jpg,0,Battery,0,Battery,0.9994986057281494,True
+1453,740,Battery/battery_0741.jpg,0,Battery,0,Battery,0.999840259552002,True
+1454,3376,Charger Adaptor/charger_adaptor_0318.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998576641082764,True
+1455,10536,Mouse/mouse_1006.jpg,15,Mouse,15,Mouse,0.9985893368721008,True
+1456,4707,Flashdrive/flashdrive_0115.jpg,7,Flashdrive,7,Flashdrive,0.9999672174453735,True
+1457,6402,Keyboard/keyboard_0400.jpg,10,Keyboard,10,Keyboard,0.9998946189880371,True
+1458,6305,Keyboard/keyboard_0303.jpg,10,Keyboard,10,Keyboard,0.999724805355072,True
+1459,11942,Remote/remote_0020.jpg,18,Remote,18,Remote,0.999962568283081,True
+1460,2799,Capacitor/capacitor_1053.jpg,3,Capacitor,3,Capacitor,0.9997581839561462,True
+1461,8274,Light Bulb/light_bulb_0065.jpg,13,Light Bulb,13,Light Bulb,0.9999994039535522,True
+1462,8698,Mobile/mobile_0288.jpg,14,Mobile,14,Mobile,0.9997119307518005,True
+1463,11155,PCB/pcb_0533.jpg,16,PCB,16,PCB,0.9999091625213623,True
+1464,8072,Laptop/laptop_0387.jpg,12,Laptop,12,Laptop,0.9985180497169495,True
+1465,216,Battery/battery_0217.jpg,0,Battery,0,Battery,0.9998387098312378,True
+1466,9353,Mobile/mobile_0943.jpg,14,Mobile,14,Mobile,0.9998732805252075,True
+1467,4569,Diode/diode_0384.jpg,6,Diode,6,Diode,0.9998906850814819,True
+1468,11391,PCB/pcb_0769.jpg,16,PCB,16,PCB,0.9998972415924072,True
+1469,10332,Mouse/mouse_0802.jpg,15,Mouse,15,Mouse,0.9993653893470764,True
+1470,3733,Charger Adaptor/charger_adaptor_0675.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997484087944031,True
+1471,822,Battery/battery_0823.jpg,0,Battery,0,Battery,0.9997038245201111,True
+1472,11557,PCB/pcb_0935.jpg,16,PCB,16,PCB,0.9997866749763489,True
+1473,4253,Diode/diode_0068.jpg,6,Diode,6,Diode,0.9932798743247986,True
+1474,10967,PCB/pcb_0345.jpg,16,PCB,16,PCB,0.9997755885124207,True
+1475,10158,Mouse/mouse_0628.jpg,15,Mouse,15,Mouse,0.9996781349182129,True
+1476,3422,Charger Adaptor/charger_adaptor_0364.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999819815158844,True
+1477,5706,Headphone/headphone_0926.jpg,8,Headphone,8,Headphone,0.999349057674408,True
+1478,1303,Battery/battery_1304.jpg,0,Battery,0,Battery,0.99974125623703,True
+1479,8046,Laptop/laptop_0361.jpg,12,Laptop,12,Laptop,0.9993864297866821,True
+1480,229,Battery/battery_0230.jpg,0,Battery,0,Battery,0.9999759197235107,True
+1481,9682,Mouse/mouse_0152.jpg,15,Mouse,15,Mouse,0.9970899820327759,True
+1482,11248,PCB/pcb_0626.jpg,16,PCB,16,PCB,0.9997732043266296,True
+1483,13237,Resistor/resistor_0746.jpg,19,Resistor,19,Resistor,0.9988082647323608,True
+1484,10801,PCB/pcb_0179.jpg,16,PCB,16,PCB,0.999565064907074,True
+1485,10872,PCB/pcb_0250.jpg,16,PCB,16,PCB,0.9993739724159241,True
+1486,4361,Diode/diode_0176.jpg,6,Diode,6,Diode,0.999873161315918,True
+1487,1490,Blood Pressure Monitor/blood_pressure_monitor_0068.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999593496322632,True
+1488,7152,LED/led_0464.jpg,11,LED,11,LED,0.9979331493377686,True
+1489,9594,Mouse/mouse_0064.jpg,15,Mouse,15,Mouse,0.9962490200996399,True
+1490,10604,Mouse/mouse_1074.jpg,15,Mouse,15,Mouse,0.9966715574264526,True
+1491,7246,LED/led_0558.jpg,11,LED,11,LED,0.9990001320838928,True
+1492,12856,Resistor/resistor_0365.jpg,19,Resistor,19,Resistor,0.9997300505638123,True
+1493,7873,Laptop/laptop_0188.jpg,12,Laptop,12,Laptop,0.9999263286590576,True
+1494,13155,Resistor/resistor_0664.jpg,19,Resistor,19,Resistor,0.9230474233627319,True
+1495,13472,Transistor/transistor_0035.jpg,21,Transistor,21,Transistor,0.9959750771522522,True
+1496,13458,Transistor/transistor_0021.jpg,21,Transistor,21,Transistor,0.999987006187439,True
+1497,7630,LED/led_0942.jpg,11,LED,11,LED,0.9997369647026062,True
+1498,12720,Resistor/resistor_0229.jpg,19,Resistor,19,Resistor,0.9999281167984009,True
+1499,3058,Capacitor/capacitor_1312.jpg,3,Capacitor,3,Capacitor,0.9995997548103333,True
+1500,402,Battery/battery_0403.jpg,0,Battery,0,Battery,0.9990229606628418,True
+1501,9518,Mobile/mobile_1108.jpg,14,Mobile,14,Mobile,0.9951489567756653,True
+1502,3788,Charger Adaptor/charger_adaptor_0730.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9924721717834473,True
+1503,3223,Charger Adaptor/charger_adaptor_0165.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995169639587402,True
+1504,4468,Diode/diode_0283.jpg,6,Diode,6,Diode,0.9998775720596313,True
+1505,1143,Battery/battery_1144.jpg,0,Battery,0,Battery,0.9997090697288513,True
+1506,11815,Photovoltaic Panel/photovoltaic_panel_0050.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999978542327881,True
+1507,3038,Capacitor/capacitor_1292.jpg,3,Capacitor,3,Capacitor,0.9997521042823792,True
+1508,3254,Charger Adaptor/charger_adaptor_0196.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998756647109985,True
+1509,11898,Photovoltaic Panel/photovoltaic_panel_0133.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999805688858032,True
+1510,8012,Laptop/laptop_0327.jpg,12,Laptop,12,Laptop,0.9998383522033691,True
+1511,9239,Mobile/mobile_0829.jpg,14,Mobile,14,Mobile,0.9994705319404602,True
+1512,4868,Headphone/headphone_0088.jpg,8,Headphone,8,Headphone,0.9994975328445435,True
+1513,3151,Charger Adaptor/charger_adaptor_0093.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999470710754395,True
+1514,10308,Mouse/mouse_0778.jpg,15,Mouse,15,Mouse,0.9991365075111389,True
+1515,13000,Resistor/resistor_0509.jpg,19,Resistor,19,Resistor,0.9993898868560791,True
+1516,13932,Variable Resistor/variable_resistor_0130.jpg,22,Variable Resistor,22,Variable Resistor,0.9999880790710449,True
+1517,161,Battery/battery_0162.jpg,0,Battery,0,Battery,0.9995766282081604,True
+1518,8396,Light Bulb/light_bulb_0187.jpg,13,Light Bulb,13,Light Bulb,0.9995139837265015,True
+1519,4669,Flashdrive/flashdrive_0077.jpg,7,Flashdrive,7,Flashdrive,0.9999872446060181,True
+1520,3533,Charger Adaptor/charger_adaptor_0475.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999582767486572,True
+1521,13523,Transistor/transistor_0086.jpg,21,Transistor,6,Diode,0.6156725883483887,False
+1522,13142,Resistor/resistor_0651.jpg,19,Resistor,19,Resistor,0.9996746778488159,True
+1523,6251,Keyboard/keyboard_0249.jpg,10,Keyboard,10,Keyboard,0.9998457431793213,True
+1524,10346,Mouse/mouse_0816.jpg,15,Mouse,15,Mouse,0.990959882736206,True
+1525,5247,Headphone/headphone_0467.jpg,8,Headphone,8,Headphone,0.9998420476913452,True
+1526,130,Battery/battery_0131.jpg,0,Battery,0,Battery,0.9989379048347473,True
+1527,6954,LED/led_0266.jpg,11,LED,11,LED,0.9999734163284302,True
+1528,3054,Capacitor/capacitor_1308.jpg,3,Capacitor,3,Capacitor,0.9995546936988831,True
+1529,3127,Charger Adaptor/charger_adaptor_0069.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996978044509888,True
+1530,10464,Mouse/mouse_0934.jpg,15,Mouse,15,Mouse,0.9996700286865234,True
+1531,10051,Mouse/mouse_0521.jpg,15,Mouse,15,Mouse,0.9993758797645569,True
+1532,9298,Mobile/mobile_0888.jpg,14,Mobile,14,Mobile,0.9993576407432556,True
+1533,7132,LED/led_0444.jpg,11,LED,11,LED,0.9996823072433472,True
+1534,13563,Transistor/transistor_0126.jpg,21,Transistor,21,Transistor,0.9999297857284546,True
+1535,13877,Variable Resistor/variable_resistor_0075.jpg,22,Variable Resistor,22,Variable Resistor,0.9999290704727173,True
+1536,200,Battery/battery_0201.jpg,0,Battery,0,Battery,0.9968287348747253,True
+1537,13394,Smoke Detector/smoke_detector_0095.jpg,20,Smoke Detector,20,Smoke Detector,0.9999967813491821,True
+1538,6880,LED/led_0192.jpg,11,LED,11,LED,0.9994761347770691,True
+1539,3853,Charger Adaptor/charger_adaptor_0795.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9949122071266174,True
+1540,5076,Headphone/headphone_0296.jpg,8,Headphone,8,Headphone,0.9992276430130005,True
+1541,2965,Capacitor/capacitor_1219.jpg,3,Capacitor,3,Capacitor,0.9997549653053284,True
+1542,608,Battery/battery_0609.jpg,0,Battery,0,Battery,0.999395489692688,True
+1543,9286,Mobile/mobile_0876.jpg,14,Mobile,14,Mobile,0.999954342842102,True
+1544,5656,Headphone/headphone_0876.jpg,8,Headphone,8,Headphone,0.9997583031654358,True
+1545,5394,Headphone/headphone_0614.jpg,8,Headphone,8,Headphone,0.9997782111167908,True
+1546,7921,Laptop/laptop_0236.jpg,12,Laptop,12,Laptop,0.9999946355819702,True
+1547,4192,Diode/diode_0007.jpg,6,Diode,6,Diode,0.9995644688606262,True
+1548,13366,Smoke Detector/smoke_detector_0067.jpg,20,Smoke Detector,20,Smoke Detector,0.9999499320983887,True
+1549,7186,LED/led_0498.jpg,11,LED,11,LED,0.9990463852882385,True
+1550,10856,PCB/pcb_0234.jpg,16,PCB,16,PCB,0.9997511506080627,True
+1551,2858,Capacitor/capacitor_1112.jpg,3,Capacitor,3,Capacitor,0.9995786547660828,True
+1552,13508,Transistor/transistor_0071.jpg,21,Transistor,21,Transistor,0.9999425411224365,True
+1553,1254,Battery/battery_1255.jpg,0,Battery,0,Battery,0.9997171759605408,True
+1554,4536,Diode/diode_0351.jpg,6,Diode,6,Diode,0.9958612322807312,True
+1555,4045,Digital Oscilloscope/digital_oscilloscope_0057.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999709129333496,True
+1556,10886,PCB/pcb_0264.jpg,16,PCB,16,PCB,0.999528169631958,True
+1557,7520,LED/led_0832.jpg,11,LED,11,LED,0.9964044094085693,True
+1558,3910,Charger Adaptor/charger_adaptor_0852.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9994619488716125,True
+1559,12868,Resistor/resistor_0377.jpg,19,Resistor,19,Resistor,0.9996979236602783,True
+1560,2034,Capacitor/capacitor_0288.jpg,3,Capacitor,3,Capacitor,0.9998998641967773,True
+1561,6955,LED/led_0267.jpg,11,LED,11,LED,0.9998893737792969,True
+1562,4895,Headphone/headphone_0115.jpg,8,Headphone,8,Headphone,0.9959867596626282,True
+1563,7942,Laptop/laptop_0257.jpg,12,Laptop,12,Laptop,0.6243466734886169,True
+1564,696,Battery/battery_0697.jpg,0,Battery,0,Battery,0.9992727637290955,True
+1565,12023,Remote/remote_0101.jpg,18,Remote,10,Keyboard,0.5204799175262451,False
+1566,4672,Flashdrive/flashdrive_0080.jpg,7,Flashdrive,7,Flashdrive,0.999991774559021,True
+1567,9064,Mobile/mobile_0654.jpg,14,Mobile,14,Mobile,0.9997186064720154,True
+1568,3142,Charger Adaptor/charger_adaptor_0084.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9974415302276611,True
+1569,11328,PCB/pcb_0706.jpg,16,PCB,16,PCB,0.9995542168617249,True
+1570,11189,PCB/pcb_0567.jpg,16,PCB,16,PCB,0.9997139573097229,True
+1571,3194,Charger Adaptor/charger_adaptor_0136.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997875094413757,True
+1572,1384,Battery/battery_1385.jpg,0,Battery,0,Battery,0.9994978904724121,True
+1573,6351,Keyboard/keyboard_0349.jpg,10,Keyboard,10,Keyboard,0.9999645948410034,True
+1574,10845,PCB/pcb_0223.jpg,16,PCB,16,PCB,0.9995890259742737,True
+1575,3292,Charger Adaptor/charger_adaptor_0234.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999253749847412,True
+1576,6974,LED/led_0286.jpg,11,LED,11,LED,0.999927282333374,True
+1577,1012,Battery/battery_1013.jpg,0,Battery,0,Battery,0.99887615442276,True
+1578,3979,Charger Adaptor/charger_adaptor_0921.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9898171424865723,True
+1579,11169,PCB/pcb_0547.jpg,16,PCB,16,PCB,0.9994713664054871,True
+1580,5778,Headphone/headphone_0998.jpg,8,Headphone,8,Headphone,0.9989190101623535,True
+1581,1538,Blood Pressure Monitor/blood_pressure_monitor_0116.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9997748732566833,True
+1582,9677,Mouse/mouse_0147.jpg,15,Mouse,15,Mouse,0.9998937845230103,True
+1583,12065,Remote/remote_0143.jpg,18,Remote,18,Remote,0.9999314546585083,True
+1584,2285,Capacitor/capacitor_0539.jpg,3,Capacitor,3,Capacitor,0.9985225796699524,True
+1585,4773,Flashdrive/flashdrive_0181.jpg,7,Flashdrive,7,Flashdrive,0.9999959468841553,True
+1586,11891,Photovoltaic Panel/photovoltaic_panel_0126.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9998055100440979,True
+1587,4967,Headphone/headphone_0187.jpg,8,Headphone,8,Headphone,0.9993246793746948,True
+1588,5423,Headphone/headphone_0643.jpg,8,Headphone,8,Headphone,0.9999696016311646,True
+1589,5950,IC/ic_0059.jpg,9,IC,9,IC,0.999969482421875,True
+1590,7206,LED/led_0518.jpg,11,LED,11,LED,0.9998958110809326,True
+1591,10666,PCB/pcb_0044.jpg,16,PCB,16,PCB,0.9991365075111389,True
+1592,3272,Charger Adaptor/charger_adaptor_0214.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9988090991973877,True
+1593,11935,Remote/remote_0013.jpg,18,Remote,18,Remote,0.9999653100967407,True
+1594,11687,PCB/pcb_1065.jpg,16,PCB,16,PCB,0.9997519850730896,True
+1595,11422,PCB/pcb_0800.jpg,16,PCB,16,PCB,0.9997071623802185,True
+1596,7006,LED/led_0318.jpg,11,LED,11,LED,0.9997549653053284,True
+1597,7695,Laptop/laptop_0010.jpg,12,Laptop,12,Laptop,0.999203622341156,True
+1598,6333,Keyboard/keyboard_0331.jpg,10,Keyboard,10,Keyboard,0.9998840093612671,True
+1599,3696,Charger Adaptor/charger_adaptor_0638.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995062351226807,True
+1600,2250,Capacitor/capacitor_0504.jpg,3,Capacitor,3,Capacitor,0.9988263249397278,True
+1601,8918,Mobile/mobile_0508.jpg,14,Mobile,14,Mobile,0.9995792508125305,True
+1602,1902,Capacitor/capacitor_0156.jpg,3,Capacitor,3,Capacitor,0.9986968636512756,True
+1603,1215,Battery/battery_1216.jpg,0,Battery,0,Battery,0.998685896396637,True
+1604,2773,Capacitor/capacitor_1027.jpg,3,Capacitor,3,Capacitor,0.9986717700958252,True
+1605,1395,Battery/battery_1396.jpg,0,Battery,0,Battery,0.9998763799667358,True
+1606,8178,Laptop/laptop_0493.jpg,12,Laptop,12,Laptop,0.9994521737098694,True
+1607,10094,Mouse/mouse_0564.jpg,15,Mouse,15,Mouse,0.9989367127418518,True
+1608,4047,Digital Oscilloscope/digital_oscilloscope_0059.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999560117721558,True
+1609,3281,Charger Adaptor/charger_adaptor_0223.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9985926747322083,True
+1610,2082,Capacitor/capacitor_0336.jpg,3,Capacitor,3,Capacitor,0.9999128580093384,True
+1611,13477,Transistor/transistor_0040.jpg,21,Transistor,21,Transistor,0.9999370574951172,True
+1612,10062,Mouse/mouse_0532.jpg,15,Mouse,15,Mouse,0.999908447265625,True
+1613,1252,Battery/battery_1253.jpg,0,Battery,0,Battery,0.9961594343185425,True
+1614,8272,Light Bulb/light_bulb_0063.jpg,13,Light Bulb,13,Light Bulb,0.9997797608375549,True
+1615,2641,Capacitor/capacitor_0895.jpg,3,Capacitor,3,Capacitor,0.9992256164550781,True
+1616,9615,Mouse/mouse_0085.jpg,15,Mouse,15,Mouse,0.9986193180084229,True
+1617,6354,Keyboard/keyboard_0352.jpg,10,Keyboard,10,Keyboard,0.9999886751174927,True
+1618,2022,Capacitor/capacitor_0276.jpg,3,Capacitor,3,Capacitor,0.999220609664917,True
+1619,3882,Charger Adaptor/charger_adaptor_0824.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9481610059738159,True
+1620,12334,Remote/remote_0412.jpg,18,Remote,18,Remote,0.9999752044677734,True
+1621,13378,Smoke Detector/smoke_detector_0079.jpg,20,Smoke Detector,20,Smoke Detector,0.9995514750480652,True
+1622,6068,Keyboard/keyboard_0066.jpg,10,Keyboard,10,Keyboard,0.9999043941497803,True
+1623,1253,Battery/battery_1254.jpg,0,Battery,0,Battery,0.9998444318771362,True
+1624,13981,Variable Resistor/variable_resistor_0179.jpg,22,Variable Resistor,22,Variable Resistor,0.999996542930603,True
+1625,8561,Mobile/mobile_0151.jpg,14,Mobile,14,Mobile,0.9998843669891357,True
+1626,3502,Charger Adaptor/charger_adaptor_0444.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995463490486145,True
+1627,8749,Mobile/mobile_0339.jpg,14,Mobile,14,Mobile,0.9996538162231445,True
+1628,1703,Cable/cable_0138.jpg,2,Cable,2,Cable,0.9999470710754395,True
+1629,7331,LED/led_0643.jpg,11,LED,11,LED,0.9998940229415894,True
+1630,5587,Headphone/headphone_0807.jpg,8,Headphone,8,Headphone,0.9982682466506958,True
+1631,10099,Mouse/mouse_0569.jpg,15,Mouse,15,Mouse,0.9998700618743896,True
+1632,3440,Charger Adaptor/charger_adaptor_0382.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997730851173401,True
+1633,10644,PCB/pcb_0022.jpg,16,PCB,16,PCB,0.9994065761566162,True
+1634,7784,Laptop/laptop_0099.jpg,12,Laptop,12,Laptop,0.9999278783798218,True
+1635,4755,Flashdrive/flashdrive_0163.jpg,7,Flashdrive,7,Flashdrive,0.9999535083770752,True
+1636,9673,Mouse/mouse_0143.jpg,15,Mouse,15,Mouse,0.9801154136657715,True
+1637,12397,Remote/remote_0475.jpg,18,Remote,18,Remote,0.9997268319129944,True
+1638,9930,Mouse/mouse_0400.jpg,15,Mouse,15,Mouse,0.9984935522079468,True
+1639,13435,Smoke Detector/smoke_detector_0136.jpg,20,Smoke Detector,20,Smoke Detector,0.9999599456787109,True
+1640,3496,Charger Adaptor/charger_adaptor_0438.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996159076690674,True
+1641,6291,Keyboard/keyboard_0289.jpg,10,Keyboard,10,Keyboard,0.9999436140060425,True
+1642,2433,Capacitor/capacitor_0687.jpg,3,Capacitor,3,Capacitor,0.9965257048606873,True
+1643,5605,Headphone/headphone_0825.jpg,8,Headphone,8,Headphone,0.9994592070579529,True
+1644,927,Battery/battery_0928.jpg,0,Battery,0,Battery,0.9996602535247803,True
+1645,3383,Charger Adaptor/charger_adaptor_0325.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992645382881165,True
+1646,6856,LED/led_0168.jpg,11,LED,11,LED,0.9996838569641113,True
+1647,742,Battery/battery_0743.jpg,0,Battery,0,Battery,0.9990957975387573,True
+1648,10436,Mouse/mouse_0906.jpg,15,Mouse,15,Mouse,0.997968852519989,True
+1649,3133,Charger Adaptor/charger_adaptor_0075.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999126195907593,True
+1650,3326,Charger Adaptor/charger_adaptor_0268.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9993663430213928,True
+1651,8730,Mobile/mobile_0320.jpg,14,Mobile,14,Mobile,0.9990267753601074,True
+1652,11309,PCB/pcb_0687.jpg,16,PCB,16,PCB,0.9677846431732178,True
+1653,13843,Variable Resistor/variable_resistor_0041.jpg,22,Variable Resistor,22,Variable Resistor,0.9999781847000122,True
+1654,1674,Cable/cable_0109.jpg,2,Cable,2,Cable,0.9999960660934448,True
+1655,401,Battery/battery_0402.jpg,0,Battery,0,Battery,0.9999120235443115,True
+1656,4833,Headphone/headphone_0053.jpg,8,Headphone,8,Headphone,0.999935507774353,True
+1657,5350,Headphone/headphone_0570.jpg,8,Headphone,8,Headphone,0.9996393918991089,True
+1658,5299,Headphone/headphone_0519.jpg,8,Headphone,8,Headphone,0.9950002431869507,True
+1659,3183,Charger Adaptor/charger_adaptor_0125.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996688365936279,True
+1660,7776,Laptop/laptop_0091.jpg,12,Laptop,12,Laptop,0.9996896982192993,True
+1661,6139,Keyboard/keyboard_0137.jpg,10,Keyboard,10,Keyboard,0.9994751811027527,True
+1662,4205,Diode/diode_0020.jpg,6,Diode,6,Diode,0.9997386336326599,True
+1663,11969,Remote/remote_0047.jpg,18,Remote,18,Remote,0.9347163438796997,True
+1664,6036,Keyboard/keyboard_0034.jpg,10,Keyboard,10,Keyboard,0.9768641591072083,True
+1665,2761,Capacitor/capacitor_1015.jpg,3,Capacitor,3,Capacitor,0.999365508556366,True
+1666,1003,Battery/battery_1004.jpg,0,Battery,0,Battery,0.9994825124740601,True
+1667,2416,Capacitor/capacitor_0670.jpg,3,Capacitor,3,Capacitor,0.9992884397506714,True
+1668,301,Battery/battery_0302.jpg,0,Battery,0,Battery,0.9990490078926086,True
+1669,1485,Blood Pressure Monitor/blood_pressure_monitor_0063.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999511241912842,True
+1670,897,Battery/battery_0898.jpg,0,Battery,0,Battery,0.9997428059577942,True
+1671,11966,Remote/remote_0044.jpg,18,Remote,18,Remote,0.9999632835388184,True
+1672,4720,Flashdrive/flashdrive_0128.jpg,7,Flashdrive,7,Flashdrive,0.9999436140060425,True
+1673,7092,LED/led_0404.jpg,11,LED,11,LED,0.9992524981498718,True
+1674,9573,Mouse/mouse_0043.jpg,15,Mouse,15,Mouse,0.9985581040382385,True
+1675,1333,Battery/battery_1334.jpg,0,Battery,0,Battery,0.9976861476898193,True
+1676,11056,PCB/pcb_0434.jpg,16,PCB,16,PCB,0.9991949200630188,True
+1677,6871,LED/led_0183.jpg,11,LED,11,LED,0.9993921518325806,True
+1678,3907,Charger Adaptor/charger_adaptor_0849.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998086094856262,True
+1679,5027,Headphone/headphone_0247.jpg,8,Headphone,8,Headphone,0.9996490478515625,True
+1680,11642,PCB/pcb_1020.jpg,16,PCB,16,PCB,0.9996013045310974,True
+1681,5740,Headphone/headphone_0960.jpg,8,Headphone,8,Headphone,0.9993051290512085,True
+1682,10525,Mouse/mouse_0995.jpg,15,Mouse,15,Mouse,0.9992726445198059,True
+1683,2096,Capacitor/capacitor_0350.jpg,3,Capacitor,3,Capacitor,0.9997627139091492,True
+1684,12202,Remote/remote_0280.jpg,18,Remote,18,Remote,0.9999326467514038,True
+1685,1468,Blood Pressure Monitor/blood_pressure_monitor_0046.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9994305968284607,True
+1686,11996,Remote/remote_0074.jpg,18,Remote,18,Remote,0.9989956021308899,True
+1687,7416,LED/led_0728.jpg,11,LED,11,LED,0.9997809529304504,True
+1688,633,Battery/battery_0634.jpg,0,Battery,0,Battery,0.9994150400161743,True
+1689,2472,Capacitor/capacitor_0726.jpg,3,Capacitor,3,Capacitor,0.9998629093170166,True
+1690,20,Battery/battery_0021.jpg,0,Battery,0,Battery,0.9992165565490723,True
+1691,10539,Mouse/mouse_1009.jpg,15,Mouse,15,Mouse,0.9991459846496582,True
+1692,245,Battery/battery_0246.jpg,0,Battery,0,Battery,0.9975551962852478,True
+1693,8956,Mobile/mobile_0546.jpg,14,Mobile,14,Mobile,0.9995668530464172,True
+1694,11842,Photovoltaic Panel/photovoltaic_panel_0077.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999802112579346,True
+1695,956,Battery/battery_0957.jpg,0,Battery,0,Battery,0.9984652996063232,True
+1696,9210,Mobile/mobile_0800.jpg,14,Mobile,14,Mobile,0.9994613528251648,True
+1697,11669,PCB/pcb_1047.jpg,16,PCB,16,PCB,0.9991769194602966,True
+1698,13908,Variable Resistor/variable_resistor_0106.jpg,22,Variable Resistor,22,Variable Resistor,0.999940037727356,True
+1699,3889,Charger Adaptor/charger_adaptor_0831.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997939467430115,True
+1700,1056,Battery/battery_1057.jpg,0,Battery,0,Battery,0.9987242817878723,True
+1701,5998,IC/ic_0107.jpg,9,IC,9,IC,0.9999693632125854,True
+1702,6559,Keyboard/keyboard_0557.jpg,10,Keyboard,10,Keyboard,0.9996562004089355,True
+1703,3003,Capacitor/capacitor_1257.jpg,3,Capacitor,3,Capacitor,0.7581290602684021,True
+1704,3470,Charger Adaptor/charger_adaptor_0412.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9993830919265747,True
+1705,11049,PCB/pcb_0427.jpg,16,PCB,16,PCB,0.999804675579071,True
+1706,5251,Headphone/headphone_0471.jpg,8,Headphone,8,Headphone,0.9967893958091736,True
+1707,1713,Cable/cable_0148.jpg,2,Cable,2,Cable,0.9901247024536133,True
+1708,10017,Mouse/mouse_0487.jpg,15,Mouse,15,Mouse,0.9999728202819824,True
+1709,492,Battery/battery_0493.jpg,0,Battery,0,Battery,0.9996869564056396,True
+1710,12880,Resistor/resistor_0389.jpg,19,Resistor,19,Resistor,0.9809353351593018,True
+1711,4481,Diode/diode_0296.jpg,6,Diode,6,Diode,0.9971531629562378,True
+1712,8654,Mobile/mobile_0244.jpg,14,Mobile,14,Mobile,0.9995753169059753,True
+1713,5657,Headphone/headphone_0877.jpg,8,Headphone,8,Headphone,0.9958980679512024,True
+1714,8650,Mobile/mobile_0240.jpg,14,Mobile,14,Mobile,0.9998445510864258,True
+1715,4127,Digital Oscilloscope/digital_oscilloscope_0139.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999933242797852,True
+1716,2529,Capacitor/capacitor_0783.jpg,3,Capacitor,3,Capacitor,0.9995887875556946,True
+1717,9972,Mouse/mouse_0442.jpg,15,Mouse,15,Mouse,0.999614953994751,True
+1718,4615,Flashdrive/flashdrive_0023.jpg,7,Flashdrive,7,Flashdrive,0.999943733215332,True
+1719,11776,Photovoltaic Panel/photovoltaic_panel_0011.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999407529830933,True
+1720,7906,Laptop/laptop_0221.jpg,12,Laptop,12,Laptop,0.8102660775184631,True
+1721,11672,PCB/pcb_1050.jpg,16,PCB,16,PCB,0.9994032382965088,True
+1722,4830,Headphone/headphone_0050.jpg,8,Headphone,8,Headphone,0.9990553259849548,True
+1723,9579,Mouse/mouse_0049.jpg,15,Mouse,15,Mouse,0.9997803568840027,True
+1724,2711,Capacitor/capacitor_0965.jpg,3,Capacitor,3,Capacitor,0.9997623562812805,True
+1725,10736,PCB/pcb_0114.jpg,16,PCB,16,PCB,0.9997034668922424,True
+1726,13661,Transistor/transistor_0224.jpg,21,Transistor,21,Transistor,0.9851346611976624,True
+1727,12752,Resistor/resistor_0261.jpg,19,Resistor,19,Resistor,0.9970631003379822,True
+1728,6124,Keyboard/keyboard_0122.jpg,10,Keyboard,10,Keyboard,0.9992616772651672,True
+1729,3359,Charger Adaptor/charger_adaptor_0301.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997920393943787,True
+1730,8528,Mobile/mobile_0118.jpg,14,Mobile,14,Mobile,0.9998912811279297,True
+1731,5812,Headphone/headphone_1032.jpg,8,Headphone,8,Headphone,0.9999682903289795,True
+1732,12799,Resistor/resistor_0308.jpg,19,Resistor,19,Resistor,0.9992513060569763,True
+1733,10787,PCB/pcb_0165.jpg,16,PCB,16,PCB,0.999811589717865,True
+1734,8059,Laptop/laptop_0374.jpg,12,Laptop,12,Laptop,0.9948740601539612,True
+1735,607,Battery/battery_0608.jpg,0,Battery,0,Battery,0.9998632669448853,True
+1736,3880,Charger Adaptor/charger_adaptor_0822.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9596153497695923,True
+1737,2558,Capacitor/capacitor_0812.jpg,3,Capacitor,3,Capacitor,0.9996582269668579,True
+1738,5052,Headphone/headphone_0272.jpg,8,Headphone,8,Headphone,0.9997377991676331,True
+1739,13180,Resistor/resistor_0689.jpg,19,Resistor,19,Resistor,0.9999363422393799,True
+1740,6143,Keyboard/keyboard_0141.jpg,10,Keyboard,10,Keyboard,0.9992088675498962,True
+1741,4024,Digital Oscilloscope/digital_oscilloscope_0036.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9997774958610535,True
+1742,7043,LED/led_0355.jpg,11,LED,11,LED,0.9992488026618958,True
+1743,4418,Diode/diode_0233.jpg,6,Diode,6,Diode,0.9997374415397644,True
+1744,1848,Capacitor/capacitor_0102.jpg,3,Capacitor,3,Capacitor,0.9998695850372314,True
+1745,10091,Mouse/mouse_0561.jpg,15,Mouse,15,Mouse,0.9990954399108887,True
+1746,2336,Capacitor/capacitor_0590.jpg,3,Capacitor,3,Capacitor,0.9996359348297119,True
+1747,7211,LED/led_0523.jpg,11,LED,11,LED,0.9996421337127686,True
+1748,5474,Headphone/headphone_0694.jpg,8,Headphone,8,Headphone,0.9994882345199585,True
+1749,9563,Mouse/mouse_0033.jpg,15,Mouse,15,Mouse,0.9987016916275024,True
+1750,3652,Charger Adaptor/charger_adaptor_0594.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997671246528625,True
+1751,2185,Capacitor/capacitor_0439.jpg,3,Capacitor,3,Capacitor,0.9992547631263733,True
+1752,6720,LED/led_0032.jpg,11,LED,11,LED,0.997043788433075,True
+1753,7412,LED/led_0724.jpg,11,LED,11,LED,0.9995716214179993,True
+1754,10580,Mouse/mouse_1050.jpg,15,Mouse,15,Mouse,0.9997054934501648,True
+1755,10914,PCB/pcb_0292.jpg,16,PCB,16,PCB,0.9994863271713257,True
+1756,6116,Keyboard/keyboard_0114.jpg,10,Keyboard,10,Keyboard,0.9998109936714172,True
+1757,9253,Mobile/mobile_0843.jpg,14,Mobile,14,Mobile,0.999387264251709,True
+1758,13497,Transistor/transistor_0060.jpg,21,Transistor,21,Transistor,0.9997259974479675,True
+1759,2471,Capacitor/capacitor_0725.jpg,3,Capacitor,3,Capacitor,0.9995342493057251,True
+1760,2354,Capacitor/capacitor_0608.jpg,3,Capacitor,3,Capacitor,0.9985793828964233,True
+1761,13913,Variable Resistor/variable_resistor_0111.jpg,22,Variable Resistor,22,Variable Resistor,0.9999394416809082,True
+1762,2663,Capacitor/capacitor_0917.jpg,3,Capacitor,3,Capacitor,0.9993401169776917,True
+1763,972,Battery/battery_0973.jpg,0,Battery,0,Battery,0.9990254640579224,True
+1764,3190,Charger Adaptor/charger_adaptor_0132.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997902512550354,True
+1765,6636,Keyboard/keyboard_0634.jpg,10,Keyboard,10,Keyboard,0.9998748302459717,True
+1766,4874,Headphone/headphone_0094.jpg,8,Headphone,8,Headphone,0.9997425675392151,True
+1767,11343,PCB/pcb_0721.jpg,16,PCB,16,PCB,0.9995249509811401,True
+1768,10211,Mouse/mouse_0681.jpg,15,Mouse,15,Mouse,0.9994444251060486,True
+1769,3482,Charger Adaptor/charger_adaptor_0424.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9996944665908813,True
+1770,7580,LED/led_0892.jpg,11,LED,11,LED,0.9989038705825806,True
+1771,7563,LED/led_0875.jpg,11,LED,11,LED,0.9994526505470276,True
+1772,9049,Mobile/mobile_0639.jpg,14,Mobile,14,Mobile,0.999955415725708,True
+1773,5962,IC/ic_0071.jpg,9,IC,9,IC,0.9999624490737915,True
+1774,2037,Capacitor/capacitor_0291.jpg,3,Capacitor,3,Capacitor,0.9998162388801575,True
+1775,8235,Light Bulb/light_bulb_0026.jpg,13,Light Bulb,13,Light Bulb,0.9998667240142822,True
+1776,13545,Transistor/transistor_0108.jpg,21,Transistor,21,Transistor,0.9999755620956421,True
+1777,12259,Remote/remote_0337.jpg,18,Remote,18,Remote,0.9997289776802063,True
+1778,13169,Resistor/resistor_0678.jpg,19,Resistor,19,Resistor,0.9998088479042053,True
+1779,6701,LED/led_0013.jpg,11,LED,11,LED,0.9999667406082153,True
+1780,5611,Headphone/headphone_0831.jpg,8,Headphone,8,Headphone,0.9995943903923035,True
+1781,4836,Headphone/headphone_0056.jpg,8,Headphone,8,Headphone,0.9997859597206116,True
+1782,13699,Transistor/transistor_0262.jpg,21,Transistor,21,Transistor,0.999992847442627,True
+1783,9030,Mobile/mobile_0620.jpg,14,Mobile,14,Mobile,0.9994730353355408,True
+1784,10958,PCB/pcb_0336.jpg,16,PCB,16,PCB,0.9994428753852844,True
+1785,2497,Capacitor/capacitor_0751.jpg,3,Capacitor,3,Capacitor,0.993716299533844,True
+1786,10242,Mouse/mouse_0712.jpg,15,Mouse,15,Mouse,0.999910831451416,True
+1787,6179,Keyboard/keyboard_0177.jpg,10,Keyboard,10,Keyboard,0.9999219179153442,True
+1788,12795,Resistor/resistor_0304.jpg,19,Resistor,19,Resistor,0.9998177886009216,True
+1789,13122,Resistor/resistor_0631.jpg,19,Resistor,19,Resistor,0.9951949715614319,True
+1790,3479,Charger Adaptor/charger_adaptor_0421.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9981802701950073,True
+1791,4696,Flashdrive/flashdrive_0104.jpg,7,Flashdrive,7,Flashdrive,0.9999964237213135,True
+1792,12115,Remote/remote_0193.jpg,18,Remote,18,Remote,0.9999529123306274,True
+1793,10640,PCB/pcb_0018.jpg,16,PCB,16,PCB,0.9998583793640137,True
+1794,13705,Transistor/transistor_0268.jpg,21,Transistor,21,Transistor,0.9996964931488037,True
+1795,5004,Headphone/headphone_0224.jpg,8,Headphone,8,Headphone,0.9994291663169861,True
+1796,3435,Charger Adaptor/charger_adaptor_0377.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9963860511779785,True
+1797,2924,Capacitor/capacitor_1178.jpg,3,Capacitor,3,Capacitor,0.9992753863334656,True
+1798,7673,LED/led_0985.jpg,11,LED,11,LED,0.9990682005882263,True
+1799,12629,Resistor/resistor_0138.jpg,19,Resistor,19,Resistor,0.9971024394035339,True
+1800,6794,LED/led_0106.jpg,11,LED,11,LED,0.9996496438980103,True
+1801,9113,Mobile/mobile_0703.jpg,14,Mobile,14,Mobile,0.9989035129547119,True
+1802,13924,Variable Resistor/variable_resistor_0122.jpg,22,Variable Resistor,22,Variable Resistor,0.9999953508377075,True
+1803,5822,Headphone/headphone_1042.jpg,8,Headphone,8,Headphone,0.9998113512992859,True
+1804,10070,Mouse/mouse_0540.jpg,15,Mouse,15,Mouse,0.9992584586143494,True
+1805,7175,LED/led_0487.jpg,11,LED,11,LED,0.999724805355072,True
+1806,4333,Diode/diode_0148.jpg,6,Diode,6,Diode,0.9998455047607422,True
+1807,11339,PCB/pcb_0717.jpg,16,PCB,16,PCB,0.9988412261009216,True
+1808,7315,LED/led_0627.jpg,11,LED,11,LED,0.9999635219573975,True
+1809,5919,IC/ic_0028.jpg,9,IC,9,IC,0.9999986886978149,True
+1810,12226,Remote/remote_0304.jpg,18,Remote,18,Remote,0.999961256980896,True
+1811,13761,Transistor/transistor_0324.jpg,21,Transistor,21,Transistor,0.9998354911804199,True
+1812,2886,Capacitor/capacitor_1140.jpg,3,Capacitor,3,Capacitor,0.9999392032623291,True
+1813,9498,Mobile/mobile_1088.jpg,14,Mobile,14,Mobile,0.9202317595481873,True
+1814,8890,Mobile/mobile_0480.jpg,14,Mobile,14,Mobile,0.9996891021728516,True
+1815,9428,Mobile/mobile_1018.jpg,14,Mobile,14,Mobile,0.9998014569282532,True
+1816,2854,Capacitor/capacitor_1108.jpg,3,Capacitor,3,Capacitor,0.9997935891151428,True
+1817,8696,Mobile/mobile_0286.jpg,14,Mobile,14,Mobile,0.9995471835136414,True
+1818,647,Battery/battery_0648.jpg,0,Battery,0,Battery,0.9988827109336853,True
+1819,4056,Digital Oscilloscope/digital_oscilloscope_0068.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9996683597564697,True
+1820,9751,Mouse/mouse_0221.jpg,15,Mouse,15,Mouse,0.9945857524871826,True
+1821,10669,PCB/pcb_0047.jpg,16,PCB,16,PCB,0.9997140765190125,True
+1822,2809,Capacitor/capacitor_1063.jpg,3,Capacitor,3,Capacitor,0.9996882677078247,True
+1823,632,Battery/battery_0633.jpg,0,Battery,0,Battery,0.9998383522033691,True
+1824,1459,Blood Pressure Monitor/blood_pressure_monitor_0037.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999457597732544,True
+1825,10400,Mouse/mouse_0870.jpg,15,Mouse,15,Mouse,0.998462438583374,True
+1826,8647,Mobile/mobile_0237.jpg,14,Mobile,14,Mobile,0.7274349331855774,True
+1827,10249,Mouse/mouse_0719.jpg,15,Mouse,15,Mouse,0.9992544054985046,True
+1828,11183,PCB/pcb_0561.jpg,16,PCB,16,PCB,0.9997205138206482,True
+1829,13290,Resistor/resistor_0799.jpg,19,Resistor,19,Resistor,0.9998959302902222,True
+1830,2187,Capacitor/capacitor_0441.jpg,3,Capacitor,3,Capacitor,0.9998953342437744,True
+1831,11675,PCB/pcb_1053.jpg,16,PCB,16,PCB,0.9988646507263184,True
+1832,1389,Battery/battery_1390.jpg,0,Battery,0,Battery,0.9991284012794495,True
+1833,10100,Mouse/mouse_0570.jpg,15,Mouse,15,Mouse,0.999881386756897,True
+1834,3401,Charger Adaptor/charger_adaptor_0343.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9706247448921204,True
+1835,4714,Flashdrive/flashdrive_0122.jpg,7,Flashdrive,7,Flashdrive,0.9999933242797852,True
+1836,13426,Smoke Detector/smoke_detector_0127.jpg,20,Smoke Detector,20,Smoke Detector,0.9970093369483948,True
+1837,5733,Headphone/headphone_0953.jpg,8,Headphone,8,Headphone,0.999325156211853,True
+1838,6897,LED/led_0209.jpg,11,LED,11,LED,0.9998370409011841,True
+1839,10589,Mouse/mouse_1059.jpg,15,Mouse,15,Mouse,0.9982768297195435,True
+1840,7664,LED/led_0976.jpg,11,LED,11,LED,0.9989402890205383,True
+1841,343,Battery/battery_0344.jpg,0,Battery,0,Battery,0.9990288019180298,True
+1842,6017,Keyboard/keyboard_0015.jpg,10,Keyboard,10,Keyboard,0.9989953637123108,True
+1843,8246,Light Bulb/light_bulb_0037.jpg,13,Light Bulb,13,Light Bulb,0.9999969005584717,True
+1844,3813,Charger Adaptor/charger_adaptor_0755.jpg,4,Charger Adaptor,2,Cable,0.5592711567878723,False
+1845,10986,PCB/pcb_0364.jpg,16,PCB,16,PCB,0.9997788071632385,True
+1846,484,Battery/battery_0485.jpg,0,Battery,0,Battery,0.9996575117111206,True
+1847,2492,Capacitor/capacitor_0746.jpg,3,Capacitor,3,Capacitor,0.9864137768745422,True
+1848,13083,Resistor/resistor_0592.jpg,19,Resistor,19,Resistor,0.9997841715812683,True
+1849,4173,Digital Oscilloscope/digital_oscilloscope_0185.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999723434448242,True
+1850,1625,Cable/cable_0060.jpg,2,Cable,2,Cable,0.9998806715011597,True
+1851,13239,Resistor/resistor_0748.jpg,19,Resistor,19,Resistor,0.9959467053413391,True
+1852,2439,Capacitor/capacitor_0693.jpg,3,Capacitor,3,Capacitor,0.9936943650245667,True
+1853,1977,Capacitor/capacitor_0231.jpg,3,Capacitor,3,Capacitor,0.9989398121833801,True
+1854,13881,Variable Resistor/variable_resistor_0079.jpg,22,Variable Resistor,22,Variable Resistor,0.9997881054878235,True
+1855,4666,Flashdrive/flashdrive_0074.jpg,7,Flashdrive,7,Flashdrive,0.999785840511322,True
+1856,8514,Mobile/mobile_0104.jpg,14,Mobile,14,Mobile,0.9990715980529785,True
+1857,7876,Laptop/laptop_0191.jpg,12,Laptop,12,Laptop,0.9999985694885254,True
+1858,13379,Smoke Detector/smoke_detector_0080.jpg,20,Smoke Detector,6,Diode,0.840060830116272,False
+1859,4394,Diode/diode_0209.jpg,6,Diode,6,Diode,0.9994972944259644,True
+1860,13634,Transistor/transistor_0197.jpg,21,Transistor,21,Transistor,0.9826825857162476,True
+1861,6335,Keyboard/keyboard_0333.jpg,10,Keyboard,10,Keyboard,0.9999663829803467,True
+1862,8681,Mobile/mobile_0271.jpg,14,Mobile,14,Mobile,0.9926557540893555,True
+1863,7217,LED/led_0529.jpg,11,LED,11,LED,0.9997270703315735,True
+1864,13264,Resistor/resistor_0773.jpg,19,Resistor,19,Resistor,0.9998621940612793,True
+1865,11505,PCB/pcb_0883.jpg,16,PCB,16,PCB,0.9999411106109619,True
+1866,7322,LED/led_0634.jpg,11,LED,11,LED,0.999832034111023,True
+1867,12087,Remote/remote_0165.jpg,18,Remote,18,Remote,0.9997747540473938,True
+1868,12765,Resistor/resistor_0274.jpg,19,Resistor,19,Resistor,0.9997820258140564,True
+1869,9355,Mobile/mobile_0945.jpg,14,Mobile,14,Mobile,0.9998359680175781,True
+1870,5330,Headphone/headphone_0550.jpg,8,Headphone,8,Headphone,0.9966315627098083,True
+1871,8303,Light Bulb/light_bulb_0094.jpg,13,Light Bulb,13,Light Bulb,0.9999924898147583,True
+1872,8103,Laptop/laptop_0418.jpg,12,Laptop,12,Laptop,0.9990361928939819,True
+1873,3390,Charger Adaptor/charger_adaptor_0332.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997950196266174,True
+1874,50,Battery/battery_0051.jpg,0,Battery,0,Battery,0.994632363319397,True
+1875,4566,Diode/diode_0381.jpg,6,Diode,6,Diode,0.9997954964637756,True
+1876,10706,PCB/pcb_0084.jpg,16,PCB,16,PCB,0.9996662139892578,True
+1877,6120,Keyboard/keyboard_0118.jpg,10,Keyboard,10,Keyboard,0.9996059536933899,True
+1878,473,Battery/battery_0474.jpg,0,Battery,0,Battery,0.9964799284934998,True
+1879,13720,Transistor/transistor_0283.jpg,21,Transistor,21,Transistor,0.9997614026069641,True
+1880,7943,Laptop/laptop_0258.jpg,12,Laptop,12,Laptop,0.9997115731239319,True
+1881,14033,Variable Resistor/variable_resistor_0231.jpg,22,Variable Resistor,22,Variable Resistor,0.9999817609786987,True
+1882,5928,IC/ic_0037.jpg,9,IC,9,IC,0.9999843835830688,True
+1883,8638,Mobile/mobile_0228.jpg,14,Mobile,14,Mobile,0.9973752498626709,True
+1884,9840,Mouse/mouse_0310.jpg,15,Mouse,15,Mouse,0.9995707869529724,True
+1885,12996,Resistor/resistor_0505.jpg,19,Resistor,19,Resistor,0.9998536109924316,True
+1886,7045,LED/led_0357.jpg,11,LED,11,LED,0.9994891881942749,True
+1887,8910,Mobile/mobile_0500.jpg,14,Mobile,14,Mobile,0.9997153878211975,True
+1888,10105,Mouse/mouse_0575.jpg,15,Mouse,15,Mouse,0.9999681711196899,True
+1889,2540,Capacitor/capacitor_0794.jpg,3,Capacitor,3,Capacitor,0.9999039173126221,True
+1890,7765,Laptop/laptop_0080.jpg,12,Laptop,12,Laptop,0.9995701909065247,True
+1891,4364,Diode/diode_0179.jpg,6,Diode,6,Diode,0.9990859031677246,True
+1892,12270,Remote/remote_0348.jpg,18,Remote,18,Remote,0.9999252557754517,True
+1893,13713,Transistor/transistor_0276.jpg,21,Transistor,21,Transistor,0.9988139867782593,True
+1894,6729,LED/led_0041.jpg,11,LED,11,LED,0.9997890591621399,True
+1895,2549,Capacitor/capacitor_0803.jpg,3,Capacitor,3,Capacitor,0.9998281002044678,True
+1896,840,Battery/battery_0841.jpg,0,Battery,0,Battery,0.996056079864502,True
+1897,1559,Blood Pressure Monitor/blood_pressure_monitor_0137.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999923706054688,True
+1898,6227,Keyboard/keyboard_0225.jpg,10,Keyboard,10,Keyboard,0.9996592998504639,True
+1899,3697,Charger Adaptor/charger_adaptor_0639.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999675750732422,True
+1900,3632,Charger Adaptor/charger_adaptor_0574.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997381567955017,True
+1901,3613,Charger Adaptor/charger_adaptor_0555.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999068975448608,True
+1902,10267,Mouse/mouse_0737.jpg,15,Mouse,15,Mouse,0.9998459815979004,True
+1903,8057,Laptop/laptop_0372.jpg,12,Laptop,12,Laptop,0.9991856217384338,True
+1904,7110,LED/led_0422.jpg,11,LED,11,LED,0.9995632767677307,True
+1905,6443,Keyboard/keyboard_0441.jpg,10,Keyboard,10,Keyboard,0.9998383522033691,True
+1906,1196,Battery/battery_1197.jpg,0,Battery,0,Battery,0.09612397849559784,True
+1907,11190,PCB/pcb_0568.jpg,16,PCB,16,PCB,0.9995786547660828,True
+1908,9128,Mobile/mobile_0718.jpg,14,Mobile,14,Mobile,0.9919740557670593,True
+1909,10022,Mouse/mouse_0492.jpg,15,Mouse,15,Mouse,0.9999277591705322,True
+1910,3759,Charger Adaptor/charger_adaptor_0701.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9995892643928528,True
+1911,10503,Mouse/mouse_0973.jpg,15,Mouse,15,Mouse,0.9987603425979614,True
+1912,11450,PCB/pcb_0828.jpg,16,PCB,16,PCB,0.9997488856315613,True
+1913,11078,PCB/pcb_0456.jpg,16,PCB,16,PCB,0.9995156526565552,True
+1914,11398,PCB/pcb_0776.jpg,16,PCB,16,PCB,0.999580442905426,True
+1915,11152,PCB/pcb_0530.jpg,16,PCB,16,PCB,0.9999042749404907,True
+1916,10920,PCB/pcb_0298.jpg,16,PCB,16,PCB,0.9992188215255737,True
+1917,1433,Blood Pressure Monitor/blood_pressure_monitor_0011.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999898672103882,True
+1918,6767,LED/led_0079.jpg,11,LED,11,LED,0.9842973351478577,True
+1919,1344,Battery/battery_1345.jpg,0,Battery,0,Battery,0.9996579885482788,True
+1920,8023,Laptop/laptop_0338.jpg,12,Laptop,12,Laptop,0.9996113181114197,True
+1921,2705,Capacitor/capacitor_0959.jpg,3,Capacitor,3,Capacitor,0.999356210231781,True
+1922,3501,Charger Adaptor/charger_adaptor_0443.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992650151252747,True
+1923,9811,Mouse/mouse_0281.jpg,15,Mouse,15,Mouse,0.9996885061264038,True
+1924,10375,Mouse/mouse_0845.jpg,15,Mouse,15,Mouse,0.9996808767318726,True
+1925,10791,PCB/pcb_0169.jpg,16,PCB,16,PCB,0.999686598777771,True
+1926,5801,Headphone/headphone_1021.jpg,8,Headphone,8,Headphone,0.9969910383224487,True
+1927,13152,Resistor/resistor_0661.jpg,19,Resistor,19,Resistor,0.9982054233551025,True
+1928,6422,Keyboard/keyboard_0420.jpg,10,Keyboard,10,Keyboard,0.9998736381530762,True
+1929,1911,Capacitor/capacitor_0165.jpg,3,Capacitor,3,Capacitor,0.9995032548904419,True
+1930,1270,Battery/battery_1271.jpg,0,Battery,0,Battery,0.9994117021560669,True
+1931,10392,Mouse/mouse_0862.jpg,15,Mouse,15,Mouse,0.9977368116378784,True
+1932,6405,Keyboard/keyboard_0403.jpg,10,Keyboard,10,Keyboard,0.9997374415397644,True
+1933,9850,Mouse/mouse_0320.jpg,15,Mouse,15,Mouse,0.9992807507514954,True
+1934,1544,Blood Pressure Monitor/blood_pressure_monitor_0122.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999678134918213,True
+1935,7255,LED/led_0567.jpg,11,LED,11,LED,0.9996330738067627,True
+1936,1797,Capacitor/capacitor_0051.jpg,3,Capacitor,3,Capacitor,0.9961671233177185,True
+1937,9023,Mobile/mobile_0613.jpg,14,Mobile,14,Mobile,0.9960468411445618,True
+1938,1481,Blood Pressure Monitor/blood_pressure_monitor_0059.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999815225601196,True
+1939,1875,Capacitor/capacitor_0129.jpg,3,Capacitor,3,Capacitor,0.998843789100647,True
+1940,1095,Battery/battery_1096.jpg,0,Battery,0,Battery,0.9984556436538696,True
+1941,9090,Mobile/mobile_0680.jpg,14,Mobile,14,Mobile,0.9994258880615234,True
+1942,8505,Mobile/mobile_0095.jpg,14,Mobile,14,Mobile,0.9999574422836304,True
+1943,5913,IC/ic_0022.jpg,9,IC,9,IC,0.9999921321868896,True
+1944,9602,Mouse/mouse_0072.jpg,15,Mouse,15,Mouse,0.9973669648170471,True
+1945,13509,Transistor/transistor_0072.jpg,21,Transistor,21,Transistor,0.9999430179595947,True
+1946,12121,Remote/remote_0199.jpg,18,Remote,18,Remote,0.9996473789215088,True
+1947,11688,PCB/pcb_1066.jpg,16,PCB,16,PCB,0.9998117089271545,True
+1948,6532,Keyboard/keyboard_0530.jpg,10,Keyboard,10,Keyboard,0.9999070167541504,True
+1949,3009,Capacitor/capacitor_1263.jpg,3,Capacitor,3,Capacitor,0.9997270703315735,True
+1950,7769,Laptop/laptop_0084.jpg,12,Laptop,12,Laptop,0.9997332692146301,True
+1951,4819,Headphone/headphone_0039.jpg,8,Headphone,8,Headphone,0.9990876913070679,True
+1952,5957,IC/ic_0066.jpg,9,IC,9,IC,0.9998413324356079,True
+1953,11613,PCB/pcb_0991.jpg,16,PCB,16,PCB,0.9994062185287476,True
+1954,3182,Charger Adaptor/charger_adaptor_0124.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999464213848114,True
+1955,7471,LED/led_0783.jpg,11,LED,11,LED,0.9999326467514038,True
+1956,4600,Flashdrive/flashdrive_0008.jpg,7,Flashdrive,7,Flashdrive,0.9999829530715942,True
+1957,11489,PCB/pcb_0867.jpg,16,PCB,16,PCB,0.999705970287323,True
+1958,10850,PCB/pcb_0228.jpg,16,PCB,16,PCB,0.9988290667533875,True
+1959,8416,Mobile/mobile_0006.jpg,14,Mobile,14,Mobile,0.9987282156944275,True
+1960,7010,LED/led_0322.jpg,11,LED,11,LED,0.9990261793136597,True
+1961,5006,Headphone/headphone_0226.jpg,8,Headphone,8,Headphone,0.999735414981842,True
+1962,5881,Headphone/headphone_1101.jpg,8,Headphone,8,Headphone,0.9998249411582947,True
+1963,13466,Transistor/transistor_0029.jpg,21,Transistor,21,Transistor,0.9999444484710693,True
+1964,7248,LED/led_0560.jpg,11,LED,11,LED,0.999841570854187,True
+1965,4541,Diode/diode_0356.jpg,6,Diode,6,Diode,0.999646782875061,True
+1966,12658,Resistor/resistor_0167.jpg,19,Resistor,19,Resistor,0.9972636699676514,True
+1967,3626,Charger Adaptor/charger_adaptor_0568.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992881417274475,True
+1968,219,Battery/battery_0220.jpg,0,Battery,0,Battery,0.9998074173927307,True
+1969,7849,Laptop/laptop_0164.jpg,12,Laptop,12,Laptop,0.9999561309814453,True
+1970,5068,Headphone/headphone_0288.jpg,8,Headphone,8,Headphone,0.9996094107627869,True
+1971,13718,Transistor/transistor_0281.jpg,21,Transistor,21,Transistor,0.9974459409713745,True
+1972,10621,Mouse/mouse_1091.jpg,15,Mouse,15,Mouse,0.9988137483596802,True
+1973,5861,Headphone/headphone_1081.jpg,8,Headphone,8,Headphone,0.9999306201934814,True
+1974,655,Battery/battery_0656.jpg,0,Battery,0,Battery,0.9994692206382751,True
+1975,5660,Headphone/headphone_0880.jpg,8,Headphone,8,Headphone,0.999914288520813,True
+1976,797,Battery/battery_0798.jpg,0,Battery,0,Battery,0.999506950378418,True
+1977,726,Battery/battery_0727.jpg,0,Battery,0,Battery,0.9993714690208435,True
+1978,8158,Laptop/laptop_0473.jpg,12,Laptop,12,Laptop,0.9994555115699768,True
+1979,10691,PCB/pcb_0069.jpg,16,PCB,16,PCB,0.9997946619987488,True
+1980,7950,Laptop/laptop_0265.jpg,12,Laptop,12,Laptop,0.9247631430625916,True
+1981,12584,Resistor/resistor_0093.jpg,19,Resistor,19,Resistor,0.9929707646369934,True
+1982,10172,Mouse/mouse_0642.jpg,15,Mouse,15,Mouse,0.9999294281005859,True
+1983,11948,Remote/remote_0026.jpg,18,Remote,18,Remote,0.9999598264694214,True
+1984,12409,Remote/remote_0487.jpg,18,Remote,18,Remote,0.9996200799942017,True
+1985,11661,PCB/pcb_1039.jpg,16,PCB,16,PCB,0.9979708790779114,True
+1986,5448,Headphone/headphone_0668.jpg,8,Headphone,8,Headphone,0.9997052550315857,True
+1987,3399,Charger Adaptor/charger_adaptor_0341.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9957857728004456,True
+1988,12159,Remote/remote_0237.jpg,18,Remote,18,Remote,0.9999285936355591,True
+1989,11866,Photovoltaic Panel/photovoltaic_panel_0101.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999614953994751,True
+1990,7799,Laptop/laptop_0114.jpg,12,Laptop,12,Laptop,0.9998577833175659,True
+1991,1008,Battery/battery_1009.jpg,0,Battery,0,Battery,0.9993259906768799,True
+1992,1897,Capacitor/capacitor_0151.jpg,3,Capacitor,3,Capacitor,0.999560534954071,True
+1993,152,Battery/battery_0153.jpg,0,Battery,0,Battery,0.9998036026954651,True
+1994,9868,Mouse/mouse_0338.jpg,15,Mouse,15,Mouse,0.9997856020927429,True
+1995,7632,LED/led_0944.jpg,11,LED,11,LED,0.9986951947212219,True
+1996,3488,Charger Adaptor/charger_adaptor_0430.jpg,4,Charger Adaptor,4,Charger Adaptor,0.999816358089447,True
+1997,8723,Mobile/mobile_0313.jpg,14,Mobile,14,Mobile,0.9994319081306458,True
+1998,4317,Diode/diode_0132.jpg,6,Diode,6,Diode,0.9997809529304504,True
+1999,2070,Capacitor/capacitor_0324.jpg,3,Capacitor,3,Capacitor,0.9999096393585205,True
+2000,7834,Laptop/laptop_0149.jpg,12,Laptop,12,Laptop,0.999893069267273,True
+2001,13156,Resistor/resistor_0665.jpg,19,Resistor,19,Resistor,0.9998981952667236,True
+2002,8885,Mobile/mobile_0475.jpg,14,Mobile,14,Mobile,0.994032084941864,True
+2003,10498,Mouse/mouse_0968.jpg,15,Mouse,15,Mouse,0.9985270500183105,True
+2004,3875,Charger Adaptor/charger_adaptor_0817.jpg,4,Charger Adaptor,2,Cable,0.9628467559814453,False
+2005,13512,Transistor/transistor_0075.jpg,21,Transistor,21,Transistor,0.9915781021118164,True
+2006,2859,Capacitor/capacitor_1113.jpg,3,Capacitor,3,Capacitor,0.9990283250808716,True
+2007,6992,LED/led_0304.jpg,11,LED,11,LED,0.9999361038208008,True
+2008,6624,Keyboard/keyboard_0622.jpg,10,Keyboard,10,Keyboard,0.9997642636299133,True
+2009,3498,Charger Adaptor/charger_adaptor_0440.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998534917831421,True
+2010,5543,Headphone/headphone_0763.jpg,8,Headphone,8,Headphone,0.9998812675476074,True
+2011,9500,Mobile/mobile_1090.jpg,14,Mobile,14,Mobile,0.9952881336212158,True
+2012,13753,Transistor/transistor_0316.jpg,21,Transistor,21,Transistor,0.9997900128364563,True
+2013,9898,Mouse/mouse_0368.jpg,15,Mouse,15,Mouse,0.9994499087333679,True
+2014,1077,Battery/battery_1078.jpg,0,Battery,0,Battery,0.9969245791435242,True
+2015,6970,LED/led_0282.jpg,11,LED,11,LED,0.9996758699417114,True
+2016,4167,Digital Oscilloscope/digital_oscilloscope_0179.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999573230743408,True
+2017,6731,LED/led_0043.jpg,11,LED,11,LED,0.9994749426841736,True
+2018,7840,Laptop/laptop_0155.jpg,12,Laptop,12,Laptop,0.9998892545700073,True
+2019,8457,Mobile/mobile_0047.jpg,14,Mobile,14,Mobile,0.9996169805526733,True
+2020,10639,PCB/pcb_0017.jpg,16,PCB,16,PCB,0.9993701577186584,True
+2021,6604,Keyboard/keyboard_0602.jpg,10,Keyboard,10,Keyboard,0.9996040463447571,True
+2022,5278,Headphone/headphone_0498.jpg,8,Headphone,8,Headphone,0.9998987913131714,True
+2023,3499,Charger Adaptor/charger_adaptor_0441.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9997572302818298,True
+2024,11103,PCB/pcb_0481.jpg,16,PCB,16,PCB,0.9998412132263184,True
+2025,12236,Remote/remote_0314.jpg,18,Remote,18,Remote,0.9999427795410156,True
+2026,4003,Digital Oscilloscope/digital_oscilloscope_0015.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.9999744892120361,True
+2027,11053,PCB/pcb_0431.jpg,16,PCB,16,PCB,0.9996753931045532,True
+2028,1260,Battery/battery_1261.jpg,0,Battery,0,Battery,0.9988909363746643,True
+2029,5482,Headphone/headphone_0702.jpg,8,Headphone,8,Headphone,0.9994623064994812,True
+2030,9437,Mobile/mobile_1027.jpg,14,Mobile,0,Battery,0.8586016893386841,False
+2031,1572,Cable/cable_0007.jpg,2,Cable,2,Cable,0.9988605976104736,True
+2032,7596,LED/led_0908.jpg,11,LED,11,LED,0.9997531771659851,True
+2033,12341,Remote/remote_0419.jpg,18,Remote,18,Remote,0.9997462630271912,True
+2034,13077,Resistor/resistor_0586.jpg,19,Resistor,19,Resistor,0.999847412109375,True
+2035,11668,PCB/pcb_1046.jpg,16,PCB,16,PCB,0.999824583530426,True
+2036,470,Battery/battery_0471.jpg,0,Battery,0,Battery,0.9996895790100098,True
+2037,3000,Capacitor/capacitor_1254.jpg,3,Capacitor,3,Capacitor,0.9999525547027588,True
+2038,8346,Light Bulb/light_bulb_0137.jpg,13,Light Bulb,13,Light Bulb,0.9999465942382812,True
+2039,9085,Mobile/mobile_0675.jpg,14,Mobile,14,Mobile,0.9982275366783142,True
+2040,15,Battery/battery_0016.jpg,0,Battery,0,Battery,0.9995761513710022,True
+2041,8007,Laptop/laptop_0322.jpg,12,Laptop,12,Laptop,0.9994537234306335,True
+2042,4046,Digital Oscilloscope/digital_oscilloscope_0058.jpg,5,Digital Oscilloscope,5,Digital Oscilloscope,0.99998939037323,True
+2043,10460,Mouse/mouse_0930.jpg,15,Mouse,15,Mouse,0.999884843826294,True
+2044,14007,Variable Resistor/variable_resistor_0205.jpg,22,Variable Resistor,22,Variable Resistor,0.9997866749763489,True
+2045,790,Battery/battery_0791.jpg,0,Battery,0,Battery,0.9982061386108398,True
+2046,3228,Charger Adaptor/charger_adaptor_0170.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9993242025375366,True
+2047,687,Battery/battery_0688.jpg,0,Battery,0,Battery,0.9988723397254944,True
+2048,3878,Charger Adaptor/charger_adaptor_0820.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9992778897285461,True
+2049,8479,Mobile/mobile_0069.jpg,14,Mobile,14,Mobile,0.9995229244232178,True
+2050,2478,Capacitor/capacitor_0732.jpg,3,Capacitor,3,Capacitor,0.9998722076416016,True
+2051,11787,Photovoltaic Panel/photovoltaic_panel_0022.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9994850158691406,True
+2052,6362,Keyboard/keyboard_0360.jpg,10,Keyboard,10,Keyboard,0.9999657869338989,True
+2053,2603,Capacitor/capacitor_0857.jpg,3,Capacitor,3,Capacitor,0.9995834231376648,True
+2054,13667,Transistor/transistor_0230.jpg,21,Transistor,21,Transistor,0.999651312828064,True
+2055,7568,LED/led_0880.jpg,11,LED,11,LED,0.9992865920066833,True
+2056,6437,Keyboard/keyboard_0435.jpg,10,Keyboard,10,Keyboard,0.9994912147521973,True
+2057,10108,Mouse/mouse_0578.jpg,15,Mouse,15,Mouse,0.999729573726654,True
+2058,12611,Resistor/resistor_0120.jpg,19,Resistor,19,Resistor,0.9992836117744446,True
+2059,11434,PCB/pcb_0812.jpg,16,PCB,16,PCB,0.999176561832428,True
+2060,1126,Battery/battery_1127.jpg,0,Battery,0,Battery,0.9999133348464966,True
+2061,13849,Variable Resistor/variable_resistor_0047.jpg,22,Variable Resistor,22,Variable Resistor,0.9999202489852905,True
+2062,8970,Mobile/mobile_0560.jpg,14,Mobile,8,Headphone,0.6725007891654968,False
+2063,9606,Mouse/mouse_0076.jpg,15,Mouse,15,Mouse,0.993572473526001,True
+2064,11950,Remote/remote_0028.jpg,18,Remote,18,Remote,0.9999344348907471,True
+2065,3785,Charger Adaptor/charger_adaptor_0727.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9991832375526428,True
+2066,11419,PCB/pcb_0797.jpg,16,PCB,16,PCB,0.9998968839645386,True
+2067,9798,Mouse/mouse_0268.jpg,15,Mouse,15,Mouse,0.999891996383667,True
+2068,3478,Charger Adaptor/charger_adaptor_0420.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9998278617858887,True
+2069,4935,Headphone/headphone_0155.jpg,8,Headphone,2,Cable,0.9511817693710327,False
+2070,13164,Resistor/resistor_0673.jpg,19,Resistor,19,Resistor,0.8989483118057251,True
+2071,12697,Resistor/resistor_0206.jpg,19,Resistor,19,Resistor,0.9994065761566162,True
+2072,1499,Blood Pressure Monitor/blood_pressure_monitor_0077.jpg,1,Blood Pressure Monitor,1,Blood Pressure Monitor,0.9999880790710449,True
+2073,11520,PCB/pcb_0898.jpg,16,PCB,16,PCB,0.999828577041626,True
+2074,12754,Resistor/resistor_0263.jpg,19,Resistor,19,Resistor,0.9977636337280273,True
+2075,1782,Capacitor/capacitor_0036.jpg,3,Capacitor,3,Capacitor,0.99912029504776,True
+2076,3081,Charger Adaptor/charger_adaptor_0023.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999470710754395,True
+2077,3926,Charger Adaptor/charger_adaptor_0868.jpg,4,Charger Adaptor,4,Charger Adaptor,0.9999523162841797,True
+2078,612,Battery/battery_0613.jpg,0,Battery,0,Battery,0.9997530579566956,True
+2079,13463,Transistor/transistor_0026.jpg,21,Transistor,21,Transistor,0.9999535083770752,True
+2080,13581,Transistor/transistor_0144.jpg,21,Transistor,21,Transistor,0.999583899974823,True
+2081,7276,LED/led_0588.jpg,11,LED,11,LED,0.9999903440475464,True
+2082,11873,Photovoltaic Panel/photovoltaic_panel_0108.jpg,17,Photovoltaic Panel,17,Photovoltaic Panel,0.9999974966049194,True
+2083,12542,Resistor/resistor_0051.jpg,19,Resistor,19,Resistor,0.9996559619903564,True
+2084,9033,Mobile/mobile_0623.jpg,14,Mobile,14,Mobile,0.9998854398727417,True
+2085,13144,Resistor/resistor_0653.jpg,19,Resistor,19,Resistor,0.9999781847000122,True
+2086,119,Battery/battery_0120.jpg,0,Battery,0,Battery,0.9990218877792358,True
+2087,9624,Mouse/mouse_0094.jpg,15,Mouse,15,Mouse,0.9996213912963867,True
+2088,8301,Light Bulb/light_bulb_0092.jpg,13,Light Bulb,13,Light Bulb,0.9999719858169556,True
+2089,9491,Mobile/mobile_1081.jpg,14,Mobile,14,Mobile,0.9997314810752869,True
+2090,9737,Mouse/mouse_0207.jpg,15,Mouse,15,Mouse,0.9994858503341675,True
+2091,5274,Headphone/headphone_0494.jpg,8,Headphone,8,Headphone,0.9998592138290405,True
+2092,7706,Laptop/laptop_0021.jpg,12,Laptop,12,Laptop,0.9999430179595947,True
+2093,11201,PCB/pcb_0579.jpg,16,PCB,16,PCB,0.9993873834609985,True
+2094,6806,LED/led_0118.jpg,11,LED,11,LED,0.9998937845230103,True
+2095,13060,Resistor/resistor_0569.jpg,19,Resistor,19,Resistor,0.9999823570251465,True
+2096,6069,Keyboard/keyboard_0067.jpg,10,Keyboard,10,Keyboard,0.9989866614341736,True
+2097,2581,Capacitor/capacitor_0835.jpg,3,Capacitor,3,Capacitor,0.9997736811637878,True
+2098,10247,Mouse/mouse_0717.jpg,15,Mouse,15,Mouse,0.9996768236160278,True
+2099,1209,Battery/battery_1210.jpg,0,Battery,0,Battery,0.9844570755958557,True
+2100,9607,Mouse/mouse_0077.jpg,15,Mouse,15,Mouse,0.9993546605110168,True
+2101,13190,Resistor/resistor_0699.jpg,19,Resistor,19,Resistor,0.9998472929000854,True
+2102,1028,Battery/battery_1029.jpg,0,Battery,0,Battery,0.9991648197174072,True
+2103,11061,PCB/pcb_0439.jpg,16,PCB,16,PCB,0.999553382396698,True
+2104,11455,PCB/pcb_0833.jpg,16,PCB,16,PCB,0.9995540976524353,True
+2105,2229,Capacitor/capacitor_0483.jpg,3,Capacitor,3,Capacitor,0.9998319149017334,True
+2106,1639,Cable/cable_0074.jpg,2,Cable,2,Cable,0.9991253018379211,True
+2107,4224,Diode/diode_0039.jpg,6,Diode,6,Diode,0.9990767240524292,True
+2108,8804,Mobile/mobile_0394.jpg,14,Mobile,14,Mobile,0.999893307685852,True
