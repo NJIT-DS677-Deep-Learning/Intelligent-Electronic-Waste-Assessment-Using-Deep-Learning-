@@ -1,22 +1,98 @@
-# Wulver Batch Experiments
+# NJIT Wulver: Final ETID-v2 Experiments
 
-This directory contains the scripts and execution artifacts used for Wulver-based experiments.
+## Overview
 
-Contents:
+This directory documents the controlled experiments
+performed on NJIT Wulver for the DS677 Deep Learning
+final project.
 
-- run_array.sbatch
-- run_anchor.sbatch
-- logs/
+The project compares ResNet50 and ViT-B/16 for
+electronic waste image classification.
 
-The objective of these scripts is to execute replication-anchor and model-evaluation jobs through the Wulver batch system.
+## Dataset
 
-The repository was successfully cloned and validated on the NJIT Wulver environment.
-Corrected ETID-v2 ViT-B/16 Data-Scale Sweep
-The corrected perturbation-study implementation is located in:
+- Dataset: ETID-v2
+- Total images: 14,055
+- Classes: 23
+- Training: 9,838 images
+- Validation: 2,108 images
+- Test: 2,109 images
+- Random seed: 42
 
-data_scale/
-The experiment uses nested, class-stratified training subsets at 25%, 50%, 75%, and 100% of the fixed ETID-v2 training split.
+## Experiment Directories
 
-The 25%, 50%, and 75% configurations are submitted through a Wulver SLURM job array. The corrected full-data ViT-B/16 experiment provides the 100% reference result.
+### Data-Scale Study
 
-Existing replication and earlier Wulver artifacts remain preserved outside data_scale/.
+[data_scale/](data_scale/)
+
+Contains the ViT-B/16 training experiments using
+25%, 50%, 75%, and 100% of the training partition.
+
+### Controlled Full-Data Replication
+
+[robustness_replication/](robustness_replication/)
+
+Contains:
+
+- Full-data ResNet50 training
+- Full-data ViT-B/16 training
+- Clean test evaluation
+- Exact McNemar test
+- Paired bootstrap analysis
+- Gaussian noise robustness
+- Rotation robustness
+
+## Final Clean-Test Results
+
+| Metric | ResNet50 | ViT-B/16 |
+|---|---:|---:|
+| Accuracy | 98.8146% | 98.7198% |
+| Macro-F1 | 98.0691% | 98.5419% |
+| Correct predictions | 2,084 | 2,082 |
+| Best epoch | 10 | 6 |
+
+## Statistical Evaluation
+
+- Exact McNemar p-value: 0.850554
+- Paired bootstrap: 5,000 resamples
+- Accuracy difference (ViT minus ResNet50): -0.0948 percentage points
+- Macro-F1 difference: +0.4728 percentage points
+
+Both 95% bootstrap confidence intervals included zero.
+
+Therefore, the clean-test comparison did not establish
+statistically significant superiority for either model.
+
+## Robustness Findings
+
+### Gaussian Noise
+
+ViT-B/16 retained higher Accuracy and Macro-F1
+at noise levels 0.05, 0.10, and 0.20.
+
+### Image Rotation
+
+ResNet50 retained higher Accuracy and Macro-F1
+at rotation angles 15, 30, and 45 degrees.
+
+## Successful SLURM Jobs
+
+| Job ID | Experiment |
+|---|---|
+| 1775585 | Full-data ViT training |
+| 1778371 | Full-data ResNet50 training |
+| 1778561 | Clean evaluation |
+| 1778629 | Complete robustness evaluation |
+
+All four jobs completed with exit code 0:0.
+
+## Reproducibility
+
+The experiment directories contain training scripts,
+evaluation scripts, configuration files, prediction
+records, classification reports, confusion matrices,
+metrics, figures, and SLURM execution logs.
+
+Large model checkpoints and the original image dataset
+are retained outside GitHub.
+
