@@ -47,3 +47,45 @@ The experiments used fixed ETID-v2 data partitions.
 
 Trained model checkpoints are retained on Wulver
 and are not uploaded to GitHub.
+## Full-Data Model Results
+
+### ResNet50
+
+Directory: `resnet50_full/`
+
+Contains the completed ResNet50 training and
+held-out test evaluation results.
+
+- Best epoch: 10
+- Test accuracy: 98.8146%
+- Test Macro-F1: 98.0691%
+- Correct predictions: 2,084
+- SLURM Job ID: 1778371
+
+### Vision Transformer (ViT-B/16)
+
+Directory: `vit_full/fraction_100/`
+
+Contains the completed ViT-B/16 full-data training
+and held-out test evaluation results.
+
+- Best epoch: 6
+- Test accuracy: 98.7198%
+- Test Macro-F1: 98.5419%
+- Correct predictions: 2,082
+- SLURM Job ID: 1775585
+
+### Available Artifacts
+
+Each model directory contains:
+
+- `results.json`
+- `results.csv`
+- `training_history.csv`
+- `classification_report.csv`
+- `confusion_matrix.csv`
+- `test_predictions.csv`
+- `class_weights.csv`
+
+The trained model checkpoints remain on Wulver
+and are intentionally excluded from GitHub.
