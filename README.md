@@ -240,7 +240,94 @@ Future work includes:
 - Verification of full protocol equivalence across
   execution environments.
 - Development of a circular-economy decision-support layer.
+---
 
+# Final ETID-v2 Research Results
+
+## Project Overview
+
+This project investigates electronic waste image
+classification using ResNet50 and ViT-B/16.
+
+The controlled experiments were conducted on
+NJIT Wulver using the ETID-v2 dataset.
+
+## Dataset
+
+- Total images: 14,055
+- Classes: 23
+- Training: 9,838
+- Validation: 2,108
+- Test: 2,109
+
+## Final Model Comparison
+
+| Metric | ResNet50 | ViT-B/16 |
+|---|---:|---:|
+| Test Accuracy | 98.8146% | 98.7198% |
+| Test Macro-F1 | 98.0691% | 98.5419% |
+| Correct Predictions | 2,084 | 2,082 |
+
+## Statistical Findings
+
+- Exact McNemar p-value: 0.850554
+- Paired bootstrap: 5,000 resamples
+- No statistically established clean-test superiority.
+
+## Robustness Findings
+
+### Gaussian Noise
+
+ViT-B/16 retained higher Accuracy and Macro-F1
+at noise levels 0.05, 0.10, and 0.20.
+
+### Rotation
+
+ResNet50 retained higher Accuracy and Macro-F1
+at 15, 30, and 45 degrees.
+
+## Scientific Conclusion
+
+The experiments demonstrate perturbation-dependent
+robustness.
+
+ViT-B/16 was more resistant to Gaussian noise,
+while ResNet50 was more stable under rotation.
+
+Neither architecture was universally superior.
+
+## Project Navigation
+
+- [Source Code](src/)
+- [Experiments](experiments/)
+- [Wulver Experiments](experiments/wulver/)
+- [Data-Scale Study](experiments/wulver/data_scale/)
+- [Full-Data and Robustness Replication](experiments/wulver/robustness_replication/)
+- [Robustness Results](experiments/wulver/robustness_replication/results/robustness/)
+- [Statistical Results](experiments/wulver/robustness_replication/results/paired_bootstrap_results.json)
+- [Research Figures](experiments/results/figures/)
+- [Final Report and Presentation](report/final/)
+- [Proposed Demo](demo/)
+
+## Reproducibility
+
+The repository includes training scripts,
+evaluation scripts, fixed data split indices,
+experimental metrics, statistical results,
+and SLURM execution logs.
+
+Large model checkpoints and the original dataset
+are retained outside GitHub.
+
+## Project Status
+
+- Model training: Completed
+- Data-scale experiments: Completed
+- Statistical evaluation: Completed
+- Gaussian noise robustness: Completed
+- Rotation robustness: Completed
+- Research figures: Completed
+- Interactive demo: Proposed, not implemented
 ## Author
 
 **Mathany Elhassan**
